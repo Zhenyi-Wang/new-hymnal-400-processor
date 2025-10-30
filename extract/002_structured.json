@@ -7,15 +7,15 @@
   "theme": "Adoration and praise > Holy Trinity",
   "lyrics_author": "Anonymous c. 1757, alt.",
   "music_author": "Felice de Giardini 1769",
-  "lyrics": "1.\nCome, Thou almighty King,\nHelp us Thy name to sing;\nHelp us to praise:\nFather, all glorious,\nO'er all victorious,\nCome, and reign over us,\nAncient of Days.\n\n2.\nCome, Thou incarnate Word,\nGird on Thy mighty sword,\nOur prayer attend:\nCome, and Thy holiness\nOn us descend.\n\n3.\nCome, holy Comforter,\nThy sacred witness bear\nIn this glad hour!\nThou who almighty art,\nNow rule in every heart,\nAnd ne'er from us depart,\nSpirit of power.\n\n4.\nTo Thee great One in Three\nEternal majesty\nMay we in glory see,\nAnd to eternity\nLove and adore.\n\n(Amen)",
+  "lyrics": "1.\nCome, Thou almighty King,\nHelp us Thy name to sing;\nHelp us to praise:\nFather, all glorious,\nO'er all victorious,\nCome, and reign over us,\nAncient of Days.\n\n2.\nCome, Thou incarnate Word,\nGird on Thy mighty sword,\nOur prayer attend:\nCome, and Thy people bless,\nAnd give Thy word success;\nSpirit of holiness,\nOn us descend.\n\n3.\nCome, holy Comforter,\nThy sacred witness bear\nIn this glad hour!\nThou who almighty art,\nNow rule in every heart,\nAnd ne'er from us depart,\nSpirit of power.\n\n4.\nTo Thee great One in Three\nEternal praises be,\nHence evermore!\nThy sov'reign majesty\nMay we in glory see,\nAnd to eternity\nLove and adore.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 4.062849998474121,
-    "timestamp": "2025-10-30T17:00:42.378971",
+    "filename": "002.png",
     "image_path": "merge/002.png",
-    "filename": "002.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 4.062849998474121,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:00:42.378971"
   }
 }
