@@ -61,13 +61,5 @@ logs/
 .env.production
 
 # Project directories
-raw/
-merge/
 extract/
 text/
-final/
-temp/
-*.png
-*.jpg
-*.jpeg
-*.pdf
