@@ -56,10 +56,6 @@ class RateLimiter:
 
 
 # 定义Pydantic模型
-class Author(BaseModel):
-    """作者信息"""
-    name: str = Field(description="作者姓名")
-    year: str = Field(description="创作年份")
 
 class ProcessingMeta(BaseModel):
     """处理元数据"""
@@ -75,23 +71,25 @@ class ProcessingMeta(BaseModel):
 class HymnData(BaseModel):
     """赞美诗数据结构"""
     index: str = Field(description="文件名中的数字，程序生成")
-    hymn_number: str = Field(description="赞美诗编号（通常在左上角）")
+    hymn_number: str = Field(description="赞美诗编号（通常在左上角或右上角）")
     title: str = Field(description="主标题")
     subtitle: str = Field(description="副标题")
-    theme: str = Field(description="主题")
-    lyrics_author: Author = Field(description="作词作者信息")
-    music_author: Author = Field(description="作曲作者信息")
+    meter_name: str = Field(description="韵律名称，副标题下面的一行，例如C.M., S.M., 8.6.8.6等")
+    theme: str = Field(description="主题，通常左上或右上角。有层级的话（根据字体粗细）请用'>'分隔，例如'Devotional > Forward with Jesus'")
+    lyrics_author: str = Field(description="作词作者信息，包括所有原始文字样式（如前缀、括号信息等），保留换行符。例如'Da-ling Ren 1981\ntr. J. J. Dai 1992\nalt. Ivy Balchin and W. H. Wong 1996'")
+    music_author: str = Field(description="作曲作者信息，包括所有原始文字样式（如前缀、括号信息等），保留换行符")
     lyrics: str = Field(description="""按照歌唱的顺序提取歌词：
 
 - 副歌部分如果重复，也重复输出
-- 每个verse用1. 开头
+- 每个verse序号用1.开头，独立一行
 - 删除单词里多余的横线，调整为正常阅读的状态。例如heav-en-ly合并成heavenly，以及为了换行而切断的单词
 - 每行不要太长，一般一句一行（到标点）
-- 结尾的Amen只出现在最后一遍
+- 结尾的Amen只出现在最后一遍，前面空一行
 
 最终输出格式示例，请严格模仿：
 ```
-1. Hark! the herald angels sing,
+1.
+Hark! the herald angels sing,
 "Glory to the newborn King:
 peace on earth, and mercy mild,
 God and sinners reconciled!"
@@ -104,7 +102,8 @@ with th'angelic hosts proclaim,
 Hark! the herald angels sing,
 "Glory to the newborn King"
 
-2. Christ, by highest heaven adored,
+2.
+Christ, by highest heaven adored,
 Christ, the everlasting Lord,
 late in time behold him come,
 offspring of the Virgin's womb:
@@ -117,7 +116,8 @@ Jesus, our Immanuel.
 Hark! the herald angels sing,
 "Glory to the newborn King"
 
-3. Hail the heaven-born Prince of Peace!
+3.
+Hail the heaven-born Prince of Peace!
 Hail the Sun of Righteousness!
 Light and life to all he brings,
 risen with healing in his wings.
@@ -129,6 +129,7 @@ born to give us second birth.
 [Refrain]
 Hark! the herald angels sing,
 "Glory to the newborn King"
+
 (Amen)
 ```""")
     meta: ProcessingMeta = Field(description="处理元数据")
@@ -216,14 +217,17 @@ def extract_hymn_data_from_image(image_path, config, rate_limiter):
 特别要求：
 1. index字段值设置为：{index}
 2. meta字段将在后处理中自动填充，无需提取
-3. 歌词格式要求：
+3. meter_name字段：韵律名称，通常是副标题下面的一行，例如C.M., S.M., 8.6.8.6, L.M.等韵律标记
+4. lyrics_author字段：作词作者信息，提取完整的原始文字样式，包括"Words by"、"词"等前缀和括号信息，保留换行符
+5. music_author字段：作曲作者信息，提取完整的原始文字样式，包括"Music by"、"曲"等前缀和括号信息，保留换行符
+6. 歌词格式要求：
    - 按照歌唱顺序提取歌词
    - 副歌部分如果重复，也重复输出
    - 识别歌谱中多余的横线，例如heav-en-ly合并成heavenly，以及为了换行而切断的单词
    - 每行不要太长，一般一句一行（到标点）
    - 结尾的Amen只出现在最后一遍
-4. 只输出JSON，不要其他任何内容
-5. 如果某个字段无法识别，用空字符串表示"""
+7. 只输出JSON，不要其他任何内容
+8. 如果某个字段无法识别，用空字符串表示"""
 
     # 重试逻辑 - 覆盖整个处理流程
     for retry_count in range(config['max_retries']):
