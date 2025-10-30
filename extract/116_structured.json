@@ -10,12 +10,12 @@
   "lyrics": "1.\nThere'll be no dark valley when Jesus comes,\nThere'll be no dark valley when Jesus comes\nTo gather His loved ones home.\n\n[Refrain]\nTo gather His loved ones home,\nTo gather His loved ones home,\nThere'll be no dark valley when Jesus comes\nTo gather His loved ones home.\n\n2.\nThere'll be no more sorrow when Jesus comes,\nBut a glorious morrow when Jesus comes\nTo gather His loved ones home.\n\n[Refrain]\nTo gather His loved ones home,\nTo gather His loved ones home,\nThere'll be no dark valley when Jesus comes\nTo gather His loved ones home.\n\n3.\nThere'll be no more weeping when Jesus comes,\nBut a blessed reaping when Jesus comes\nTo gather His loved ones home.\n\n[Refrain]\nTo gather His loved ones home,\nTo gather His loved ones home,\nThere'll be no dark valley when Jesus comes\nTo gather His loved ones home.\n\n4.\nThere'll be songs of greeting when Jesus comes,\nAnd a joyful meeting when Jesus comes\nTo gather His loved ones home.\n\n[Refrain]\nTo gather His loved ones home,\nTo gather His loved ones home,\nThere'll be no dark valley when Jesus comes\nTo gather His loved ones home.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 7.980890274047852,
-    "timestamp": "2025-10-30T17:12:56.626164",
+    "filename": "116.png",
     "image_path": "merge/116.png",
-    "filename": "116.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 7.980890274047852,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:12:56.626164"
   }
 }

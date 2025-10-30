@@ -4,18 +4,18 @@
   "title": "JOY DAWNED AGAIN ON EASTER DAY",
   "subtitle": "GELOBT SEI GOTT",
   "meter_name": "L. M. with Alleluia",
-  "theme": "Jesus > the Saviour > His Resurrection",
+  "theme": "Jesus the Saviour > His Resurrection",
   "lyrics_author": "Authorship uncertain\ntr. John M. Neale 1818-1866, alt.",
   "music_author": "Melchior Vulpius 1609",
   "lyrics": "1.\nJoy dawned again on Easter Day,\nThe sun shone out with fairer ray.\nWhen, to their longing eyes restored,\nThey saw their risen Lord.\nAlleluia!\n\n2.\nO Jesus, King of gentleness,\nDo Thou our inmost hearts possess;\nAnd we to Thee will ever raise\nThe tribute of our grateful praise.\nAlleluia!\n\n3.\nJesus who art the Lord of all,\nIn this our Easter festival,\nFrom every weapon death can wield\nThine own redeemed, Thy people, shield.\nAlleluia!\n\n4.\nAll praise, O risen Lord, we give\nTo Thee, who, dead, a gain dost live;\nTo God the Father equal praise,\nAnd God the Holy Ghost, we raise.\nAlleluia!\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 7.371294021606445,
-    "timestamp": "2025-10-30T17:12:10.361634",
+    "filename": "109.png",
     "image_path": "merge/109.png",
-    "filename": "109.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 7.371294021606445,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:12:10.361634"
   }
 }

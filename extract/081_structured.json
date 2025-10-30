@@ -4,18 +4,18 @@
   "title": "WE THREE KINGS OF ORIENT ARE",
   "subtitle": "KINGS OF ORIENT",
   "meter_name": "8. 8. 8. 6. Ref.",
-  "theme": "Jesus > The Saviour > His Birth",
+  "theme": "Jesus the Saviour > His Birth",
   "lyrics_author": "John H. Hopkins Jr. 1857",
   "music_author": "John H. Hopkins Jr. 1857",
   "lyrics": "1.\nWe three kings of Orient are;\nBearing gifts we traverse afar,\nField and fountain, moor and mountain,\nFollowing yon-der star.\n\n[Refrain]\nO star of wonder, star of night,\nStar with royal beauty bright,\nWestward leading, still proceeding,\nGuide us to Thy perfect light.\n\n2.\nBorn a King on Bethlehem's plain,\nGold I bring to crown Him again,\nKing for ever, ceasing never,\nOver us all to reign.\n\n[Refrain]\nO star of wonder, star of night,\nStar with royal beauty bright,\nWestward leading, still proceeding,\nGuide us to Thy perfect light.\n\n3.\nFrankincense to offer have I;\nIncense owns a Deity nigh;\nPrayer and praising, all men raising,\nWorship Him, God on high.\n\n[Refrain]\nO star of wonder, star of night,\nStar with royal beauty bright,\nWestward leading, still proceeding,\nGuide us to Thy perfect light.\n\n4.\nMyrrh is mine: its bitter perfume\nBreathes a life of gathering gloom;\nSorrowing, sighing, bleeding, dying,\nSealed in the stone-cold tomb.\n\n[Refrain]\nO star of wonder, star of night,\nStar with royal beauty bright,\nWestward leading, still proceeding,\nGuide us to Thy perfect light.\n\n5.\nGlorious now behold Him arise,\nKing and God and Sacrifice,\nAlleluia, Alleluia!\nSounds thro' the earth and skies.\n\n[Refrain]\nO star of wonder, star of night,\nStar with royal beauty bright,\nWestward leading, still proceeding,\nGuide us to Thy perfect light.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 8.311009883880615,
-    "timestamp": "2025-10-30T17:09:16.993587",
+    "filename": "081.png",
     "image_path": "merge/081.png",
-    "filename": "081.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 8.311009883880615,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:09:16.993587"
   }
 }

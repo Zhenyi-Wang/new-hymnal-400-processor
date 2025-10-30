@@ -4,18 +4,18 @@
   "title": "BEHOLD, THERE CAME A CLOUD**",
   "subtitle": "ASCENSION",
   "meter_name": "8. 9. 8. 9. 9. 8.",
-  "theme": "Jesus > the Saviour > His Ascension",
+  "theme": "Jesus the Saviour > His Ascension",
   "lyrics_author": "Xin-tian Zhang 1982\ntr. Ivy Balchin 1995",
   "music_author": "Ai-en Wu 1982",
   "lyrics": "1.\nBehold, there came a cloud so bright,\nWhen Christ ascended into heaven:\nAngels consoled His disciples:\n\"Why are you gazing up to heaven?\nIn such like way as He is taken,\nWill He return to you again.\"\n\n2.\nTen thousand saints and believers\nWill meet with our Lord in mid-air,\nAnd behold His holy countenance:\nPartake in the feast of the Lamb.\nHoly city, new earth and heaven,\nE'er the Jubilee to enjoy.\n\n3.\nComrades in Jesus should realize\nYour deeds are important in your life;\nLearning we from the maidens wise,\nEnough oil was filled in their lamps,\nLearning from the faithful servants\nFor their work receiving God's praise.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 3.7148215770721436,
-    "timestamp": "2025-10-30T17:12:48.644896",
+    "filename": "115.png",
     "image_path": "merge/115.png",
-    "filename": "115.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 3.7148215770721436,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:12:48.644896"
   }
 }

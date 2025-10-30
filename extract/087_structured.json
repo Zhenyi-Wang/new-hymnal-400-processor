@@ -4,18 +4,18 @@
   "title": "RIDE ON! RIDE ON IN MAJESTY",
   "subtitle": "ST. DROSTANE",
   "meter_name": "L.M.",
-  "theme": "Jesus > the Saviour His Passion",
+  "theme": "Jesus the Saviour > His Passion",
   "lyrics_author": "Henry Hart Milman 1827",
   "music_author": "John Bacchus Dykes 1862",
   "lyrics": "1.\nRide on, ride on in majesty!\nHark! all the tribes \"Hosanna!\" cry;\nO Saviour meek, pursue Thy road\nwith palms and scattered garments strowed.\n\n2.\nRide on, ride on in majesty!\nIn lowly pomp ride on to die;\nO Christ, Thy triumphs now begin\no'er captive death and conquered sin.\n\n3.\nRide on, ride on in majesty!\nThe winged squadrons of the sky\nlook down with sad and wondering eyes\nto see the approaching Sacrifice.\n\n4.\nRide on, ride on in majesty!\nThy last and fiercest strife is nigh;\nThe Father on His sapphire throne\nawaits His own anointed Son.\n\n5.\nRide on, ride on in majesty!\nIn lowly pomp ride on to die;\nBow Thy meek head to mortal pain,\nthen take, O God, Thy power and reign!\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.973317384719849,
-    "timestamp": "2025-10-30T17:09:53.978920",
+    "filename": "087.png",
     "image_path": "merge/087.png",
-    "filename": "087.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.973317384719849,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:09:53.978920"
   }
 }

@@ -4,18 +4,18 @@
   "title": "LEAD ME TO CALVARY",
   "subtitle": "LEAD ME TO CALVARY",
   "meter_name": "C. M. Ref.",
-  "theme": "Jesus > the Saviour His Passion",
+  "theme": "Jesus the Saviour > His Passion",
   "lyrics_author": "Jennie E. Hussey 1874-1958",
   "music_author": "William J. Kirkpatrick 1838-1921",
   "lyrics": "1.\nKing of my life, I crown Thee now,\nThine shall the glory be;\nShow me the tomb where Thou wast laid,\nTenderly mourned and wept;\nLest I forget Thy thorn-crowned brow,\nLead me to Calvary.\n\n[Refrain]\nLest I forget Gethsemane;\nLest I forget Thine agony;\nLest I forget Thy love for me,\nLead me to Calvary.\n\n2.\nShow me the tomb where Thou wast laid,\nTenderly mourned and wept;\nAngels in robes of light arrayed\nGuarded Thee whilst Thou slept.\nLest I forget Thy thorn-crowned brow,\nLead me to Calvary.\n\n[Refrain]\nLest I forget Gethsemane;\nLest I forget Thine agony;\nLest I forget Thy love for me,\nLead me to Calvary.\n\n3.\nLet me like Mary thro' the gloom,\nCome with a gift to Thee;\nShow to me now the empty tomb,\nLead me to Calvary.\nLest I forget Thy thorn-crowned brow,\nLead me to Calvary.\n\n[Refrain]\nLest I forget Gethsemane;\nLest I forget Thine agony;\nLest I forget Thy love for me,\nLead me to Calvary.\n\n4.\nMay I be willing, Lord, to bear\nDaily my cross for Thee,\nEven Thy cup of grief to share,\nThou hast borne all for me.\nLest I forget Thy thorn-crowned brow,\nLead me to Calvary.\n\n[Refrain]\nLest I forget Gethsemane;\nLest I forget Thine agony;\nLest I forget Thy love for me,\nLead me to Calvary.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 7.255762577056885,
-    "timestamp": "2025-10-30T17:10:38.630553",
+    "filename": "094.png",
     "image_path": "merge/094.png",
-    "filename": "094.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 7.255762577056885,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:10:38.630553"
   }
 }

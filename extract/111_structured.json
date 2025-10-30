@@ -4,18 +4,18 @@
   "title": "HAIL THE DAY THAT SEES HIM RISE",
   "subtitle": "ASCENSION",
   "meter_name": "7. 7. 7. 7. with Alleluia",
-  "theme": "Jesus > the Saviour > His Ascension",
+  "theme": "Jesus the Saviour > His Ascension",
   "lyrics_author": "Charles Wesley 1739\nalt. Thomas Cotterill 1779-1823 and others",
   "music_author": "William Henry Monk 1861",
   "lyrics": "1.\nHail the day that sees Him rise,\nAlleluia!\nTo His throne above the skies;\nAlleluia!\nChrist, a while to mortals giv'n,\nAlleluia!\nEnters now the highest heav'n:\nAlleluia!\n\n2.\nThere for Him high triumph waits:\nAlleluia!\nLift your heads, eternal gates;\nAlleluia!\nChrist hath conquered death and sin;\nAlleluia!\nTake the King of glory in:\nAlleluia!\n\n3.\nLo, the heav'n its Lord receives,\nAlleluia!\nYet He loves the earth He leaves;\nAlleluia!\nThough returning to His throne,\nAlleluia!\nStill He calls mankind His own:\nAlleluia!\n\n4.\nLord, though parted from our sight,\nAlleluia!\nFar above the starry height,\nAlleluia!\nGrant our hearts may thither rise,\nAlleluia!\nSeeking Thee above the skies:\nAlleluia!\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 4.320374965667725,
-    "timestamp": "2025-10-30T17:12:24.187812",
+    "filename": "111.png",
     "image_path": "merge/111.png",
-    "filename": "111.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 4.320374965667725,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:12:24.187812"
   }
 }

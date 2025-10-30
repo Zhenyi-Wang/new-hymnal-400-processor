@@ -4,18 +4,18 @@
   "title": "SEE THE CONQUEROR MOUNTS IN TRIUMPH",
   "subtitle": "IN BABILONE",
   "meter_name": "8. 7. 8. 7. D.",
-  "theme": "Jesus > the Saviour > His Ascension",
+  "theme": "Jesus the Saviour > His Ascension",
   "lyrics_author": "Christopher Wordsworth 1862",
   "music_author": "Dutch traditional melody",
   "lyrics": "1.\nSee the Conqueror mounts in triumph;\nSee the King in royal state,\nRiding on the clouds, His chariot,\nTo His heavenly palace gate!\nHark! the choirs of angel voices\nJoyful alleluias sing,\nAnd the portals high are lifted\nTo receive their heavenly King.\n\n2.\nWho is this that comes in glory,\nWith the trump of jubilee?\nLord of battles, God of armies,\nHe has gained the victory;\nHe who on the cross did suffer,\nHe who from the grave arose,\nHe has vanquished sin and Satan,\nHe by death has spoiled His foes!\n\n3.\nThou has raised our human nature\nOn the clouds to God's right hand:\nThere we sit in heavenly places,\nThere with Thee in glory stand.\nJesus reigns, adored by angels;\nMan with God is on the throne;\nMighty Lord, in Thine ascension,\nWe by faith behold our own.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.574165105819702,
-    "timestamp": "2025-10-30T17:12:30.762326",
+    "filename": "112.png",
     "image_path": "merge/112.png",
-    "filename": "112.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.574165105819702,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:12:30.762326"
   }
 }

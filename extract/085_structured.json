@@ -4,18 +4,18 @@
   "title": "SING IT OUT WITH A SHOUT",
   "subtitle": "SING IT OUT WITH A SHOUT",
   "meter_name": "Irregular Ref.",
-  "theme": "Jesus > the Saviour > His Birth",
+  "theme": "Jesus the Saviour > His Birth",
   "lyrics_author": "Robert Lowry 1826-1899",
   "music_author": "Robert Lowry 1826-1899",
   "lyrics": "1.\nSing it out with a shout,\nHallelujah!\nOn the plains of Bethlehem the angels sing,\nFor the Lord is come, Hallelujah!\nAnd the heavens with gladness ring;\nO hear the music of the heavenly host,\nThey bring good tidings to the sinner lost.\n\n[Refrain]\nSing it out, sing it out with a shout,\nFor the Lord is come, Hallelujah!\nSing it out with a shout,\nFor the Lord is come to reign.\n\n2.\nSing it out with a shout,\nHallelujah!\nTill the world shall listen to the angels' song;\nLet the seas be glad, Hallelujah!\nAnd the hills the sound prolong;\nGo forth, ye heralds, and the tidings tell\nThat Christ the Saviour is Immanuel.\n\n[Refrain]\nSing it out, sing it out with a shout,\nFor the Lord is come, Hallelujah!\nSing it out with a shout,\nFor the Lord is come to reign.\n\n3.\nSing it out with a shout,\nHallelujah!\nFor the world is waiting for the joyful sound;\nAll the angels sing, Hallelujah!\nAnd the glory shines around;\nTo every creature you may now proclaim\nA free salvation in the Saviour's name.\n\n[Refrain]\nSing it out, sing it out with a shout,\nFor the Lord is come, Hallelujah!\nSing it out with a shout,\nFor the Lord is come to reign.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 7.746530771255493,
-    "timestamp": "2025-10-30T17:09:41.196240",
+    "filename": "085.png",
     "image_path": "merge/085.png",
-    "filename": "085.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 7.746530771255493,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:09:41.196240"
   }
 }

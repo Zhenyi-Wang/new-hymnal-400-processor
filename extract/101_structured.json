@@ -4,18 +4,18 @@
   "title": "MY HEART LOOKS IN FAITH*",
   "subtitle": "SONG OF THE YANG-ZE BOATMAN",
   "meter_name": "5. 5. 6. 5.",
-  "theme": "Jesus > the Saviour\nHis Passion",
+  "theme": "Jesus the Saviour > His Passion",
   "lyrics_author": "Tzu-chen Chao 1931\ntr. Frank W. Price 1953",
   "music_author": "Chinese folk song\narr. Bliss Wiant 1934",
   "lyrics": "1.\nMy heart looks in faith To the\nLamb Divine;\nHis precious blood flows down\nFor these sins of mine.\n\n2.\nMy heart looks in hope To the\nSon of God;\nHe saves me, He leads me\nOn the road He trod.\n\n3.\nMy heart looks in love To Jesus\nmy Friend;\nHe does my soul strengthen\nAnd my life defend.\n\n4.\nFaith and hope and love, All to\nChrist I give;\nHis soldier I will be\nSo long as I live.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 7.3953492641448975,
-    "timestamp": "2025-10-30T17:11:20.924763",
+    "filename": "101.png",
     "image_path": "merge/101.png",
-    "filename": "101.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 7.3953492641448975,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:11:20.924763"
   }
 }

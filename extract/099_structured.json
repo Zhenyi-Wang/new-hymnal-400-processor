@@ -4,18 +4,18 @@
   "title": "BENEATH THE CROSS OF JESUS",
   "subtitle": "ST. CHRISTOPHER",
   "meter_name": "7. 6. 8. 6. 8. 6. 8. 6.",
-  "theme": "Jesus > the Saviour His Passion",
+  "theme": "Jesus the Saviour > His Passion",
   "lyrics_author": "Elizabeth C. Clephane 1868",
   "music_author": "Frederick C. Maker 1881",
   "lyrics": "1.\nBeneath the cross of Jesus I gladly take my stand;\nThe shadow of a mighty rock Within a weary land,\nA home within the wilderness, A rest upon the way,\nFrom the burning of the noon-tide heat And the burden of the day.\n\n2.\nUpon that cross of Jesus My eyes at times can see\nThe very dying form of One Who suffered there for me;\nAnd from my smitten heart, with tears, Two wonders I confess:\nThe wonders of His glorious love And my unworthiness.\n\n3.\nI take, O cross, Thy shadow For my abiding place;\nI ask no other sunshine than The sunshine of His face;\nContent to let the world go by, To know no gain or loss,\nMy sinful self my only shame, My glory all the cross.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 4.96570086479187,
-    "timestamp": "2025-10-30T17:11:07.329374",
+    "filename": "099.png",
     "image_path": "merge/099.png",
-    "filename": "099.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 4.96570086479187,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:11:07.329374"
   }
 }

@@ -10,12 +10,12 @@
   "lyrics": "1.\nLet our gladness have no end,\nHallelujah!\nFor to earth did Christ descend.\nHallelujah!\n\n(Refrain)\nOn this day God gave us\nChrist, His Son, to save us;\nCome to save us, Hallelujah!\n\n2.\nSee, the loveliest blooming rose,\nHallelujah!\nFrom the branch of Jesse grows.\nHallelujah!\n\n(Refrain)\nOn this day God gave us\nChrist, His Son, to save us;\nCome to save us, Hallelujah!\n\n3.\nInto flesh is made the Word,\nHallelujah!\nHe, our refuge and our Lord.\nHallelujah!\n\n(Refrain)\nOn this day God gave us\nChrist, His Son, to save us;\nCome to save us, Hallelujah!\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 5.8084704875946045,
-    "timestamp": "2025-10-30T17:09:47.005219",
+    "filename": "086.png",
     "image_path": "merge/086.png",
-    "filename": "086.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 5.8084704875946045,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:09:47.005219"
   }
 }

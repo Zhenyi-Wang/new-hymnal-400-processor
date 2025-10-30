@@ -4,18 +4,18 @@
   "title": "YE GATES, LIFT UP YOUR HEADS",
   "subtitle": "ST. GEORGE OF EDINBURGH",
   "meter_name": "14. 14. 14. 14. with Coda",
-  "theme": "Jesus > the Saviour > His Ascension",
+  "theme": "Jesus the Saviour > His Ascension",
   "lyrics_author": "Scottish Psalter 1650",
   "music_author": "Andrew M. Thomson 1778-1831",
   "lyrics": "1.\nYe gates, lift up your heads on high;\nye doors that last for aye,\nBe lifted up, that so the King of glory enter may.\nBut who of glory is the King?\nThe mighty Lord is this,\nE'en that same Lord that strong in might and great in glory is.\n\n2.\nYe gates, lift up your heads; ye doors, doors that do last for aye,\nBe lifted up, that so the King of glory enter may.\nBut who is he that is the King of glory? who is this?\nThe Lord is hosts, and none but he the King of glory is.\n\nAllelulia! Allelulia! Allelulia! Allelulia!\n\nAllelulia! Amen! Amen! Amen!",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.481844425201416,
-    "timestamp": "2025-10-30T17:12:37.244636",
+    "filename": "113.png",
     "image_path": "merge/113.png",
-    "filename": "113.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.481844425201416,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:12:37.244636"
   }
 }

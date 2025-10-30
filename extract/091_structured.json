@@ -4,18 +4,18 @@
   "title": "MY STUBBORN WILL AT LAST HATH YIELDED",
   "subtitle": "SWEET WILL OF GOD",
   "meter_name": "9. 8. 9. 8. Ref.",
-  "theme": "Jesus > the Saviour > His Passion",
+  "theme": "Jesus the Saviour > His Passion",
   "lyrics_author": "Lelia N. Morris 1862-1929",
   "music_author": "Lelia N. Morris 1862-1929",
   "lyrics": "1.\nMy stubborn will at last hath yielded;\nI would be Thine and Thine alone;\nBut this the prayer my lips are bringing,\nLord, let in me Thy will be done.\n\n[Refrain]\nSweet will of God, still fold me closer,\nTill I am wholly lost in Thee.\n\n2.\nI'm tired of sin, footsore and weary,\nThe darksome path hath dreary grown,\nBut now a light has ris'n to cheer me;\nI find in Thee my Star, my Sun.\n\n[Refrain]\nSweet will of God, still fold me closer,\nTill I am wholly lost in Thee.\n\n3.\nThy precious will, O conquering Saviour,\nDoth now embrace and compass me;\nAll discords hushed, my peace a river,\nMy soul a prisoned bird set free.\n\n[Refrain]\nSweet will of God, still fold me closer,\nTill I am wholly lost in Thee.\n\n4.\nShut in with Thee, O Lord, for ever,\nMy wayward feet on more to roam;\nWhat power from Thee my soul can sever?\nThy centre of God's will my home.\n\n[Refrain]\nSweet will of God, still fold me closer,\nTill I am wholly lost in Thee.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 5.316833019256592,
-    "timestamp": "2025-10-30T17:10:18.304663",
+    "filename": "091.png",
     "image_path": "merge/091.png",
-    "filename": "091.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 5.316833019256592,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:10:18.304663"
   }
 }

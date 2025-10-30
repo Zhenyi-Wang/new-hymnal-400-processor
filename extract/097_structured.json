@@ -10,12 +10,12 @@
   "lyrics": "1.\nO sacred Head, now wounded,\nWith grief and shame weighed down,\nNow scornfully surrounded\nWith thorns, Thy only crown,\nO sacred Head, now wounded,\nWith grief and shame weighed down,\nNow scornfully surrounded\nWith thorns, Thy only crown,\nHow art Thou pale with anguish,\nWith sore abuse and scorn!\nHow does that visage languish\nWhich once was bright as morn!\n\n2.\nWhat Thou, my Lord, hast suffered,\nWas all for sinners' gain;\nMine, mine was the transgression,\nBut Thine the deadly pain.\nMine, mine was the transgression,\nBut Thine the deadly pain.\nLo, here I fall, my Saviour!\n'Tis I deserve Thy place;\nLook on me with Thy favour,\nVouchsafe to me Thy grace.\n\n3.\nBe near me, Lord, when dying,\nO show Thyself to me;\nAnd, for my succour flying,\nCome, Lord, to set me free;\nAnd, for my succour flying,\nCome, Lord, to set me free;\nThese eyes, new faith receiving,\nFrom Jesus shall not move;\nFor he who dies believing,\nDies safely thro' Thy love.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 4.627289772033691,
-    "timestamp": "2025-10-30T17:10:55.072602",
+    "filename": "097.png",
     "image_path": "merge/097.png",
-    "filename": "097.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 4.627289772033691,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:10:55.072602"
   }
 }

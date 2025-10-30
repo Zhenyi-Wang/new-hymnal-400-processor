@@ -4,18 +4,18 @@
   "title": "CHRIST AROSE",
   "subtitle": "CHRIST AROSE",
   "meter_name": "6. 5. 6. 4. Ref.",
-  "theme": "Jesus > the Saviour > His Resurrection",
+  "theme": "Jesus the Saviour > His Resurrection",
   "lyrics_author": "Robert Lowry 1875",
   "music_author": "Robert Lowry 1875",
   "lyrics": "1.\nLow in the grave He lay,\nJesus my Saviour!\nWaiting the coming day,\nJesus my Lord!\n\n[Refrain]\nUp from the grave He arose,\nWith a mighty triumph o'er His foes;\nHe arose a victor from the dark domain,\nAnd He lives for ever with His saints to reign.\nHe arose! He arose!\nHallelujah! Christ arose!\n\n2.\nVainly they watch His bed,\nJesus my Saviour!\nVainly they seal the dead,\nJesus my Lord!\n\n[Refrain]\nUp from the grave He arose,\nWith a mighty triumph o'er His foes;\nHe arose a victor from the dark domain,\nAnd He lives for ever with His saints to reign.\nHe arose! He arose!\nHallelujah! Christ arose!\n\n3.\nDeath cannot keep his prey,\nJesus my Saviour!\nHe tore the bars away,\nJesus my Lord!\n\n[Refrain]\nUp from the grave He arose,\nWith a mighty triumph o'er His foes;\nHe arose a victor from the dark domain,\nAnd He lives for ever with His saints to reign.\nHe arose! He arose!\nHallelujah! Christ arose!\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 4.484715700149536,
-    "timestamp": "2025-10-30T17:12:02.989947",
+    "filename": "108.png",
     "image_path": "merge/108.png",
-    "filename": "108.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 4.484715700149536,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:12:02.989947"
   }
 }

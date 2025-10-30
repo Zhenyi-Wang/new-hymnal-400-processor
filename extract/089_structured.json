@@ -4,18 +4,18 @@
   "title": "'TIS MIDNIGHT, AND ON OLIVE'S BROW",
   "subtitle": "OLIVE'S BROW",
   "meter_name": "L. M.",
-  "theme": "Jesus > the Saviour > His Passion",
+  "theme": "Jesus the Saviour > His Passion",
   "lyrics_author": "William Bingham Tappan 1822",
   "music_author": "William Batchelder Bradbury 1853",
   "lyrics": "1.\n'Tis midnight, and on Olive's brow\nThe star is dimmed that lately shone;\n'Tis midnight, in the garden now,\nThe suffering Saviour prays alone.\n\n2.\n'Tis midnight, and from all removed,\nThe Saviour wrestles lone with fears;\nE'en that disciple whom He loved\nHeeds not his Master's grief and tears.\n\n3.\n'Tis midnight, and for others' guilt,\nThe Man of Sorrows weeps in blood;\nYet He that hath in anguish knelt\nIs not forsaken by His God.\n\n4.\n'Tis midnight, and from heavenly plains\nIs borne the song that angels know;\nUnheard by mortals are the strains\nThat sweetly soothe the Saviour's woe.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 4.966265439987183,
-    "timestamp": "2025-10-30T17:10:05.274555",
+    "filename": "089.png",
     "image_path": "merge/089.png",
-    "filename": "089.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 4.966265439987183,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:10:05.274555"
   }
 }

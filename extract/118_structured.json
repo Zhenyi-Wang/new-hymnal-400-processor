@@ -4,18 +4,18 @@
   "title": "WHEN HE COMETH, WHEN HE COMETH",
   "subtitle": "PRECIOUS JEWELS (WHEN HE COMETH)",
   "meter_name": "8. 6. 8. 5. Ref.",
-  "theme": "Jesus > the Saviour > His Return",
+  "theme": "Jesus the Saviour > His Return",
   "lyrics_author": "William O. Cushing 1866",
   "music_author": "George F. Root 1820-1895",
   "lyrics": "1.\nWhen He cometh, when He cometh,\nTo make up His jewels.\nAll His jewels, precious jewels,\nHis loved and His own.\n\n[Refrain]\nLike the stars of the morning,\nHis bright crown adorning.\nThey shall shine in their beauty,\nBright gems for His crown.\n\n2.\nHe will gather, He will gather,\nThe gems for His Kingdom.\nAll the pure ones, all the bright ones,\nHis loved and His own.\n\n[Refrain]\nLike the stars of the morning,\nHis bright crown adorning.\nThey shall shine in their beauty,\nBright gems for His crown.\n\n3.\nLittle children, little children\nWho love their Redeemer,\nAre the jewels, precious jewels,\nHis loved and His own.\n\n[Refrain]\nLike the stars of the morning,\nHis bright crown adorning.\nThey shall shine in their beauty,\nBright gems for His crown.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 5.4984214305877686,
-    "timestamp": "2025-10-30T17:13:08.779772",
+    "filename": "118.png",
     "image_path": "merge/118.png",
-    "filename": "118.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 5.4984214305877686,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:13:08.779772"
   }
 }
