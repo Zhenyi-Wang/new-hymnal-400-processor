@@ -1,0 +1,21 @@
+{
+  "index": "265",
+  "hymn_number": "265",
+  "title": "FOLLOW ON",
+  "subtitle": "FOLLOW ON",
+  "meter_name": "12. 12. 13. 11. Ref.",
+  "theme": "Devotional > Following Divine Guidance",
+  "lyrics_author": "William O. Cushing 1823-1902",
+  "music_author": "Robert Lowry 1826-1899",
+  "lyrics": "1.\nDown in the valley with my Saviour I would go,\nWhere the flowers are blooming and the sweet waters flow;\nEverywhere He leads me I would follow, follow on,\nWalking in His footsteps till the crown be won.\n\n[Refrain]\nFollow! follow! I would follow Jesus!\nAnywhere, everywhere, I would follow on!\nFollow! follow! I would follow Jesus!\nAnywhere He leads me I would follow on!\n\n2.\nDown in the valley with my Saviour I would go,\nWhere the storms are sweeping and the dark waters flow;\nWith His hand to lead me I will never, never fear,\nDangers cannot fright me if my Lord is near.\n\n[Refrain]\nFollow! follow! I would follow Jesus!\nAnywhere, everywhere, I would follow on!\nFollow! follow! I would follow Jesus!\nAnywhere He leads me I would follow on!\n\n3.\nDown in the valley, or upon the mountain steep,\nClose beside my Saviour would my soul ever keep;\nHe will lead me safely in the path that He has trod,\nUp to where they gather on the hills of God.\n\n[Refrain]\nFollow! follow! I would follow Jesus!\nAnywhere, everywhere, I would follow on!\nFollow! follow! I would follow Jesus!\nAnywhere He leads me I would follow on!\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 5.868116855621338,
+    "timestamp": "2025-10-30T17:28:59.832340",
+    "image_path": "merge/265.png",
+    "filename": "265.png"
+  }
+}

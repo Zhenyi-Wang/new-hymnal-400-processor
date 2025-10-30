@@ -1,0 +1,21 @@
+{
+  "index": "241",
+  "hymn_number": "241",
+  "title": "HARK, MY SOUL! IT IS THE LORD!",
+  "subtitle": "ST. BEES",
+  "meter_name": "7. 7. 7. 7.",
+  "theme": "Devotional > Gracious Love of our Lord",
+  "lyrics_author": "William Cowper 1768",
+  "music_author": "John Bacchus Dykes 1862",
+  "lyrics": "1.\nHark, my soul! it is the Lord;\n'Tis thy Saviour, hear His word;\nJesus speaks, and speaks to thee,\n\"Say, poor sinner, lov'st thou Me?\"\n\n2.\n\"I delivered thee when bound,\nAnd, when wounded, healed thy wound;\nSought thee wandering, set thee right,\nTurned thy darkness into light.\"\n\n3.\n\"Can a woman's tender care\nCease towards the child she bare?\nYes, she may forgetful be,\nYet will I remember thee.\"\n\n4.\n\"Mine is an unchanging love,\nHigher than the heights above;\nDeeper than the depths beneath,\nFree and faithful, strong as death.\"\n\n5.\n\"Thou shalt see my glory soon,\nWhen the work of grace is done;\nPartner of my throne shalt be:\nSay, poor sinner, lov'st thou Me?\"\n\n6.\nLord, it is my chief complaint\nThat my love is weak and faint;\nYet I love Thee, and adore;\nO for grace to love Thee more!\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.8306567668914795,
+    "timestamp": "2025-10-30T17:26:22.707924",
+    "image_path": "merge/241.png",
+    "filename": "241.png"
+  }
+}

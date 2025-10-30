@@ -1,0 +1,21 @@
+{
+  "index": "139",
+  "hymn_number": "139",
+  "title": "O DAY OF REST AND GLADNESS",
+  "subtitle": "MENDEBRAS",
+  "meter_name": "7. 6. 7. 6. D.",
+  "theme": "Church life > Public worship, Meetings",
+  "lyrics_author": "Christopher Wordsworth 1862",
+  "music_author": "traditional German melody\narr. Lowell Mason 1839",
+  "lyrics": "1.\nO day of rest and gladness,\nO day of joy and light,\nO balm of care and sadness,\nMost beautiful, most bright:\nOn thee, the high and lowly,\nThro' ages joined in tune,\nSing \"Holy, holy, holy,\"\nTo the great God Triune.\n\n2.\nOn thee at the creation\nThe light first had its birth;\nOn thee, for our salvation,\nChrist rose from depths of earth;\nOn thee, our Lord, victorious,\nThe Spirit sent from heav'n,\nAnd thus on thee, most glorious,\nA triple light was giv'n.\n\n3.\nNew graces ever gaining\nFrom this our day of rest,\nWe reach the rest remaining\nTo spirits of the blest.\nTo Holy Ghost be praises,\nTo Father and to Son;\nThe church her voice upraises\nTo Thee, blest Three in One.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 7.515692710876465,
+    "timestamp": "2025-10-30T17:15:27.346433",
+    "image_path": "merge/139.png",
+    "filename": "139.png"
+  }
+}

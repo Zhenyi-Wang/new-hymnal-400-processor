@@ -1,0 +1,21 @@
+{
+  "index": "016",
+  "hymn_number": "16",
+  "title": "GRACIOUS GOD, OUR FATHER**",
+  "subtitle": "LOVING FATHER",
+  "meter_name": "Irregular",
+  "theme": "Adoration and praise > The Father",
+  "lyrics_author": "Shao-yun Zhao 1981\ntr. Jeane Harper",
+  "music_author": "Bao-heng Zhao 1981\nharm. Sheng-ben Lin 1981",
+  "lyrics": "1.\nHow can I truly say how grateful I am?\nGod is my loving heavenly Father.\nHe knows my weakness,\nHe knows my pains, day by day He comforts, guides and cares for me.\nAnd there's more than this,\nHe's preparing me, step by step I'm nearing heav'n with Him.\n\n[Refrain]\nGlory to our God!\n\n2.\nLife that is really living comes to me from God,\nturning fears and worries into trust and clarity.\nTroubles turn to peace, anxieties to joy,\nfrom confusion He leads into Hallelujah! Hallelujah!\nThro' my gracious Father I am blessed.\n\n[Refrain]\nGlory to our God!\n\n3.\nPromises are there, they're hidden in His Word,\nmany different promises for all His Church.\nAsk and you'll receive, then seek and you shall find,\nif you knock, the door will surely open.\nKnow that you need faith, Know that God will near,\nyou will be surprised to have such peace.\n\n[Refrain]\nGlory to our God!\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 5.904424667358398,
+    "timestamp": "2025-10-30T17:02:14.316164",
+    "image_path": "merge/016.png",
+    "filename": "016.png"
+  }
+}

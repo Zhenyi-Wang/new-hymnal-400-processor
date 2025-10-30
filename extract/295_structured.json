@@ -1,0 +1,21 @@
+{
+  "index": "295",
+  "hymn_number": "295",
+  "title": "I HEARD THE VOICE OF JESUS SAY",
+  "subtitle": "GERALD (INVITATION)",
+  "meter_name": "C. M. D.",
+  "theme": "Devotional > Peace and Joy",
+  "lyrics_author": "Horatius Bonar 1846",
+  "music_author": "Louis Spohr 1784-1859",
+  "lyrics": "1.\nI heard the voice of Jesus say,\n\"Come unto Me and rest;\nLay down, thou weary one, lay down Thy head upon My breast.\"\nI came to Jesus as I was,\nWeary and worn and sad;\nI found in Him a resting place,\nAnd He has made me glad.\n\n2.\nI heard the voice of Jesus say,\n\"Behold, I freely give\nThe living water; thirsty one,\nStoop down, and drink, and live.\"\nI came to Jesus, and I drank\nOf that life-giving stream;\nMy thirst was quench'd, my soul revived,\nAnd now I live in Him.\n\n3.\nI heard the voice of Jesus say,\n\"I am this dark world's Light;\nLook unto Me, thy morn shall rise,\nAnd all thy day be bright.\"\nI looked to Jesus, and I found\nIn Him my Star, my Sun;\nAnd in that Light of life I'll walk,\nTill trav'ling days are done.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 5.090158462524414,
+    "timestamp": "2025-10-30T17:32:28.303888",
+    "image_path": "merge/295.png",
+    "filename": "295.png"
+  }
+}

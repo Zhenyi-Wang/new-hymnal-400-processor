@@ -1,0 +1,21 @@
+{
+  "index": "075",
+  "hymn_number": "75",
+  "title": "JOY TO THE WORLD! THE LORD IS COME",
+  "subtitle": "ANTIOCH",
+  "meter_name": "C. M.",
+  "theme": "Jesus the Saviour > His Birth",
+  "lyrics_author": "based on Psalm 98\nIsaac Watts 1719",
+  "music_author": "arr. from George Frederick Handel 1742\nby Lowell Mason 1830",
+  "lyrics": "1.\nJoy to the world! The Lord is come:\nLet earth receive her King;\nLet every heart prepare Him room,\nAnd heaven and nature sing,\nAnd heaven and nature sing,\nAnd heaven, and heaven and nature sing.\n\n2.\nJoy to the earth! the Saviour reigns:\nLet men their songs employ;\nWhile fields and floods, rocks, hills, and plains\nRepeat the sounding joy,\nRepeat the sounding joy,\nRepeat, repeat the sounding joy.\n\n3.\nNo more let sins and sorrows grow,\nNor thorns infest the ground;\nHe comes to make His blessings flow\nFar as the curse is found,\nFar as the curse is found,\nFar as, far as the curse is found.\n\n4.\nHe rules the world with truth and grace,\nAnd makes the nations prove\nThe glories of His righteousness,\nAnd wonders of His love,\nAnd wonders of His love,\nAnd wonders, wonders of His love.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 5.456539154052734,
+    "timestamp": "2025-10-30T17:08:33.705812",
+    "image_path": "merge/075.png",
+    "filename": "075.png"
+  }
+}

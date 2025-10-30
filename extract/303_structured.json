@@ -1,0 +1,21 @@
+{
+  "index": "303",
+  "hymn_number": "303",
+  "title": "JESUS, THE CALM THAT FILLS MY BREAST",
+  "subtitle": "WARATAH",
+  "meter_name": "L. M.",
+  "theme": "Devotional > Peace and Joy",
+  "lyrics_author": "Frank M. North 1850-1935",
+  "music_author": "Moses Smith Cross 1854-1911",
+  "lyrics": "1.\nJesus, the calm that fills my breast,\nOnly with Thee I know such rest:\nJoyful content, unclouded peace\nTo loving hearts God will release.\n\n2.\nO weary soul, receive God's balm:\nAffliction turns to sweetest calm:\nSheltering 'neath His gracious arm\nFrom fierce foe I fear no harm.\n\n3.\nIn desert lone I will not fear,\nCross ocean's wave I'll bravely steer,\nThe future face with tranquil heart,\nFor God will not from me depart.\n\n4.\nJesus will e'er my leader be,\nIn darkest grief He comforts me,\nThe loneliness His friendship mine,\nMy Saviour, Counsellor divine.\n\n5.\nMy strength and time are His to fill,\nMy heart will trust His holy will:\nI will in peace my praise afford,\nAwaiting quietly on my Lord.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 4.422470808029175,
+    "timestamp": "2025-10-30T17:33:17.158058",
+    "image_path": "merge/303.png",
+    "filename": "303.png"
+  }
+}

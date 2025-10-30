@@ -1,0 +1,21 @@
+{
+  "index": "190",
+  "hymn_number": "190",
+  "title": "BIRTHDAY GREETINGS WE BRING YOU**",
+  "subtitle": "BIRTHDAY GREETINGS",
+  "meter_name": "7. 7. 7. 7. Ref.",
+  "theme": "Church life > Birthday",
+  "lyrics_author": "Xue-xin Wang 1982",
+  "music_author": "Xin-tian Zhang 1982\narr. Wen-in Ng 1994",
+  "lyrics": "1.\nBirthday greetings we bring you,\nThanking God for mercies wide;\nTreasure well your future bright,\nForward march to seek God's way,\nLead each moment by God's hand.\n\n[Refrain]\nSongs of praise for you we raise,\nLauding God for boundless grace.\n\n2.\nTreasure well your future bright,\nChallenge self, hard working be;\nSearch out truth and learn to win,\nTo all people give your aid.\n\n[Refrain]\nSongs of praise for you we raise,\nLauding God for boundless grace.\n\n3.\nYour whole self commit to God,\nAs a pilgrim forge ahead;\nKeep God's law, serve human kind,\nAs a candle always shine.\n\n[Refrain]\nSongs of praise for you we raise,\nLauding God for boundless grace.\n\n4.\nFriend and kin with you rejoice,\nGo with strength from day to day;\nLoving God with all your might,\nEnjoying all your years ahead.\n\n[Refrain]\nSongs of praise for you we raise,\nLauding God for boundless grace.\n\n5.\nSet God's word upon your heart,\nFollow close our sages, saints;\nIn your living show forth Christ,\nEach day His great love reveal.\n\n[Refrain]\nSongs of praise for you we raise,\nLauding God for boundless grace.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 7.38412880897522,
+    "timestamp": "2025-10-30T17:20:51.830480",
+    "image_path": "merge/190.png",
+    "filename": "190.png"
+  }
+}

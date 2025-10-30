@@ -1,0 +1,21 @@
+{
+  "index": "313",
+  "hymn_number": "313",
+  "title": "O, TO BE LIKE THEE",
+  "subtitle": "CHRISTLIKENESS",
+  "meter_name": "10. 9. 10. 9. Ref.",
+  "theme": "Devotional > Forward with Jesus",
+  "lyrics_author": "Thomas O. Chisholm 1866-1960",
+  "music_author": "William J. Kirkpatrick 1838-1921",
+  "lyrics": "1.\nOh, to be like Thee! blessed Redeemer,\nThis is my constant longing and prayer.\nGladly I'll forfeit all of earth's treasures,\nJesus, Thy perfect likeness to wear.\n\n[Refrain]\nOh, to be like Thee! Oh, to be like Thee,\nblessed Redeemer, pure as Thou art!\nCome in Thy sweetness, come in Thy fullness;\nStamp Thine own image deep in my heart.\n\n2.\nOh, to be like Thee! Lord, I am coming,\nNow to receive th'anointing divine;\nAll that I am and have I am bringing,\nLord, from this moment all shall be Thine.\n\n[Refrain]\nOh, to be like Thee! Oh, to be like Thee,\nblessed Redeemer, pure as Thou art!\nCome in Thy sweetness, come in Thy fullness;\nStamp Thine own image deep in my heart.\n\n3.\nOh, to be like Thee! While I am pleading,\nPour out Thy Spirit, fill with Thy love;\nMake me a temple deemed to receive You;\nFit me for life and heaven above.\n\n[Refrain]\nOh, to be like Thee! Oh, to be like Thee,\nblessed Redeemer, pure as Thou art!\nCome in Thy sweetness, come in Thy fullness;\nStamp Thine own image deep in my heart.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.640374660491943,
+    "timestamp": "2025-10-30T17:34:22.656932",
+    "image_path": "merge/313.png",
+    "filename": "313.png"
+  }
+}

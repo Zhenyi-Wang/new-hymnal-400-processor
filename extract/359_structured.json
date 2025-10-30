@@ -1,0 +1,21 @@
+{
+  "index": "359",
+  "hymn_number": "359",
+  "title": "GOD MAKE MY LIFE A LITTLE LIGHT",
+  "subtitle": "NOX PRAECESSIT",
+  "meter_name": "C. M.",
+  "theme": "Devotional > Loyalty and Service",
+  "lyrics_author": "Matilda Barbara Betham-Edwards 1836-1911",
+  "music_author": "Jean Baptiste Calkin 1875",
+  "lyrics": "1.\nGod make my life a little light\nWith burneth bright,\nWherever I may go.\n\n2.\nGod make my life a little flower\nThat giveth joy to all;\nContent to bloom in native bower,\nAlthough the place be small.\n\n3.\nGod make my life a little song\nThat comforteth the sad;\nThat helpeth others to be strong,\nAnd makes the singer glad.\n\n4.\nGod make my life a little staff\nWhere on the weak may rest;\nThat so what health and strength I have\nMay serve my neighbours best.\n\n5.\nGod make my life a little hymn\nOf tenderness and praise;\nOf faith that never waxeth dim,\nIn all His wondrous ways.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 3.776874303817749,
+    "timestamp": "2025-10-30T17:39:26.392991",
+    "image_path": "merge/359.png",
+    "filename": "359.png"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "index": "398",
+  "hymn_number": "398",
+  "title": "GLORY TO GOD",
+  "subtitle": "GLORY TO GOD IN THE HIGHEST",
+  "meter_name": "Irregular",
+  "theme": "Special Canticles > Canticles",
+  "lyrics_author": "William B. Bradbury 1816-1868",
+  "music_author": "William B. Bradbury 1816-1868",
+  "lyrics": "1.\nGlory to God in the highest!\nGlory to God!\nGlory to God!\nGlory to God in the highest.\nPraise Him for evermore.\nPraise Him from whom all blessing flow.\nPraise Him all creatures here below.\nPraise Him above ye heavenly host.\nPraise Father, Son, and Holy Ghost.\nGlory to God in the highest.\nGlory to God in the highest.\nGlory! Glory! Glory! Glory!\nGlory to God in the highest.\nGlory! Glory!\nGlory! Glory! Glory to God in the highest.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.248487710952759,
+    "timestamp": "2025-10-30T17:43:43.637248",
+    "image_path": "merge/398.png",
+    "filename": "398.png"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "index": "195",
+  "hymn_number": "195",
+  "title": "FRIENDS OF YEARS WITH JUST ONE HEART*",
+  "subtitle": "YANG GUAN SAN DIE",
+  "meter_name": "7. 7. 7. 7. Ref.",
+  "theme": "Church life > Farewell",
+  "lyrics_author": "Ernest Y. L. Yang 1933\ntr. Frank W. Price 1953",
+  "music_author": "Ancient Chinese chin tune\nharm. Ernest Y. L. Yang 1934",
+  "lyrics": "1.\nFriends of years with just one heart\nMust now say farewell and part;\nUnsure when again we meet,\nThese last hours are yet more sweet.\n\n[Refrain]\nMay our loving God guide thee,\nguard thee, O'er hill and deep sea;\nOne we'll always be: One in\nfaith, one in hope, One in fellowship of love.\n\n2.\nIn life partings are our lot,\nYet, thank God, He leaves us not;\nWith Him we'll not lonely fare,\nFor our deepest needs He'll care.\n\n[Refrain]\nMay our loving God guide thee,\nguard thee, O'er hill and deep sea;\nOne we'll always be: One in\nfaith, one in hope, One in fellowship of love.\n\n3.\nJesus was a traveler too,\nPartings, hardships, He well knew.\nFear not then, to take the road,\nHe will share our every load.\n\n[Refrain]\nMay our loving God guide thee,\nguard thee, O'er hill and deep sea;\nOne we'll always be: One in\nfaith, one in hope, One in fellowship of love.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.447824478149414,
+    "timestamp": "2025-10-30T17:21:23.673948",
+    "image_path": "merge/195.png",
+    "filename": "195.png"
+  }
+}

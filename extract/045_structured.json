@@ -1,0 +1,21 @@
+{
+  "index": "045",
+  "hymn_number": "45",
+  "title": "CHRIST THE EVERLASTING LORD**",
+  "subtitle": "EVERLASTING",
+  "meter_name": "Irregular",
+  "theme": "Adoration and praise > The Son",
+  "lyrics_author": "Yi-Han Shen 1982\ntr. Donald Snow 1996 alt.",
+  "music_author": "Lü-ming Hong 1982",
+  "lyrics": "1.\nHave you ever known?\nFrom the first Christ was with God.\nThrough Him all things were created.\nGod the Father works even now,\nChrist is also working still.\nChrist the Everlasting Lord!\n\n2.\nSo deep is Christ's love!\nGod incarnate with humankind.\nLove beyond all depth, all time.\nThrough the cross salvation shines,\nLighting up the universe.\nChrist the Everlasting Lord!\n\n3.\nEver must we seek,\nNever will God fail to reveal.\nLiving water ever flows.\nGod's creation in bright hues,\nPainted by a single hand.\nChrist the Everlasting Lord!\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 5.175224304199219,
+    "timestamp": "2025-10-30T17:05:16.235005",
+    "image_path": "merge/045.png",
+    "filename": "045.png"
+  }
+}

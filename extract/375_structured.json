@@ -1,0 +1,21 @@
+{
+  "index": "375",
+  "hymn_number": "375",
+  "title": "THE SWEET BY AND BY",
+  "subtitle": "SWEET BY AND BY",
+  "meter_name": "9. 9. 9. 9. Ref.",
+  "theme": "Devotional > Heaven and Life Everlasting",
+  "lyrics_author": "Sanford Fillmore Bennett 1836-1898",
+  "music_author": "Joseph P. Webster 1819-1875",
+  "lyrics": "1.\nThere's a land that is fairer than day,\nAnd by faith we can see it afar;\nFor the Father waits over the way,\nTo prepare us a dwelling place there.\n\n[Refrain]\nIn the sweet by and by,\nWe shall meet on that beautiful shore;\nIn the sweet by and by,\nWe shall meet on that beautiful shore.\n\n2.\nWe shall sing on that beautiful shore\nThe melodious songs of the blest,\nAnd our spirits shall sorrow no more,\nNot a sigh for the blessing of rest.\n\n[Refrain]\nIn the sweet by and by,\nWe shall meet on that beautiful shore;\nIn the sweet by and by,\nWe shall meet on that beautiful shore.\n\n3.\nTo our bountiful Father above,\nWe will offer the tribute of praise,\nFor the glorious gift of His love,\nAnd the blessings that hallow our days.\n\n[Refrain]\nIn the sweet by and by,\nWe shall meet on that beautiful shore;\nIn the sweet by and by,\nWe shall meet on that beautiful shore.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 9.59215784072876,
+    "timestamp": "2025-10-30T17:41:18.621583",
+    "image_path": "merge/375.png",
+    "filename": "375.png"
+  }
+}

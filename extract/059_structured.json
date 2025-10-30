@@ -1,0 +1,21 @@
+{
+  "index": "059",
+  "hymn_number": "59",
+  "title": "MAY THE HOLY SPIRIT'S SWORD*",
+  "subtitle": "RU MENG LING",
+  "meter_name": "Irregular",
+  "theme": "Adoration and praise > The Holy Spirit",
+  "lyrics_author": "Tzu-chen Chao 1931\ntr. Frank W. Price 1953",
+  "music_author": "Chinese verse tune\narr. Bliss Wiant 1934",
+  "lyrics": "1. May the Holy Spirit's sword\nPierce my soul's inner shield;\nBid me give up all,\nLet me nothing still board.\nI yield, I yield\nTo Jesus Christ my Lord.\n\n2. May the Holy Spirit pray\nWith wordless sighs for me,\nHelp in my weakness,\nTake my distress away.\nI see, I see,\nChrist can save me today.\n\n3. May the Holy Spirit shine\nLike sunlight from above,\nDrive doubt from my heart,\nSend His life into mine.\nGod's life, God's love,\nLife so great, Love divine.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 7.886870622634888,
+    "timestamp": "2025-10-30T17:06:49.872025",
+    "image_path": "merge/059.png",
+    "filename": "059.png"
+  }
+}

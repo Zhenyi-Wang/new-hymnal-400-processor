@@ -1,0 +1,21 @@
+{
+  "index": "399",
+  "hymn_number": "399",
+  "title": "DOXOLOGY",
+  "subtitle": "OLD HUNDREDTH",
+  "meter_name": "",
+  "theme": "Special Canticles > Canticles",
+  "lyrics_author": "Thomas Ken 1637-1711",
+  "music_author": "Louis Bourgeois 1551",
+  "lyrics": "Praise God from whom all blessings flow;\nPraise Him, all creatures here below;\nPraise Him above, ye heavenly host:\nPraise Father, Son, and Holy Ghost.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 9.711633682250977,
+    "timestamp": "2025-10-30T17:43:53.349296",
+    "image_path": "merge/399.png",
+    "filename": "399.png"
+  }
+}

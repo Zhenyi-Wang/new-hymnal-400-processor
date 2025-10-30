@@ -1,0 +1,21 @@
+{
+  "index": "384",
+  "hymn_number": "384",
+  "title": "PSALM 150*",
+  "subtitle": "MID AUTUMN",
+  "meter_name": "Irregular",
+  "theme": "Special Canticles > Psalms",
+  "lyrics_author": "traditional Chinese melody\narr. John E. Su 1937\nharm. Rong-rong Li",
+  "music_author": "arr. W. H. Wong 1995\nUnison",
+  "lyrics": "Praise ye the Lord, praise ye the Lord!\nPraise God in His sanctuary:\nPraise Him in the firmament of His pow'r.\nPraise Him for His mighty acts.\nPraise Him according to His excellent greatness.\nPraise Him with the sound of the trumpet:\nPraise Him with the psaltery and harp.\nPraise Him with the timbrel and dance:\nPraise Him with stringed instrument and organs.\nPraise Him up on the loud cymbals:\nPraise Him up on the high sounding cymbals.\nLet everything that breathes praise the Lord,\nPraise ye the Lord, praise ye the Lord!\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 11.085650205612183,
+    "timestamp": "2025-10-30T17:42:17.940214",
+    "image_path": "merge/384.png",
+    "filename": "384.png"
+  }
+}

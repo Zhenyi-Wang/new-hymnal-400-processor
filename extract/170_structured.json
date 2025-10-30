@@ -1,0 +1,21 @@
+{
+  "index": "170",
+  "hymn_number": "170",
+  "title": "LEARNING TO BE GOOD SHEPHERD**",
+  "subtitle": "GOOD SHEPHERD",
+  "meter_name": "5. 5. 7. 5. Ref.",
+  "theme": "Church life > Ordination, Church Dedication",
+  "lyrics_author": "Wen-hao Cai 1982\nAnonymous",
+  "music_author": "Lü-fu Yang 1982",
+  "lyrics": "1.\nJesus good shepherd,\nLoving gave His life,\nMaking us all as one flock,\nAnswering His call.\n\n[Refrain]\nI will give my heart,\nI will give my life,\nHumbly learn to be good shepherd.\n\n2.\nListen to His call,\nWillingly we go,\nGiving all to serve the church,\nFaithful to the end.\n\n[Refrain]\nI will give my heart,\nI will give my life,\nHumbly learn to be good shepherd.\n\n3.\nMay God give us strength,\nAdd to us God's grace.\nRod and staff they comfort us,\nOur cup overflows.\n\n[Refrain]\nI will give my heart,\nI will give my life,\nHumbly learn to be good shepherd.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 3.935386896133423,
+    "timestamp": "2025-10-30T17:18:39.424564",
+    "image_path": "merge/170.png",
+    "filename": "170.png"
+  }
+}

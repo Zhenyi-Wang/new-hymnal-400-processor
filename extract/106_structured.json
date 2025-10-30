@@ -1,0 +1,21 @@
+{
+  "index": "106",
+  "hymn_number": "106",
+  "title": "JESUS CHRIST IS RISEN TODAY",
+  "subtitle": "EASTER HYMN",
+  "meter_name": "7. 7. 7. 7. with Alleluia",
+  "theme": "Jesus > the Saviour > His Resurrection",
+  "lyrics_author": "Latin 14th century\ntr. Nahum Tate and\nNicholas Brady c. 1696, vv. 1, 2, 3\nCharles Wesley 1740, v. 4",
+  "music_author": "Worgan, Lyra Davidica 1708\nalt. 1749",
+  "lyrics": "1.\nJesus Christ is ris'n today,\nAlleluia!\nOur triumphant holy day,\nAlleluia!\nWho did once upon the cross,\nAlleluia!\nSuffer to redeem our loss.\nAlleluia!\n\n2.\nHymns of praise then let us sing,\nAlleluia!\nUnto Christ, our heavenly King,\nAlleluia!\nWho endured the cross and grave,\nAlleluia!\nSinners to redeem and save.\nAlleluia!\n\n3.\nBut the pains which He endured,\nAlleluia!\nOur salvation have procured,\nAlleluia!\nNow above the sky He's King,\nAlleluia!\nWhere the angels ever sing:\nAlleluia!\n\n4.\nSing we to our God above:\nAlleluia!\nPraise eternal as His love,\nAlleluia!\nPraise Him, all ye heavenly host,\nAlleluia!\nFather, Son, and Holy Ghost.\nAlleluia!\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.036755084991455,
+    "timestamp": "2025-10-30T17:11:52.294147",
+    "image_path": "merge/106.png",
+    "filename": "106.png"
+  }
+}

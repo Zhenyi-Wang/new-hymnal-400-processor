@@ -1,0 +1,21 @@
+{
+  "index": "370",
+  "hymn_number": "370",
+  "title": "A NEW JERUSALEM WE SEEK*",
+  "subtitle": "NEW CHINA",
+  "meter_name": "8. 6. 8. 6. D.",
+  "theme": "Devotional > Heaven and Life Everlasting",
+  "lyrics_author": "Timothy Tingfang Lew 1933\ntr. Mildred A. Wiant 1966",
+  "music_author": "Bliss Wiant 1935",
+  "lyrics": "1. A new Jerusalem we seek,\nRealm of eternal joy,\nWhere sound not cries of frightened men\nWhom tyrants would destroy.\nOh, when we dream of Thy advent\nOur hearts forget their pain;\nWe nerve us for the bitter fight,\nAnd turn our loss to gain.\n\n2. A new Jerusalem we seek,\nRealm of abundant good;\nIts ruler is the Carpenter\nWho with the poor has stood.\nThere want shall not again prevail,\nThere class shall disappear,\nThere exploitation shall no more\nCause poverty and fear.\n\n3. A new Jerusalem we seek,\nRealm of abiding peace;\nWhere God's own Son, the Crucified,\nMakes hate and strife to cease:\nWhere love receives each race and state\nAnd turns none from the door;\nWhere swords are changed into plowshares,\nAnd men learn war no more.\n\n4. A new Jerusalem we seek,\nRealm of the wise and free,\nUnder the law of God's own Word\nThat was and is to be.\nThere despotism never will\nEnslave the human mind,\nBut face to face with perfect truth\nWe shall all wisdom find.\n\n5. A new Jerusalem we seek,\nRealm of unchanging light;\nOh, when we dream of Thy advent,\nBright hope breaks on our sight.\nGive us a part in Thy great work,\nMake Thou our weak hand strong.\nThy will be done, Thy kingdom come\nAnd triumph over wrong.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 11.868420362472534,
+    "timestamp": "2025-10-30T17:40:43.207048",
+    "image_path": "merge/370.png",
+    "filename": "370.png"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "index": "165",
+  "hymn_number": "165",
+  "title": "GIVE TO YOUR PEOPLE, LORD*",
+  "subtitle": "BREAD OF LIFE",
+  "meter_name": "6. 4. 6. 4. D.",
+  "theme": "Church life > Holy Communion, Breaking the bread",
+  "lyrics_author": "Timothy Tingfang Lew 1934\ntr. Dorothy E. Jones 1974",
+  "music_author": "William F. Sherwin 1877",
+  "lyrics": "1.\nGive to Your people, Lord,\nYour living bread,\nAs once by Galilee\nothers were fed.\nClose to You, Lord, I'd live,\ncleansed of all care;\nSatisfy hunger, Lord,\nwith holy fare.\n\n2.\nI offer humble thanks\nfor living bread,\nFor loving me e'en though\nYour blood was shed.\nThrough Your great sacrifice\nYou set me free\nFor fellowship with You\neternally.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 7.083268642425537,
+    "timestamp": "2025-10-30T17:18:10.847493",
+    "image_path": "merge/165.png",
+    "filename": "165.png"
+  }
+}

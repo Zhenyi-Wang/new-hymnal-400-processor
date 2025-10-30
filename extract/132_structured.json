@@ -1,0 +1,21 @@
+{
+  "index": "132",
+  "hymn_number": "132",
+  "title": "IN CHRIST THERE IS NO EAST OR WEST",
+  "subtitle": "KILMARNOCK",
+  "meter_name": "C. M.",
+  "theme": "Church life > Church, Fellowship",
+  "lyrics_author": "John Oxenham 1908",
+  "music_author": "Neil Dougall 1776-1862",
+  "lyrics": "1.\nIn Christ there is no East or West,\nIn Him no South or North;\nBut one great fellowship of love\nThroughout the whole wide earth.\n\n2.\nIn Him shall true hearts everywhere\nTheir high communion find;\nHis service is the golden cord\nClose binding all mankind.\n\n3.\nJoin hands, then, brothers of the faith,\nWhate'er your race may be!\nWho serves my Father as a son\nIs surely kin to me.\n\n4.\nIn Christ now meet both East and West,\nIn Him meet South and North;\nAll Christian souls are one in Him\nThroughout the whole wide earth.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 5.673784494400024,
+    "timestamp": "2025-10-30T17:14:41.230512",
+    "image_path": "merge/132.png",
+    "filename": "132.png"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "index": "018",
+  "hymn_number": "18",
+  "title": "JOYFUL, JOYFUL, WE ADORE THEE",
+  "subtitle": "HYMN TO JOY",
+  "meter_name": "8. 7. 8. 7. D.",
+  "theme": "Adoration and praise > The Father",
+  "lyrics_author": "Henry Van Dyke 1908",
+  "music_author": "Ludwig van Beethoven 1823\narr. Edward Hodges 1796-1867",
+  "lyrics": "1.\nJoyful, joyful, we adore Thee,\nGod of glory, Lord of love;\nHearts unfold like flowers before Thee,\nOpening to the sun above.\nMelt the clouds of sin and sadness,\nDrive the dark of doubt away;\nGiver of immortal gladness,\nFill us with the light of day.\n\n2.\nAll Thy works with joy surround Thee,\nEarth and heaven reflect Thy rays,\nStars and angels sing around Thee,\nCentre of unbroken praise.\nField and forest, vale and mountain,\nFlowery meadow, flashing sea,\nChanting bird and flowing fountain,\nCall us to rejoice in Thee.\n\n3.\nThou art giving and forgiving,\nEver blessing, ever blest,\nWellspring of the joy of living,\nOcean depth of happy rest!\nThou our Father, Christ our Brother,\nAll who live in love are Thine;\nTeach us how to love each other,\nLift us to the joy divine.\n\n4.\nMortals, join the happy chorus\nWhich the morning stars began;\nFather love is reigning o'er us,\nBrother love binds man to man.\nEver singing, march we onward,\nVictors in the midst of strife,\nJoyful music leads us sunward\nIn the triumph song of life.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 4.869387865066528,
+    "timestamp": "2025-10-30T17:02:24.681301",
+    "image_path": "merge/018.png",
+    "filename": "018.png"
+  }
+}

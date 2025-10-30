@@ -1,0 +1,21 @@
+{
+  "index": "200",
+  "hymn_number": "200",
+  "title": "LORD, THY WORD ABIDETH",
+  "subtitle": "RAVENSHAW",
+  "meter_name": "6. 6. 6. 6.",
+  "theme": "Devotional > Holy Scripture and Prayer",
+  "lyrics_author": "Henry W. Baker 1861",
+  "music_author": "from Ave Hierarchia 1531\nM. Weisse 1480-1534\narr. William H. Monk 1861",
+  "lyrics": "1.\nLord, Thy word abideth,\nAnd our footsteps guideth,\nWho its truth believeth,\nLight and joy receiveth.\n\n2.\nWhen our foes are near us,\nThen Thy word doth cheer us,\nWord of consolation,\nMessage of salvation.\n\n3.\nWhen the storms are o'er us\nAnd dark clouds before us,\nThen its light directeth,\nAnd our way protecteth.\n\n4.\nWho can tell the pleasure,\nWho recount the treasure,\nBy the word imparted,\nTo the simple-hearted?\n\n5.\nWord of mercy, giving\nSuccor to the living,\nWord of life, supplying\nComfort to the dying.\n\n6.\nO, that we discerning\nIts most holy learning,\nLord, may love and fear Thee,\nEvermore be near Thee.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 4.577518701553345,
+    "timestamp": "2025-10-30T17:21:53.140352",
+    "image_path": "merge/200.png",
+    "filename": "200.png"
+  }
+}

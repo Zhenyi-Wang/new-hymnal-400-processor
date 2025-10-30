@@ -1,0 +1,21 @@
+{
+  "index": "183",
+  "hymn_number": "183",
+  "title": "BRILLIANT SPRING PAINTS BEAUTEOUS LANDSCAPES*",
+  "subtitle": "FOUR SEASONS",
+  "meter_name": "8. 7. 8. 7.",
+  "theme": "Church life > New Year and Spring Festival",
+  "lyrics_author": "Zhen-zhang Yang 1929\ntr. Mildred A. Wiant c. 1966",
+  "music_author": "Chia-jen Yang 1934",
+  "lyrics": "1.\nBrilliant spring paints beauteous landscapes,\nFlow'rs abound and grass is green,\nEarnest minds, hearts pure and clean.\n\n2.\nSoft south breezes waft calm summer,\nFoliage spread in lush array.\nHaste to do God's work today.\n\n3.\nAutumn's clear days glow with vigour,\nFruit and grain rich yield have made.\nThese excel gold, pearls and jade.\n\n4.\nSnowflakes bring cold winter weather,\nEarth is silv'ry, chaste and pure.\nCleansed, back to heav'n once more.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 8.04761791229248,
+    "timestamp": "2025-10-30T17:20:05.632118",
+    "image_path": "merge/183.png",
+    "filename": "183.png"
+  }
+}

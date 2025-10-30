@@ -1,0 +1,21 @@
+{
+  "index": "107",
+  "hymn_number": "107",
+  "title": "CHRIST THE LORD IS RISEN TODAY",
+  "subtitle": "LLANFAIR",
+  "meter_name": "7. 7. 7. 7. with Alleluia",
+  "theme": "Jesus > the Saviour > His Resurrection",
+  "lyrics_author": "Charles Wesley 1739",
+  "music_author": "melody by Robert Williams 1817\nharm. John Robert 1837",
+  "lyrics": "1.\nChrist the Lord is ris'n today,\nAlleluia!\nSons of men and angels say:\nAlleluia!\nRaise your joys and triumphs high,\nAlleluia!\nSing, ye heav'ns, and earth reply:\nAlleluia!\n\n2.\nLove's redeeming work is done,\nAlleluia!\nFought the fight, the battle won:\nAlleluia!\nLo! our Sun's eclipse is o'er,\nAlleluia!\nLo, He sets in blood no more:\nAlleluia!\n\n3.\nVain the stone, the watch, the seal;\nAlleluia!\nChrist hath burst the gates of hell:\nAlleluia!\nDeath in vain forbids Him rise,\nAlleluia!\nChrist hath opened Paradise:\nAlleluia!\n\n4.\nSoar we now where Christ has led,\nAlleluia!\nFol'wing our exalted Head:\nAlleluia!\nMade like Him, like Him we rise;\nAlleluia!\nOurs the Cross, the grave, the skies.\nAlleluia!\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.210363388061523,
+    "timestamp": "2025-10-30T17:11:58.504876",
+    "image_path": "merge/107.png",
+    "filename": "107.png"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "index": "158",
+  "hymn_number": "158",
+  "title": "EVENING PRAYER**",
+  "subtitle": "YONG SONG BROOK",
+  "meter_name": "8. 7. 8. 7.",
+  "theme": "Church life > Morning, Evening",
+  "lyrics_author": "Ji-fa Wang 1982\ntr. Ida Bennett Lusk 1994 (alt.)",
+  "music_author": "Wei-xin Zhang 1982\nharm. Ming-zhen Li 1982",
+  "lyrics": "1.\nThis day's work is now completed\nThro' Christ's boundless grace and love.\nHumble thanks and grateful praises,\nevery hour. I would please You, Lord,\nand finish for I'm weak. With whole heart I'll serve\nand trust Him, from His grace. Each new day the Lord\nnow lead me;\n\nGlory now to God above.\nAll my work in Your great pow'r.\nAnd each day His blessing seek.\n'Til I see His blessed face.\n\n2.\nAt all times we worship You, Lord\nFor we need You every hour.\nI would please You, Lord, and finish\nfor I'm weak. With whole heart I'll serve\nand trust Him, from His grace. Each new day the Lord\nnow lead me;\n\nGlory now to God above.\nAll my work in Your great pow'r.\nAnd each day His blessing seek.\n'Til I see His blessed face.\n\n3.\nWith my whole heart I love Jesus;\nHow He help us every hour.\nI would please You, Lord, and finish\nfor I'm weak. With whole heart I'll serve\nand trust Him, from His grace. Each new day the Lord\nnow lead me;\n\nGlory now to God above.\nAll my work in Your great pow'r.\nAnd each day His blessing seek.\n'Til I see His blessed face.\n\n4.\nHoly Spirit leads me onward;\nJoy and peace come every hour.\nI would please You, Lord, and finish\nfor I'm weak. With whole heart I'll serve\nand trust Him, from His grace. Each new day the Lord\nnow lead me;\n\nGlory now to God above.\nAll my work in Your great pow'r.\nAnd each day His blessing seek.\n'Til I see His blessed face.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 8.370772123336792,
+    "timestamp": "2025-10-30T17:17:25.926742",
+    "image_path": "merge/158.png",
+    "filename": "158.png"
+  }
+}

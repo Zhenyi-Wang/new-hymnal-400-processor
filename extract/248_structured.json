@@ -1,0 +1,21 @@
+{
+  "index": "248",
+  "hymn_number": "248",
+  "title": "WINTER HAS PASSED, THE RAIN IS O'ER**",
+  "subtitle": "COME AWAY",
+  "meter_name": "L. M. Ref.",
+  "theme": "Devotional > Gracious Love of our Lord",
+  "lyrics_author": "Wei-fan Wang 1957, ref. 1982\ntr. Ewing W. Carroll, Jr.",
+  "music_author": "Sheng-ben Lin 1957, ref. 1982",
+  "lyrics": "1.\nWinter has passed, the rain is o'er,\nEarth is a bloom, songs fill the air.\nLinger no more, why must you wait?\n\"Rise up my love, come follow me.\"\n\n(Refrain)\nJesus my Lord, my love, my all,\nBody and soul forever yours.\nIn dale so dark, I long for you.\nAbide with me in Spring anew.\n\n2.\nO Lord your face I long to see,\nYour still small voice, reveal to me.\nYour tender care, your joy so dear,\n\"O precious dove, with me be near.\"\n\n(Refrain)\nJesus my Lord, my love, my all,\nBody and soul forever yours.\nIn dale so dark, I long for you.\nAbide with me in Spring anew.\n\n3.\nO my beloved, I'll follow you,\nFar from the rocks, the hills and sea.\nMidst all the song and blossoms anew,\nIn your firm steps, I'll follow you.\n\n(Refrain)\nJesus my Lord, my love, my all,\nBody and soul forever yours.\nIn dale so dark, I long for you.\nAbide with me in Spring anew.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 7.638434171676636,
+    "timestamp": "2025-10-30T17:27:11.842259",
+    "image_path": "merge/248.png",
+    "filename": "248.png"
+  }
+}

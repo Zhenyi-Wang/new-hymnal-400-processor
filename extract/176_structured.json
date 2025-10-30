@@ -1,0 +1,21 @@
+{
+  "index": "176",
+  "hymn_number": "176",
+  "title": "THIS LAND YOU GAVE US, LORD*",
+  "subtitle": "CHINA",
+  "meter_name": "6. 6. 4. 6. 6. 6. 4.",
+  "theme": "Church life > The Nation",
+  "lyrics_author": "Ti-shan Hsu 1934\ntr. Ivy Balchin 1976",
+  "music_author": "Ernest Y. L. Yang 1935",
+  "lyrics": "1.\nThis land you gave us, Lord,\nUnfruitful, bare and broad,\nOur fathers sowed:\nTheir sons used strength and skill,\nEnriching plain and hill,\nMan's daily needs to fill,\nIn calm abode.\n\n2.\nAmong the cultures wide,\nSome long since cast aside,\nOurs firm will be:\nMay God preserve and bless,\nAnd crown us with success,\nTo live in happiness,\nEqual and free.\n\n3.\nGod may our country be\nFree from calamity\nAnd bitter-ness:\nTo work and dwell in peace,\nThat plenty may not cease,\nWisdom, faith, right increase,\nAs on we press.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 4.461380481719971,
+    "timestamp": "2025-10-30T17:19:20.153742",
+    "image_path": "merge/176.png",
+    "filename": "176.png"
+  }
+}

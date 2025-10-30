@@ -1,0 +1,21 @@
+{
+  "index": "361",
+  "hymn_number": "361",
+  "title": "I WOULD BE TRUE",
+  "subtitle": "PEEK",
+  "meter_name": "11. 10. 11. 10.",
+  "theme": "Devotional > Loyalty and Service",
+  "lyrics_author": "Howard A. Walter 1906",
+  "music_author": "Joseph Y. Peek 1843-1911\narr. Grant C. Tullar 1909",
+  "lyrics": "1.\nI would be true, for there are those who trust me;\nI would be pure, for there are those who care;\nI would be strong, for there is much to suffer;\nI would be brave, for there is much to dare.\nI would be friend of all—the foe, the friendless;\nI would be giving, and forget the gift;\nI would be humble, for I know my weakness;\nI would look up, and laugh, and love, and lift.\n\n2.\nI would be true, for there are those who trust me;\nI would be pure, for there are those who care;\nI would be strong, for there is much to suffer;\nI would be brave, for there is much to dare.\nI would be friend of all—the foe, the friendless;\nI would be giving, and forget the gift;\nI would be humble, for I know my weakness;\nI would look up, and laugh, and love, and lift.\n\n3.\nI would be prayerful through each busy moment;\nI would be constant, and in touch with God;\nI would be tuned to hear the slightest whisper;\nI would have faith to keep the path Christ trod.\nI would be true, for there are those who trust me;\nI would be pure, for there are those who care;\nI would be strong, for there is much to suffer;\nI would be brave, for there is much to dare.\nI would be friend of all—the foe, the friendless;\nI would be giving, and forget the gift;\nI would be humble, for I know my weakness;\nI would look up, and laugh, and love, and lift.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 9.099085330963135,
+    "timestamp": "2025-10-30T17:39:41.400634",
+    "image_path": "merge/361.png",
+    "filename": "361.png"
+  }
+}

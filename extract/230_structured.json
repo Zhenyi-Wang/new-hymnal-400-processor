@@ -1,0 +1,21 @@
+{
+  "index": "230",
+  "hymn_number": "230",
+  "title": "GLORIOUS FREEDOM",
+  "subtitle": "GLORIOUS FREEDOM",
+  "meter_name": "10. 9. 10. 9. Ref.",
+  "theme": "Devotional > Repentance and Rebirth",
+  "lyrics_author": "Haldor Lillenas 1885-1959",
+  "music_author": "Alfred Judson",
+  "lyrics": "1.\nOnce I was bound by sin's galling fetters,\nChain'd like a slave I struggled in vain;\nBut I received a glorious freedom,\nWhen Jesus broke my fetters in twain.\n\n[Refrain]\nGlorious freedom, wonderful freedom,\nNo more in chains of sin I repine!\nJesus, the glorious Emancipator,\nNow and forever He shall be mine.\n\n2.\nFreedom from all the carnal affections,\nFreedom from vain and worldly ambitions,\nFreedom from all that saddened my life.\n\n[Refrain]\nGlorious freedom, wonderful freedom,\nNo more in chains of sin I repine!\nJesus, the glorious Emancipator,\nNow and forever He shall be mine.\n\n3.\nFreedom from pride and all sinful follies,\nFreedom from evil temper and anger,\nGlorious freedom, rapture untold.\n\n[Refrain]\nGlorious freedom, wonderful freedom,\nNo more in chains of sin I repine!\nJesus, the glorious Emancipator,\nNow and forever He shall be mine.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 5.955200910568237,
+    "timestamp": "2025-10-30T17:25:07.882209",
+    "image_path": "merge/230.png",
+    "filename": "230.png"
+  }
+}

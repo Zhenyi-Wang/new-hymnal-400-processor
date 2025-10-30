@@ -1,0 +1,21 @@
+{
+  "index": "237",
+  "hymn_number": "237",
+  "title": "COUNT YOUR BLESSINGS",
+  "subtitle": "BLESSINGS",
+  "meter_name": "11. 11. 11. 11. Ref.",
+  "theme": "Devotional > Gracious Love of our Lord",
+  "lyrics_author": "Johnson Oatman Jr. 1856-1926",
+  "music_author": "Edwin O. Excell 1851-1921",
+  "lyrics": "1.\nWhen upon life's billows you are tempest tossed,\nWhen you are discouraged, thinking all is lost,\nCount your many blessings, name them one by one,\nAnd it will surprise you what the Lord hath done.\n\n[Refrain]\nCount your blessings, name them one by one;\nCount your many blessings, see what God hath done;\nCount your blessings, name them one by one;\nAnd it will surprise you what the Lord hath done.\n\n2.\nAre you ever burdened with a load of care?\nDoes the cross seem heavy you are called to bear?\nCount your many blessings, every doubt will fly,\nAnd you will be singing as the days go by.\n\n[Refrain]\nCount your blessings, name them one by one;\nCount your many blessings, see what God hath done;\nCount your blessings, name them one by one;\nAnd it will surprise you what the Lord hath done.\n\n3.\nSo, amid the conflict, whether great or small,\nDo not be discouraged, God is over all;\nCount your many blessings, angels will attend,\nHelp and comfort give you to your journey's end.\n\n[Refrain]\nCount your blessings, name them one by one;\nCount your many blessings, see what God hath done;\nCount your blessings, name them one by one;\nAnd it will surprise you what the Lord hath done.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.245050430297852,
+    "timestamp": "2025-10-30T17:25:53.917764",
+    "image_path": "merge/237.png",
+    "filename": "237.png"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "index": "043",
+  "hymn_number": "43",
+  "title": "JESUS FULL OF GRACE*",
+  "subtitle": "HUBBARD",
+  "meter_name": "5. 5. 5. 5.",
+  "theme": "Adoration and praise > The Son",
+  "lyrics_author": "Tzu-chen Chao 1931\ntr. Andrew T. Roy c. 1966",
+  "music_author": "traditional Chinese melody\narr. Bliss Wiant 1934",
+  "lyrics": "1.\nJesus full of grace,\nJesus takes my part,\nSways me with His love,\nMelts my stony heart.\n\n2.\nJesus, bravest one,\nWisest in His ways,\nDied that I may live,\nWalks with me always.\n\n3.\nJesus gentle, kind,\nJesus knows my woes,\nShares with me my yoke,\nFrees me from my foes.\n\n4.\nJesus, purest one,\nAlways just and fair,\nBrings to me new life,\nMakes me heaven's heir.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.352229833602905,
+    "timestamp": "2025-10-30T17:05:03.331529",
+    "image_path": "merge/043.png",
+    "filename": "043.png"
+  }
+}

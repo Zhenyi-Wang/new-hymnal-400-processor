@@ -1,0 +1,21 @@
+{
+  "index": "175",
+  "hymn_number": "175",
+  "title": "GOD BLESS ALL LANDS AND ALL PEOPLES*",
+  "subtitle": "SINIM",
+  "meter_name": "8. 7. 8. 6.",
+  "theme": "Church life > The Nation",
+  "lyrics_author": "Ying-mao Qi 1841-1911\ntr. Wenh-in Ng 1994",
+  "music_author": "traditional Chinese melody\narr. Lucy Soothill 1931",
+  "lyrics": "1.\nGod bless all lands and all peoples,\nYour love bestow everywhere;\nAbove all remember our land,\nEnshroud it in your care.\n\n2.\nHere lived our ancestors, sages,\nThis is our native home;\nHere are parents, friends and siblings:\nNo other can compare.\n\n3.\nGod keep our country ever save,\nBeneficent is its rule;\nAll its people peacefully live,\nIts crops abundant thrive.\n\n4.\nLet peace reign among our people,\nHardship visit no one;\nLaw abiding, mutual loving,\nBy the grace of our God.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 11.437775373458862,
+    "timestamp": "2025-10-30T17:19:15.692035",
+    "image_path": "merge/175.png",
+    "filename": "175.png"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "index": "346",
+  "hymn_number": "346",
+  "title": "LIVING FOR JESUS",
+  "subtitle": "LIVING",
+  "meter_name": "10. 10. 10. 10. Ref.",
+  "theme": "Devotional > Consecration",
+  "lyrics_author": "Thomas O. Chisholm 1917",
+  "music_author": "Harold Lowden 1917",
+  "lyrics": "1.\nLiving for Jesus a life that is true,\nStriving to please Him in all that I do;\nYielding allegiance, glad-hearted and free,\nThis is the pathway of blessing for me.\n\n[Refrain]\nO Jesus, Lord and Saviour, I give myself to Thee;\nFor Thou, in Thy atonement, Didst give Thyself for me;\nI own no other Master, My heart shall be Thy throne;\nMy life I give, henceforth to live, O Christ, for Thee alone.\n\n2.\nLiving for Jesus who died in my place,\nBearing on Calvary my sin and disgrace;\nSuch love constrains me to answer His call,\nFollow His leading and give Him my all.\n\n[Refrain]\nO Jesus, Lord and Saviour, I give myself to Thee;\nFor Thou, in Thy atonement, Didst give Thyself for me;\nI own no other Master, My heart shall be Thy throne;\nMy life I give, henceforth to live, O Christ, for Thee alone.\n\n3.\nLiving for Jesus wherever I am,\nDoing each duty in His holy name;\nWilling to suffer affliction and loss,\nDeeming each trial a part of my cross.\n\n[Refrain]\nO Jesus, Lord and Saviour, I give myself to Thee;\nFor Thou, in Thy atonement, Didst give Thyself for me;\nI own no other Master, My heart shall be Thy throne;\nMy life I give, henceforth to live, O Christ, for Thee alone.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 5.553686141967773,
+    "timestamp": "2025-10-30T17:38:05.033872",
+    "image_path": "merge/346.png",
+    "filename": "346.png"
+  }
+}

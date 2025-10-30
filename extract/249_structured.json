@@ -1,0 +1,21 @@
+{
+  "index": "249",
+  "hymn_number": "249",
+  "title": "NONE OF SELF AND ALL OF THEE",
+  "subtitle": "ALL OF THEE.",
+  "meter_name": "8. 7. 8. 7. 7. 8. 7.",
+  "theme": "Devotional > Gracious Love of our Lord",
+  "lyrics_author": "Theodore Monod 1874",
+  "music_author": "James McGranahan 1840-1907",
+  "lyrics": "1.\nO the bitter pain and sorrow,\nThat a time could ever be,\nWhen I proudly said to Jesus,\n\"All of self and none of Thee!\"\n\n[Refrain]\nAll of self and none of Thee,\nAll of self and none of Thee,\nNone of self and all of Thee,\nNone of self and all of Thee!\n\n2.\nYet He found me; I beheld Him Bleeding\non the accursed tree;\nAnd my wistful heart said faintly,\n\"Some of self and some of Thee,\"\n\n[Refrain]\nSome of self and some of Thee,\nSome of self and some of Thee,\nNone of self and all of Thee,\nNone of self and all of Thee!\n\n3.\nDay by day His tender mercy,\nHealing, full and free,\nBrought me lower, while I whispered,\n\"Less of self and more of Thee,\"\n\n[Refrain]\nLess of self and more of Thee,\nLess of self and more of Thee,\nNone of self and all of Thee,\nNone of self and all of Thee!\n\n4.\nHigher than the highest heavens,\nDeeper than the deepest sea,\nLord, Thy love at last has conquered,\n\"None of self and all of Thee!\"\n\n[Refrain]\nNone of self and all of Thee,\nNone of self and all of Thee,\nNone of self and all of Thee,\nNone of self and all of Thee!\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 5.930198669433594,
+    "timestamp": "2025-10-30T17:27:17.772822",
+    "image_path": "merge/249.png",
+    "filename": "249.png"
+  }
+}

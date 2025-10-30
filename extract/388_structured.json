@@ -1,0 +1,21 @@
+{
+  "index": "388",
+  "hymn_number": "388",
+  "title": "MY SOUL DOTH MAGNIFY THE LORD",
+  "subtitle": "(Luke 1:46-55)\nMAGNIFICAT",
+  "meter_name": "Chant",
+  "theme": "Special Canticles > Canticles",
+  "lyrics_author": "Luke 1:46-55",
+  "music_author": "Henry Smart 1813-1879",
+  "lyrics": "1.\nMy soul doth magnify the Lord,\nand my spirit hath rejoiced in God my Saviour.\n\n2.\nFor He hath regarded the lowliness of His handmaiden.\n\n3.\nFor behold, from henceforth all generations shall call me blessed.\n\n4.\nFor He that is mighty hath magnified me, and holy is His name.\n\n5.\nAnd His mercy is on them that fear Him, throughout all generations.\n\n6.\nHe hath showed strength with His arm;\nHe hath scattered the proud in the imagination of their hearts.\n\n7.\nHe hath put down the mighty from their seat;\nand hath exalted the humble and meek.\n\n8.\nHe hath filled the hungry with good things;\nand the rich He hath sent empty away.\n\n9.\nHe, remembering His mercy, hath holpen His servant Israel,\n\n10.\nas He promised to Abraham and His seed for ever.\n\nGlory be to the Father, and to the Son, and to the Holy Ghost;\nAs it was in the beginning, is now, and ever shall be, world without end.\n\nAmen",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 5.760947227478027,
+    "timestamp": "2025-10-30T17:42:40.227739",
+    "image_path": "merge/388.png",
+    "filename": "388.png"
+  }
+}

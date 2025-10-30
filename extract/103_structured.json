@@ -1,0 +1,21 @@
+{
+  "index": "103",
+  "hymn_number": "103",
+  "title": "JESUS MY LORD**",
+  "subtitle": "I BELIEVE",
+  "meter_name": "11. 10. 8. 8.",
+  "theme": "Jesus the Saviour > His Passion",
+  "lyrics_author": "Qi-gui Shi 1957\ntr. Ida Bennett Lusk 1994\nalt. W.H. Wong 1996",
+  "music_author": "Sheng-ben Lin 1957",
+  "lyrics": "1. Jesus my Lord, for me died He on the cross,\nDied in my place that grace I can receive;\nThe cross, The cross, God's love so great,\nBelieve! Believe! None can perceive!\n\n2. Jesus my Lord, for me in the tomb He lay,\nWithout a sound for me my Lord was slain;\nHe died, He died, God's Son did die,\nBelieve! Believe! Christ lives again!\n\n3. Jesus my Lord, for me from the grave He rose,\nConquering darkness, He gives new life to me;\nHe lives, He lives, His the victory,\nBelieve! Believe! His strength you'll see!\n\n4. Jesus my Lord, to me the Spirit He gives,\nLight for my path guides with His staff and rod;\nWondrous, Wondrous, God's wondrous grace,\nBelieve! Believe! Glory to God!\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 7.479553461074829,
+    "timestamp": "2025-10-30T17:11:32.479002",
+    "image_path": "merge/103.png",
+    "filename": "103.png"
+  }
+}

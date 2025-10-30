@@ -1,0 +1,21 @@
+{
+  "index": "050",
+  "hymn_number": "50",
+  "title": "IMMORTAL LOVE, FOREVER FULL",
+  "subtitle": "SERENITY",
+  "meter_name": "C. M.",
+  "theme": "Adoration and praise > The Son",
+  "lyrics_author": "John G. Whittier 1856",
+  "music_author": "arr. from William V. Wallace 1855",
+  "lyrics": "1.\nImmortal Love, forever full,\nForever flowing free,\nForever shared, forever whole,\nA never-ebbing sea!\n\n2.\nOur outward lips confess the name\nAll other names above;\nLove only knoweth whence it came,\nAnd comprehendeth love.\n\n3.\nWe may not climb the heavenly steeps\nTo bring the Lord Christ down,\nIn vain we search the lowest deeps,\nFor Him no depths can drown.\n\n4.\nFor warm, sweet, tender, even yet\nA present help is He;\nAnd faith has still its Olivet,\nAnd love its Galilee.\n\n5.\nO Lord and Master of us all,\nWhat'er our name or sign,\nWe own Thy sway, we hear Thy call,\nWe test our lives by Thine.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 9.265772104263306,
+    "timestamp": "2025-10-30T17:05:49.218304",
+    "image_path": "merge/050.png",
+    "filename": "050.png"
+  }
+}

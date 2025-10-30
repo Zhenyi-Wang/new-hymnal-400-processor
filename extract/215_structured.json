@@ -1,0 +1,21 @@
+{
+  "index": "215",
+  "hymn_number": "215",
+  "title": "WONDERFUL KEEPING POWER",
+  "subtitle": "WONDERFUL KEEPING POWER",
+  "meter_name": "Irregular. Ref.",
+  "theme": "Devotional > Repentance and Rebirth",
+  "lyrics_author": "att. Lelia N. Morris 1862-1929\ntr. fr. Chinese Bruce Chan 1996",
+  "music_author": "Lelia N. Morris 1862-1929",
+  "lyrics": "1.\nThe Saviour shed His precious blood for me\nTo cleanse my soul,\nTo cleanse my soul, to make me whole,\nto make me whole.\nAnd still I need His living fount of grace\nTo keep my soul from sin.\n\n[Refrain]\nWonderful keeping power, Glorious keep-ing pow'r,\nI must continually abide in His precious blood.\nWonderful keeping pow'r, Glorious keeping pow'r,\nHis blood will make me whole.\n\n2.\nTo walk the perfect way of God I have no strength,\nI have no strength, I lack the pow'r,\nI lack the pow'r.\nThe Lord took pity on my frailty\nHe set me free with His great love.\n\n[Refrain]\nWonderful keeping power, Glorious keep-ing pow'r,\nI must continually abide in His precious blood.\nWonderful keeping pow'r, Glorious keeping pow'r,\nHis blood will make me whole.\n\n3.\nThe only way I can be saved Is by His blood,\nyes, by His blood.\nThe Lord already has redeem'd my soul,\nFor ever praise His glorious name.\n\n[Refrain]\nWonderful keeping power, Glorious keep-ing pow'r,\nI must continually abide in His precious blood.\nWonderful keeping pow'r, Glorious keeping pow'r,\nHis blood will make me whole.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 5.509406089782715,
+    "timestamp": "2025-10-30T17:23:33.464409",
+    "image_path": "merge/215.png",
+    "filename": "215.png"
+  }
+}

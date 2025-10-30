@@ -1,0 +1,21 @@
+{
+  "index": "058",
+  "hymn_number": "58",
+  "title": "CHANNELS OF LIVING WATER*",
+  "subtitle": "",
+  "meter_name": "11. 11. 11. 7. Ref.",
+  "theme": "Adoration and praise > The Holy Spirit",
+  "lyrics_author": "Yu-ming Jia 1879-1964\nEng. tr. C. Elizabeth Reynolds\nand Warren Yang 1976",
+  "music_author": "Ira D. Sankey 1840-1908",
+  "lyrics": "1.\nI have reached the fountain of salvation free,\nFaster flows the current leaping up in me,\nSin will clog the channel; keep it open wide,\nI have drunk most deeply from redemption's flow.\nWater of the Spirit flowing endlessly,\nGod's redeeming mercy surging full and free,\nLet no guilt or foulness in the heart abide,\nAnd the living water blesses all I know.\nSprings of living water rise within my soul,\nCountless souls are thirsty streams of grace I share,\nJesus, keep my spirit clean and free of shame,\nJesus, may Your beauty from my being shine.\nHealing streams that make me whole,\nWith the fainting everywhere.\nLet me glorify Your name.\nPraise to God for life divine!\n\n[Refrain]\nFlowing, living water,\nliving water flowing,\nGiving life for evermore;\nLiving water,\nFlowing, living water flowing,\nGiving life and joy for evermore.\n\n2.\nFaster flows the current leaping up in me,\nGod's redeeming mercy surging full and free,\nCountless souls are thirsty streams of grace I share,\nWith the fainting everywhere.\n\n[Refrain]\nFlowing, living water,\nliving water flowing,\nGiving life for evermore;\nLiving water,\nFlowing, living water flowing,\nGiving life and joy for evermore.\n\n3.\nSin will clog the channel; keep it open wide,\nLet no guilt or foulness in the heart abide,\nJesus, keep my spirit clean and free of shame,\nLet me glorify Your name.\n\n[Refrain]\nFlowing, living water,\nliving water flowing,\nGiving life for evermore;\nLiving water,\nFlowing, living water flowing,\nGiving life and joy for evermore.\n\n4.\nI have drunk most deeply from redemption's flow,\nAnd the living water blesses all I know.\nJesus, may Your beauty from my being shine.\nPraise to God for life divine!\n\n[Refrain]\nFlowing, living water,\nliving water flowing,\nGiving life for evermore;\nLiving water,\nFlowing, living water flowing,\nGiving life and joy for evermore.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 7.347810506820679,
+    "timestamp": "2025-10-30T17:06:41.984786",
+    "image_path": "merge/058.png",
+    "filename": "058.png"
+  }
+}

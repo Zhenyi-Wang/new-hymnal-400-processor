@@ -1,0 +1,21 @@
+{
+  "index": "171",
+  "hymn_number": "171",
+  "title": "LORD, POUR THY SPIRIT FROM ON HIGH",
+  "subtitle": "ABENDS",
+  "meter_name": "L. M.",
+  "theme": "Church life > Ordination, Church Dedication",
+  "lyrics_author": "James Montgomery 1833",
+  "music_author": "Herbert S. Oakeley 1874",
+  "lyrics": "1.\nLord, pour Thy Spirit from on high,\nAnd Thine ordained servants bless;\nAnd clothe Thy priests with righteousness.\n\n2.\nWithin Thy temple when they stand,\nTo teach the truth as taught by Thee,\nSaviour, like stars in Thy right hand,\nLet all Thy Church's pastors be.\n\n3.\nWisdom and zeal and faith impart,\nFirmness with meekness from above,\nTo bear Thy people in their heart,\nAnd love the souls whom Thou dost love.\n\n4.\nTo watch and pray and never faint,\nBy day and night strict guard to keep,\nTo warn the sinner, cheer the saint,\nTo feed Thy lambs, and tend Thy sheep.\n\n5.\nThen, when their work is finish'd here,\nMay they in hope their charge resign;\nWhen the chief shepherd shall appear,\nO God, may they and we be Thine.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 8.929767370223999,
+    "timestamp": "2025-10-30T17:18:48.354714",
+    "image_path": "merge/171.png",
+    "filename": "171.png"
+  }
+}

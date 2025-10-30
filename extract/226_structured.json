@@ -1,0 +1,21 @@
+{
+  "index": "226",
+  "hymn_number": "226",
+  "title": "YE MUST BE BORN AGAIN",
+  "subtitle": "BORN AGAIN",
+  "meter_name": "10. 11. 11. 6. Ref.",
+  "theme": "Devotional > Repentance and Rebirth",
+  "lyrics_author": "William T. Sleeper 1878",
+  "music_author": "George C. Stebbins 1878",
+  "lyrics": "1.\nA ruler once came to Jesus by night,\nTo ask Him the way of salvation and light;\nThe Master made answer in words true and plain,\n\"Ye must be born again.\"\n\n[Refrain]\n\"Ye must be born again,\nYe must be born again;\nVerily, verily, I say unto thee,\nYe must be born again.\"\n\n2.\nYe children of men, attend to the word\nSo solemnly uttered by Jesus the Lord;\nAnd let not this message to you be in vain,\n\"Ye must be born again.\"\n\n[Refrain]\n\"Ye must be born again,\nYe must be born again;\nVerily, verily, I say unto thee,\nYe must be born again.\"\n\n3.\nO ye who would enter that glorious rest,\nAnd sing with the ransomed the song of the blest;\nThe life everlasting if ye would obtain,\n\"Ye must be born again.\"\n\n[Refrain]\n\"Ye must be born again,\nYe must be born again;\nVerily, verily, I say unto thee,\nYe must be born again.\"\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.755268096923828,
+    "timestamp": "2025-10-30T17:24:42.320860",
+    "image_path": "merge/226.png",
+    "filename": "226.png"
+  }
+}

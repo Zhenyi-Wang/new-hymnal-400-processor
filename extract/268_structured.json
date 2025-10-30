@@ -1,0 +1,21 @@
+{
+  "index": "268",
+  "hymn_number": "268",
+  "title": "PRECIOUS PROMISE",
+  "subtitle": "PRECIOUS PROMISE",
+  "meter_name": "8. 7. 8. 7. Ref.",
+  "theme": "Devotional > Following Divine Guidance",
+  "lyrics_author": "Nathaniel Niles b. 1835",
+  "music_author": "Philip P. Bliss 1838-1876",
+  "lyrics": "1.\nPrecious promise God hath given\nTo the weary passerby,\nOn the way from earth to heaven,\n\"I will guide thee with Mine eye.\"\n\n[Refrain]\n\"I will guide thee, I will guide thee, I will guide thee with Mine eye;\nOn the way from earth to heaven, I will guide thee with Mine eye.\"\n\n2.\nWhen temptations almost win thee,\nAnd thy trusted watchers fly,\nLet this promise ring within thee,\n\"I will guide thee with Mine eye.\"\n\n[Refrain]\n\"I will guide thee, I will guide thee, I will guide thee with Mine eye;\nOn the way from earth to heaven, I will guide thee with Mine eye.\"\n\n3.\nWhen thy secret hopes have perished\nIn the grave of years gone by,\nLet this promise still be cherished,\n\"I will guide thee with Mine eye.\"\n\n[Refrain]\n\"I will guide thee, I will guide thee, I will guide thee with Mine eye;\nOn the way from earth to heaven, I will guide thee with Mine eye.\"\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 7.958443641662598,
+    "timestamp": "2025-10-30T17:29:21.138852",
+    "image_path": "merge/268.png",
+    "filename": "268.png"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "index": "293",
+  "hymn_number": "293",
+  "title": "SINCE JESUS CAME INTO MY HEART",
+  "subtitle": "MCDANIEL",
+  "meter_name": "12. 8. 12. 8. Ref.",
+  "theme": "Devotional > Peace and Joy",
+  "lyrics_author": "Rufus H. McDaniel 1850-1940",
+  "music_author": "Charles H. Gabriel 1856-1932",
+  "lyrics": "1.\nWhat a wonderful change in my life has been wrought\nSince Jesus came into my heart!\nI have light in my soul for which long I had sought,\nSince Jesus came into my heart!\n\n[Refrain]\nSince Jesus came into my heart,\nSince Jesus came into my heart,\nFloods of joy o'er my soul like the sea billows roll,\nSince Jesus came into my heart.\n\n2.\nI have ceased from my wandering and going astray,\nSince Jesus came into my heart!\nAnd my sins, which were many, are all washed away,\nSince Jesus came into my heart!\n\n[Refrain]\nSince Jesus came into my heart,\nSince Jesus came into my heart,\nFloods of joy o'er my soul like the sea billows roll,\nSince Jesus came into my heart.\n\n3.\nI'm possessed of a hope that is steadfast and sure,\nSince Jesus came into my heart!\nAnd no dark clouds of doubt now my pathway obscure,\nSince Jesus came into my heart!\n\n[Refrain]\nSince Jesus came into my heart,\nSince Jesus came into my heart,\nFloods of joy o'er my soul like the sea billows roll,\nSince Jesus came into my heart.\n\n4.\nThere's a light in the valley of death now for me,\nSince Jesus came into my heart!\nAnd the gates of the City beyond I can see,\nSince Jesus came into my heart!\n\n[Refrain]\nSince Jesus came into my heart,\nSince Jesus came into my heart,\nFloods of joy o'er my soul like the sea billows roll,\nSince Jesus came into my heart.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.59494948387146,
+    "timestamp": "2025-10-30T17:32:15.830586",
+    "image_path": "merge/293.png",
+    "filename": "293.png"
+  }
+}

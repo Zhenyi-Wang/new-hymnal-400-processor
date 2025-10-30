@@ -1,0 +1,21 @@
+{
+  "index": "312",
+  "hymn_number": "312",
+  "title": "LORD, I WANT TO BE A CHRISTIAN",
+  "subtitle": "LORD, I WANT TO BE A CHRISTIAN",
+  "meter_name": "Irregular",
+  "theme": "Devotional > Forward with Jesus",
+  "lyrics_author": "Afro-American Spiritual",
+  "music_author": "adapt. John Wesley Work, Jr. and\nFrederick Jerome Work 1907",
+  "lyrics": "1.\nLord, I want to be a Christian in my heart, in my heart;\nLord, I want to be a Christian in my heart.\nIn my heart, in my heart,\nLord, I want to be a Christian in my heart.\n\n2.\nLord, I want to be more loving in my heart, in my heart;\nLord, I want to be more loving in my heart.\nIn my heart, in my heart,\nLord, I want to be more loving in my heart.\n\n3.\nLord, I want to be more holy in my heart, in my heart;\nLord, I want to be more holy in my heart.\nIn my heart, in my heart,\nLord, I want to be more holy in my heart.\n\n4.\nLord, I want to be like Jesus in my heart, in my heart;\nLord, I want to be like Jesus in my heart.\nIn my heart, in my heart,\nLord, I want to be like Jesus in my heart.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 7.5178468227386475,
+    "timestamp": "2025-10-30T17:34:16.016118",
+    "image_path": "merge/312.png",
+    "filename": "312.png"
+  }
+}

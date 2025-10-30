@@ -1,0 +1,21 @@
+{
+  "index": "184",
+  "hymn_number": "184",
+  "title": "PRAISE OUR GOD ABOVE FOR HIS BOUNDLESS LOVE*",
+  "subtitle": "XUAN PING",
+  "meter_name": "5. 5. 5. 5. D.",
+  "theme": "Church life > Thanksgiving for Harvest",
+  "lyrics_author": "Tzu-chen Chao 1931\ntr. Frank W. Price 1953",
+  "music_author": "traditional Chinese melody",
+  "lyrics": "1.\nPraise our God above\nFor His boundless love:\nSpring wind, summer rain,\nThen the harvest grain;\nPearly rice and corn,\nFragrant autumn morn.\nThough our work is hard,\nGod gives us reward.\n\n2.\nGod's care like a cloak\nWraps us country folk.\nHe makes green things grow,\nRipens what we sow.\nThrough Him we are strong;\nSing our harvest song.\nPraise Him, field and flower,\nPraise His mighty power.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 5.589012861251831,
+    "timestamp": "2025-10-30T17:20:11.221435",
+    "image_path": "merge/184.png",
+    "filename": "184.png"
+  }
+}

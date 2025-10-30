@@ -1,0 +1,21 @@
+{
+  "index": "202",
+  "hymn_number": "202",
+  "title": "GOD'S REIGN IS LIKE SOWING SEEDS*",
+  "subtitle": "(Mt 13:1-23)\nSOWING SEEDS",
+  "meter_name": "7. 7. 7. 7.",
+  "theme": "Devotional > Holy Scripture and Prayer",
+  "lyrics_author": "Tzu-chen Chao 1931\ntr. Wenh-in Ng 1994 alt.",
+  "music_author": "traditional Chinese melody\narr. Bliss Wiant 1931",
+  "lyrics": "1.\nGod's reign is like sowing seeds:\nWhat its outcome none can tell.\nSowing's like spreading God's word:\nJesus' teaching let's recall.\n\n2.\nBy the wayside some seeds fell:\nBirds came by and ate them clean.\nEvil thoughts, passions, like birds,\nSeeds of faith can snatch away.\n\n3.\nOn shallow ground others fell,\nLoved the gospel at first word;\nYet unrooted, tossed afloat,\nDeserting God at slightest trial.\n\n4.\nAmong this tistles some seeds fell,\nCrowded in the human heart,\nBy mammon, by worldly cares,\nBurdened spirits forget God.\n\n5.\nOn fertile ground some seeds fell,\nIn the hearts where strong faith dwells,\nBearing oft the Spirit's fruits,\nDaily growing peace of mind.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 8.42305612564087,
+    "timestamp": "2025-10-30T17:22:08.810367",
+    "image_path": "merge/202.png",
+    "filename": "202.png"
+  }
+}

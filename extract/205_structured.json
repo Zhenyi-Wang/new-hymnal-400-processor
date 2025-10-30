@@ -1,0 +1,21 @@
+{
+  "index": "205",
+  "hymn_number": "205",
+  "title": "PRAY THROUGH",
+  "subtitle": "PRAY THROUGH",
+  "meter_name": "L. M.",
+  "theme": "Devotional > Holy Scripture and Prayer",
+  "lyrics_author": "Alexander's Hymns No. 3\nEdna R. Worrell",
+  "music_author": "Edna R. Worrell",
+  "lyrics": "1.\nDon't stop praying! the Lord is nigh;\nDon't stop praying! He'll hear your cry;\nGod has promised, and He is true;\nDon't stop praying! He'll answer you.\n\n2.\nDon't stop praying for every need;\nDon't stop praying! the Lord will heed;\nNo petition to Him is small;\nDon't stop praying! He'll give you all.\n\n3.\nDon't stop praying when led to sin;\nDon't stop praying that good may win;\nChrist was tempted and understands;\nDon't stop praying! He'll hold your hands.\n\n4.\nDon't stop praying when bow'd with grief;\nDon't stop praying! you'll find relief;\nTroubles never escape God's sight;\nDon't stop praying! He'll make it right.\n\n5.\nDon't stop praying, but have more trust;\nDon't stop praying! for pray we must;\nFaith will banish a mount of care;\nDon't stop praying! God answers prayer.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.239173173904419,
+    "timestamp": "2025-10-30T17:22:27.597074",
+    "image_path": "merge/205.png",
+    "filename": "205.png"
+  }
+}

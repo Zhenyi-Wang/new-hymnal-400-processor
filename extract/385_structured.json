@@ -1,0 +1,21 @@
+{
+  "index": "385",
+  "hymn_number": "385",
+  "title": "ALL HEAV'N WORSHIPS IN GREAT AWE*",
+  "subtitle": "CHENG JING ZAN",
+  "meter_name": "7. 7. 7. 7.",
+  "theme": "Special Canticles > Ancient Chinese Hymns",
+  "lyrics_author": "Nestorian Hymn\ntr. A. T. Roy 1987\nalt. Ivy Balchin 1991, 1994",
+  "music_author": "Chi-fang Liang 1934",
+  "lyrics": "1.\nAll heav'n worships in great awe,\nAll men long for earth's accord,\nMan's true nature is assured,\nGracious, three-pow'r'd Yahweh, Lord.\n\n2.\nRighteous men show true respect,\nAll with wisdom sing Your praise,\nAll the truthful yield in trust,\nSaved by You from evil ways.\n\n3.\nYou are peerless, constant, true,\nFather, Son, and Spirit, one,\nMaster of all other Lords,\nThro' all time true sov'reign Son.\n\n4.\nVeil'd in boundless mystery,\nSearch we fully without end.\nNever, from beginning, seen,\nNever by us mortal sensed.\n\n5.\nOnly you are purest good,\nOnly You true pow'r possess,\nOnly You remain unchanged,\nRoot of lasting righteousness.\n\n6.\nNow we ponder mercy, love,\nFill the nation with Your joy,\n\"Messiah\" is Your holy Son\nAnd salvation without alloy.\n\n7.\nAgeless King and willing lamb\nSharing bitter toil and pain,\nPray, remove man's heavy guilt\n'Til our nature's freed again.\n\n8.\nHoly Son at God's right hand,\nFrom Your throne above the world,\nMaster, hear the call from those\nIn the fire-stream tossed and whirled.\n\n9.\nMaster, and most gracious Sire,\nRuler and good Lord of all,\nTeacher, law creator, King Leader,\nwho saves those who fall.\n\n10.\nLord, provide the meek with strength,\nEyes on You be fixed thereto.\nDrop sweet dew upon the parched,\nTill our roots be fed in You.\n\n11.\nRighteous and adored Messiah,\nMercies wider than the seas,\nGreat and humble Holy Ghost,\nLaws are our sure verities.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 5.215146780014038,
+    "timestamp": "2025-10-30T17:42:23.155916",
+    "image_path": "merge/385.png",
+    "filename": "385.png"
+  }
+}

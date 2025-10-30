@@ -1,0 +1,21 @@
+{
+  "index": "100",
+  "hymn_number": "100",
+  "title": "ROCK OF AGES, CLEFT FOR ME",
+  "subtitle": "TOPLADY",
+  "meter_name": "7. 7. 7. 7. 7. 7.",
+  "theme": "Jesus > the Saviour\nHis Passion",
+  "lyrics_author": "Augustus M. Toplady 1776",
+  "music_author": "Thomas Hastings 1830",
+  "lyrics": "1.\nRock of Ages, cleft for me,\nLet me hide myself in Thee;\nLet the water and the blood,\nFrom Thy wounded side which flowed,\nBe of sin the double cure,\nSave from wrath and make me pure.\n\n2.\nShould my tears for ever flow,\nShould my zeal no respite know,\nAll for sin could not atone:\nThou must save, and Thou alone;\nNothing in my hands I bring,\nSimply to Thy cross I cling.\n\n3.\nWhile I draw this final breath,\nWhen my eyes shall close in death,\nWhen I rise to worlds unknown,\nAnd behold Thee on Thy throne,\nRock of Ages, cleft for me,\nLet me hide myself in Thee.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.199347734451294,
+    "timestamp": "2025-10-30T17:11:13.529050",
+    "image_path": "merge/100.png",
+    "filename": "100.png"
+  }
+}

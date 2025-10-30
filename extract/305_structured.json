@@ -1,0 +1,21 @@
+{
+  "index": "305",
+  "hymn_number": "305",
+  "title": "ART THOU WEARY, ART THOU LANGUID",
+  "subtitle": "BULLINGER (GENEVA)",
+  "meter_name": "8. 5. 8. 3.",
+  "theme": "Devotional > Peace and Joy",
+  "lyrics_author": "John Mason Neale 1862\nbased on St. Stephen of Mar Saba d. 794",
+  "music_author": "Ethelbert W. Bullinger 1874",
+  "lyrics": "1.\nArt thou weary, art thou languid,\nArt thou sore distressed?\n\"Come to Me,\" saith One, \"and coming,\nBe at rest!\"\n\n2.\nHath He marks to lead me to Him,\nIf He be my guide?\n\"In His feet and hands are wound-prints,\nAnd His side.\"\n\n3.\nHath He diadem as Monarch\nThat His brow adorns?\n\"Yea, a crown in very surety,\nBut of thorns!\"\n\n4.\nIf I find Him, if I follow,\nWhat His guerdon here?\n\"Man-y a sorrow, man-y a labour,\nMan-y a tear.\"\n\n5.\nIf I still hold closely to Him,\nWhat hath He at last?\n\"Sorrow vanquished, labour ended,\nJordan past.\"\n\n6.\nIf I ask Him to receive me,\nWill He say me nay?\n\"Not till earth and not till heaven\nPass away.\"\n\n7.\nFind I following, keep I striving,\nIs He sure to bless?\n\"Saints, apostles, prophets, martyrs,\nAnswer: Yes!\"\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 4.961709022521973,
+    "timestamp": "2025-10-30T17:33:29.536122",
+    "image_path": "merge/305.png",
+    "filename": "305.png"
+  }
+}

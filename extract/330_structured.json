@@ -1,0 +1,21 @@
+{
+  "index": "330",
+  "hymn_number": "330",
+  "title": "SAGE AND VIRTUOUS WOMEN OF OLD**",
+  "subtitle": "VIRTUOUS WOMEN",
+  "meter_name": "Irregular",
+  "theme": "Devotional > Forward with Jesus",
+  "lyrics_author": "Yu-zhen Duan 1982\ntr. Wenh-in Ng 1994",
+  "music_author": "Yu-zhen Duan 1982",
+  "lyrics": "1.\nSage and virtuous women of old,\nSet in scripture tales retold;\nThrough the ages shining bright,\nBeauteous feet example provide;\nCloud of witness good and fair,\nLoved and praised everywhere.\n\n2.\nMaid of Moab virtuous Ruth,\nTurned to true God sincerely;\nCast her lot with mother-in-law,\nUnwavering toward Bethlehem;\nGleaning sheaves with patient hand,\nOn the older showed her care.\n\n3.\nJewish maiden, Esther queen,\nHeld close both her land and kin;\nModest despite her high estate,\nConquering fear by righteousness;\nFrom death she saved her people,\nIn deeds she showed her mettle.\n\n4.\nMaria of Bethany,\nFill'd with spirit, crown'd with love;\nPerfumed nard of noble price,\nOn our Lord's self she did pour;\nFor His burial she prepared,\nUnderstood by none but Him.\n\n5.\nJoppa's disciple Dorca,\nGentle like an antelope,\nKnown for good works giving alms,\nMinistry of compassion;\nLoving others, loved by all,\nTeaching both in faith and action.\n\n6.\nThese virtuous ones our models still,\nAll their life they walked the way;\nUp their sacrifice ascending,\nFragrance on earth e'er lingering;\nHoly Spirit, illumine,\nTheir example to emulate.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 7.505101442337036,
+    "timestamp": "2025-10-30T17:36:18.702518",
+    "image_path": "merge/330.png",
+    "filename": "330.png"
+  }
+}

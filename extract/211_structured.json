@@ -1,0 +1,21 @@
+{
+  "index": "211",
+  "hymn_number": "211",
+  "title": "THERE IS A FOUNTAIN",
+  "subtitle": "CLEANSING FOUNTAIN",
+  "meter_name": "C. M. Ref.",
+  "theme": "Devotional > Repentance and Rebirth",
+  "lyrics_author": "William Cowper 1772",
+  "music_author": "early American melody\nL. Mason 1792-1872",
+  "lyrics": "1.\nThere is a fountain filled with blood\nDrawn from Immanuel's veins;\nAnd sinners, plunged beneath that flood,\nLose all their guilty stains.\n\n[Refrain]\nI do believe, I have no doubt,\nHe bore it all for me.\nNailed to the cross, His blood flowed out,\nHis love has made me free.\n\n2.\nDear dying Lamb! Thy precious blood\nShall never lose its pow'r,\nTill all the ransomed church of God\nBe saved, to sin no more.\n\n[Refrain]\nI do believe, I have no doubt,\nHe bore it all for me.\nNailed to the cross, His blood flowed out,\nHis love has made me free.\n\n3.\nE'er since by faith I saw the stream\nThy flowing wounds supply,\nRedeeming love has been my theme,\nAnd shall be till I die.\n\n[Refrain]\nI do believe, I have no doubt,\nHe bore it all for me.\nNailed to the cross, His blood flowed out,\nHis love has made me free.\n\n4.\nThen, in a nobler, sweeter song,\nI'll sing Thy power to save,\nWhen this poor lisping, stammering tongue\nLies silent in the grave.\n\n[Refrain]\nI do believe, I have no doubt,\nHe bore it all for me.\nNailed to the cross, His blood flowed out,\nHis love has made me free.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.978405475616455,
+    "timestamp": "2025-10-30T17:23:07.608874",
+    "image_path": "merge/211.png",
+    "filename": "211.png"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "index": "397",
+  "hymn_number": "397",
+  "title": "HEAR OUR PRAYER, O LORD",
+  "subtitle": "WHELPTON",
+  "meter_name": "5. 5. 6. 5.",
+  "theme": "Special Canticles > Canticles",
+  "lyrics_author": "选自《儿童圣诗及崇拜文》",
+  "music_author": "George Whelpton 1847-1930\n惠尔普顿曲 1847-1930",
+  "lyrics": "1.\nHear our prayer, O Lord,\nHear our prayer, O Lord,\nIncline Thine ear to us,\nAnd grant us Thy peace.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.205439567565918,
+    "timestamp": "2025-10-30T17:43:37.388404",
+    "image_path": "merge/397.png",
+    "filename": "397.png"
+  }
+}

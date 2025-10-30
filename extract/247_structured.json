@@ -1,0 +1,21 @@
+{
+  "index": "247",
+  "hymn_number": "247",
+  "title": "FRAGRANT GARDEN*",
+  "subtitle": "ORCHID BULB",
+  "meter_name": "7. 6. 7. 6. D. Ref.",
+  "theme": "Devotional > Gracious Love of our Lord",
+  "lyrics_author": "Shou-lin Tang 1951\ntr. Andrew T. Roy 1995",
+  "music_author": "English melody\narr. Shou-lin Tang 1951\nharm. Kang-yao Zhou 1981",
+  "lyrics": "1.\nWind of the north, O now blow!\nSouth wind, come forth, and flow\nsoftly o'er my heart's garden\nto spread its fragrance far.\nHis fruit is sweetly ripened;\nit gives my heart fresh zest.\nHis love is stronger than death,\nfar longer it will last.\nLet us enter the garden,\nand taste the fruit's sweet wine.\n\n[Refrain]\nLord, we adore You, draw near that Your\npure love may dwell in our hearts forever.\n\n2.\nMy love's like an apple tree:\nHis shades provide my rest.\nsoftly o'er my heart's garden\nto spread its fragrance far.\nHis fruit is sweetly ripened;\nit gives my heart fresh zest.\nHis love is stronger than death,\nfar longer it will last.\nLet us enter the garden,\nand taste the fruit's sweet wine.\n\n[Refrain]\nLord, we adore You, draw near that Your\npure love may dwell in our hearts forever.\n\n3.\nWould that on his heart I could\nbe engraved like a seal.\nsoftly o'er my heart's garden\nto spread its fragrance far.\nHis fruit is sweetly ripened;\nit gives my heart fresh zest.\nHis love is stronger than death,\nfar longer it will last.\nLet us enter the garden,\nand taste the fruit's sweet wine.\n\n[Refrain]\nLord, we adore You, draw near that Your\npure love may dwell in our hearts forever.\n\n4.\nO love of my heart, draw near\nI am yours, you are mine.\nsoftly o'er my heart's garden\nto spread its fragrance far.\nHis fruit is sweetly ripened;\nit gives my heart fresh zest.\nHis love is stronger than death,\nfar longer it will last.\nLet us enter the garden,\nand taste the fruit's sweet wine.\n\n[Refrain]\nLord, we adore You, draw near that Your\npure love may dwell in our hearts forever.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 10.01517915725708,
+    "timestamp": "2025-10-30T17:27:04.203275",
+    "image_path": "merge/247.png",
+    "filename": "247.png"
+  }
+}

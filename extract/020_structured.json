@@ -1,0 +1,21 @@
+{
+  "index": "020",
+  "hymn_number": "20",
+  "title": "O WORSHIP THE KING, ALL GLORIOUS ABOVE",
+  "subtitle": "HANOVER",
+  "meter_name": "10. 10. 11. 11.",
+  "theme": "Adoration and praise > The Father",
+  "lyrics_author": "Robert Grant 1833 alt.",
+  "music_author": "William Croft 1708",
+  "lyrics": "1.\nO worship the King, all glorious above,\nO gratefully sing His pow'r and His love;\nOur Shield and Defender, the Ancient of Days,\nPavilioned in splendour, and girded with praise.\n\n2.\nO tell of His might, O sing of His grace,\nWhose robe is the light, whose canopy space;\nHis chariots of wrath the deep thunder-clouds form,\nAnd dark is His path on the wings of the storm.\n\n3.\nThy bountiful care, what tongue can recite?\nIt breathes in the air, it shines in the light;\nIt streams from the hills, it descends to the plain,\nAnd sweetly distills in the dew and the rain.\n\n4.\nO measureless Might, ineffable Love,\nWhile angels delight to hymn Thee above,\nThe humbler creation, though feeble their lays,\nWith true adoration shall sing to Thy praise.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.069855690002441,
+    "timestamp": "2025-10-30T17:02:36.460268",
+    "image_path": "merge/020.png",
+    "filename": "020.png"
+  }
+}

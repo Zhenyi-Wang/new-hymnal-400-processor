@@ -1,0 +1,21 @@
+{
+  "index": "062",
+  "hymn_number": "62",
+  "title": "HOLY SPIRIT IS LIKE THE WIND**",
+  "subtitle": "FENG XIU ZHU",
+  "meter_name": "Irregular",
+  "theme": "Adoration and praise > The Holy Spirit",
+  "lyrics_author": "Wei-fan Wang 1982\ntr. Grace Shangkuan Koo 1994\nalt. Ivy Balchin and W. H. Wong 1995",
+  "music_author": "Wei-fan Wang 1982\nharm. Guo-ren Zhong 1982",
+  "lyrics": "1.\nHoly Spirit is like the wind,\nHear it blowing above the trees;\nWhere the wind blows, the flowers bloom,\nWhere the wind blows there is life.\nMay it blow, oh, blow frequently;\nPray, pray that it never wavers.\nWhere the Spirit is there is springtime,\nLike silent flowers their fragrance pour.\n\n2.\nHoly Spirit is like the spring,\nO'er the mountain a creek or fall;\nOr a river flows mightily,\nEver nourish the trees and greens.\nMay it richly nourish me;\nThat I can bear fruits abundantly.\nConstant growing of fruits of life,\nDepends on the life giving dew.\n\n3.\nHoly Spirit is like the oil,\nMakes the house bright with shining lamp;\nLike the ointment that touched the robe,\nSo is God's love which fills our heart.\nMay it pour, oh, pour constantly,\nBathe me in God's grace, my only hope.\nTeach me always, oh Holy Spirit,\nAnd I will listen and obey.\n\n4.\nHoly Spirit is like a sword,\nPenetrating our heart and soul;\nLike the flaming eyes of our Lord,\nSee through our thoughts and inner-most.\nSearch me Lord, oh, search me keenly;\nForgive my hidden iniquities.\nIn your light, Lord, my soul is naked,\nMould me in Your image as You wish.\n\n5.\nHoly Spirit is like the fire,\nPurifying the dregs of life;\nLike the bright light that shines our way,\nClearing our sight from doubt and fear.\nPurge me Lord, oh, purge me clean;\nGuide me through pathway of your love.\nMay I become Your golden tool,\nAbide in Your light and flame of love.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 8.268511533737183,
+    "timestamp": "2025-10-30T17:07:07.688266",
+    "image_path": "merge/062.png",
+    "filename": "062.png"
+  }
+}

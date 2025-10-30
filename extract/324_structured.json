@@ -1,0 +1,21 @@
+{
+  "index": "324",
+  "hymn_number": "324",
+  "title": "GOD OF GRACE AND GOD OF GLORY",
+  "subtitle": "CWM RHONDDA",
+  "meter_name": "8. 7. 8. 7. 7. 7.",
+  "theme": "Devotional > Forward with Jesus",
+  "lyrics_author": "Harry Emerson Fosdick 1878-1969",
+  "music_author": "John Hughes 1907",
+  "lyrics": "1.\nGod of grace and God of glory,\nOn Thy people pour Thy power;\nCrown Thine ancient church's story,\nBring her bud to glorious flower.\nGrant us wisdom,\nGrant us courage,\nFor the facing of this hour.\n\n2.\nCure Thy children's warring madness;\nBend our pride to Thy control;\nShame our wanton, selfish gladness,\nRich in things and poor in soul.\nGrant us wisdom,\nGrant us courage,\nLest we miss Thy kingdom's goal.\n\n3.\nSet our feet on lofty places;\nGird our lives that they may be\nArmoured with all Christ-like graces,\nIn the fight to set men free.\nGrant us wisdom,\nGrant us courage,\nThat we fail not man nor Thee.\n\n4.\nSave us from weak resignation\nTo the evils we deplore;\nLet the search for Thy salvation\nBe our glory evermore.\nGrant us wisdom,\nGrant us courage,\nServing Thee Whom we adore.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.093855619430542,
+    "timestamp": "2025-10-30T17:35:35.300206",
+    "image_path": "merge/324.png",
+    "filename": "324.png"
+  }
+}

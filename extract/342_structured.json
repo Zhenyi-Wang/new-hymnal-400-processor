@@ -1,0 +1,21 @@
+{
+  "index": "342",
+  "hymn_number": "342",
+  "title": "TAKE MY LIFE, AND LET IT BE",
+  "subtitle": "TAKE MY LIFE",
+  "meter_name": "7.7.7.7. Ref.",
+  "theme": "Devotional > Consecration",
+  "lyrics_author": "Frances R. Havergal 1874",
+  "music_author": "William J. Kirkpatrick 1838-1921",
+  "lyrics": "1.\nTake my life, and let it be\nConsecrated, Lord, to Thee:\nTake my moments and my days,\nLet them flow in ceaseless praise.\n\n[Refrain]\nCovered in the Saviour's precious blood,\nFlowing fountain of all purity,\nLord, my life, my heart, my everything for Thee\nFrom now thro' eternity.\n\n2.\nTake my hands, and let them move\nAt the impulse of Thy love:\nTake my feet and let them be\nSwift and beautiful for Thee.\n\n[Refrain]\nCovered in the Saviour's precious blood,\nFlowing fountain of all purity,\nLord, my life, my heart, my everything for Thee\nFrom now thro' eternity.\n\n3.\nTake my voice, and let me sing\nAlways, only, for my King:\nTake my lips, and let them be\nFilled with messages from Thee.\n\n[Refrain]\nCovered in the Saviour's precious blood,\nFlowing fountain of all purity,\nLord, my life, my heart, my everything for Thee\nFrom now thro' eternity.\n\n4.\nTake my silver and my gold;\nNot a mite would I withhold:\nTake my intellect, and use\nEvery power as Thou shalt choose.\n\n[Refrain]\nCovered in the Saviour's precious blood,\nFlowing fountain of all purity,\nLord, my life, my heart, my everything for Thee\nFrom now thro' eternity.\n\n5.\nTake my will, and make it Thine;\nIt shall be no longer mine:\nTake my heart, it is Thine own;\nIt shall be Thy royal throne.\n\n[Refrain]\nCovered in the Saviour's precious blood,\nFlowing fountain of all purity,\nLord, my life, my heart, my everything for Thee\nFrom now thro' eternity.\n\n6.\nTake my love; my Lord, I pour\nAt Thy feet its treasure-store:\nTake my self, and I will be\nEver, only, all for Thee.\n\n[Refrain]\nCovered in the Saviour's precious blood,\nFlowing fountain of all purity,\nLord, my life, my heart, my everything for Thee\nFrom now thro' eternity.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 7.158310413360596,
+    "timestamp": "2025-10-30T17:37:40.137690",
+    "image_path": "merge/342.png",
+    "filename": "342.png"
+  }
+}

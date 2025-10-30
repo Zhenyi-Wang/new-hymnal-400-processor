@@ -1,0 +1,21 @@
+{
+  "index": "351",
+  "hymn_number": "351",
+  "title": "O MASTER, LET ME WALK WITH THEE",
+  "subtitle": "MARYTON",
+  "meter_name": "L. M.",
+  "theme": "Devotional > Loyalty and Service",
+  "lyrics_author": "Washington Gladden 1879",
+  "music_author": "Henry Percy Smith 1874",
+  "lyrics": "1.\nO Master, let me walk with Thee\nIn lowly paths of service free;\nTell me Thy secret, help me bear\nThe strain of toil, the fret of care.\n\n2.\nHelp me the slow of heart to move\nBy some clear, winning word of love;\nTeach me the wayward feet to stay,\nAnd guide them in the homeward way.\n\n3.\nTeach me Thy patience; still with Thee\nIn closer, dearer company,\nIn work that keeps faith sweet and strong,\nIn trust that triumphs over wrong.\n\n4.\nIn hope that sends a shining ray\nFar down the future's broad 'ning way,\nIn peace that only Thou canst give,\nWith Thee, O Master, let me live.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 4.6206347942352295,
+    "timestamp": "2025-10-30T17:38:37.657343",
+    "image_path": "merge/351.png",
+    "filename": "351.png"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "index": "276",
+  "hymn_number": "276",
+  "title": "TRUST AND OBEY",
+  "subtitle": "TRUST AND OBEY",
+  "meter_name": "6. 6. 9. D. Ref.",
+  "theme": "Devotional > Trust and Obedience",
+  "lyrics_author": "John H. Sammis 1846-1919",
+  "music_author": "Daniel B. Towner 1850-1919",
+  "lyrics": "1.\nWhen we walk with the Lord\nIn the Light of His Word,\nWhat a glory He sheds on our way!\nWhile we do His good will,\nHe abides with us still,\nAnd with all who will trust and obey.\n\n[Refrain]\nTrust and obey,\nfor there's no other way\nTo be happy in Jesus,\nBut to trust and obey.\n\n2.\nNot a shadow can rise,\nNot a cloud in the skies,\nBut His smile quickly drives it away;\nNot a doubt or a fear,\nNot a sigh nor a tear,\nCan abide while we trust and obey.\n\n[Refrain]\nTrust and obey,\nfor there's no other way\nTo be happy in Jesus,\nBut to trust and obey.\n\n3.\nNot a burden we bear,\nNot a sorrow we share,\nBut our toil He doth richly repay;\nNot a grief nor a loss,\nNot a frown or a cross,\nBut is blest if we trust and obey.\n\n[Refrain]\nTrust and obey,\nfor there's no other way\nTo be happy in Jesus,\nBut to trust and obey.\n\n4.\nThen in fellowship sweet\nWe will sit at His feet,\nOr we'll walk by His side in the way;\nWhat He says we will do,\nWhere He sends we will go,\nNever fear, only trust and obey.\n\n[Refrain]\nTrust and obey,\nfor there's no other way\nTo be happy in Jesus,\nBut to trust and obey.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.089473485946655,
+    "timestamp": "2025-10-30T17:30:13.595462",
+    "image_path": "merge/276.png",
+    "filename": "276.png"
+  }
+}

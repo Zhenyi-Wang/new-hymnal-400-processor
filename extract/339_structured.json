@@ -1,0 +1,21 @@
+{
+  "index": "339",
+  "hymn_number": "339",
+  "title": "JUST AS I AM, THINE OWN TO BE",
+  "subtitle": "JUST AS I AM",
+  "meter_name": "8. 8. 8. 6.",
+  "theme": "Devotional > Consecration",
+  "lyrics_author": "Marianne Hearn 1887",
+  "music_author": "Joseph Barnby 1838-1896",
+  "lyrics": "1.\nJust as I am, Thine own to be,\nFriend of the young,\nWho lovest me,\nTo consecrate myself to Thee,\nO Jesus Christ, I come.\n\n2.\nIn the glad morning of my day,\nMy life to lay,\nMy vows to pay,\nWith no reserve and no delay,\nWith all my heart, I come.\n\n3.\nI would live ever in the light,\nI would work ever for the right,\nI would serve Thee with all my might,\nTherefore, to Thee I come.\n\n4.\nJust as I am, young, strong and free,\nTo be the best that I can be,\nFor truth and righteousness and Thee,\nLord of my life, I come.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 5.760720252990723,
+    "timestamp": "2025-10-30T17:37:20.993921",
+    "image_path": "merge/339.png",
+    "filename": "339.png"
+  }
+}

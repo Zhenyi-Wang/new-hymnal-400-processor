@@ -1,0 +1,21 @@
+{
+  "index": "340",
+  "hymn_number": "340",
+  "title": "JESUS, I MY CROSS HAVE TAKEN",
+  "subtitle": "ELLESDIE",
+  "meter_name": "8. 7. 8. 7. D.",
+  "theme": "Devotional > Consecration",
+  "lyrics_author": "Henry Francis Lyte 1824",
+  "music_author": "Wolfgang A. Mozart 1756-1791\narr. Hubert P. Main 1873",
+  "lyrics": "1.\nJesus, I my cross have taken,\nAll to leave and follow Thee;\nDestitute, despised, forsaken,\nThou, from hence, my all shalt be.\nPerish every fond ambition,\nAll I've sought or hoped or known;\nYet how rich is my condition,\nGod and heaven are still my own!\n\n2.\nMan may trouble and distress me,\n'Twill but drive me to Thy breast;\nLife with trials hard may press me,\nHeaven will bring me sweeter rest.\nO 'tis not in grief to harm me\nWhile Thy love is left to me;\nWere that joy unmixed with Thee.\n\n3.\nTake, my soul, thy full salvation,\nRise o'er sin and fear and care;\nJoy to find in every station\nSomething still to do or bear;\nThink what Spirit dwells within thee,\nWhat a Father's smile is thine;\nChild of heaven, shouldst thou repine?\n\n4.\nHaste thee on from grace to glory,\nArmed by faith and winged by prayer;\nHeaven's eternal day's before thee,\nGod's own hand shall guide thee there.\nSoon shall close thy earthly mission;\nSwift shall pass thy pilgrim days;\nHope shall change to glad fruition,\nFaith to sight, and prayer to praise.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 5.676515579223633,
+    "timestamp": "2025-10-30T17:37:26.670815",
+    "image_path": "merge/340.png",
+    "filename": "340.png"
+  }
+}

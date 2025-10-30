@@ -1,0 +1,21 @@
+{
+  "index": "138",
+  "hymn_number": "138",
+  "title": "PRAISE OUR FATHER FOR THIS LORD'S DAY*",
+  "subtitle": "PU TUO",
+  "meter_name": "8. 8. 7. 8.",
+  "theme": "Church life > Public worship, Meetings",
+  "lyrics_author": "Tzu-chen Chao 1931\ntr. Frank W. Price 1953",
+  "music_author": "traditional Chinese melody\nharm. Bliss Wiant 1934",
+  "lyrics": "1.\nPraise our Father for this Lord's day,\nPraise His goodness now and alway.\nBy His grace we all do live;\nPraise His goodness, now and alway.\n\n2.\nAfter toiling thro' the long week,\nNow we come to hear Thy voice speak.\nIn Thy house may all be blessed,\nNow we come to hear Thy voice speak.\n\n3.\nSometimes we bear pain and sorrow,\nSometimes darkness hides the morrow;\nFather, Father, leave us not\nSometimes darkness hides the morrow.\n\n4.\nSometimes we find peace and gladness,\nCalm and hope in joy or sadness;\nOn our way God sheds His light,\nCalm and hope in joy or sadness.\n\n5.\nHere we come our lives to offer,\nHearts and minds we humbly proffer.\nFather, hear us while we pray,\nHearts and minds we humbly proffer.\n\nIn His mercy He does forgive.\nHere may all find strength and true rest.\nWhen sore trouble falls as our lot,\nLoves us ever, day and dark night.\nAnd receive us, now and for aye.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 5.31786584854126,
+    "timestamp": "2025-10-30T17:15:19.830329",
+    "image_path": "merge/138.png",
+    "filename": "138.png"
+  }
+}

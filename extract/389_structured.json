@@ -1,0 +1,21 @@
+{
+  "index": "389",
+  "hymn_number": "389",
+  "title": "LORD, HAVE MERCY UPON US",
+  "subtitle": "KYRIE ELEISON",
+  "meter_name": "",
+  "theme": "Special Canticles > Canticles",
+  "lyrics_author": "",
+  "music_author": "Thomas Tallis 1520-1585",
+  "lyrics": "1.\nFirst Commandment: I am the Lord your God, you shall have no other god to set\nagainst me.\n\n[Refrain 1]\nLord, have mercy upon us, and incline our hearts to keep this law.\n\n2.\nSecond Commandment: You shall not make carved images for yourself,\nnor bow down to them or worship them.\n\n[Refrain 1]\nLord, have mercy upon us, and incline our hearts to keep this law.\n\n3.\nThird Commandment: You shall not make wrong use of the name of the Lord your God.\n\n[Refrain 1]\nLord, have mercy upon us, and incline our hearts to keep this law.\n\n4.\nFourth Commandment: Remember to keep the sabbath day holy.\n\n[Refrain 1]\nLord, have mercy upon us, and incline our hearts to keep this law.\n\n5.\nFifth Commandment: Honour your father and your mother.\n\n[Refrain 1]\nLord, have mercy upon us, and incline our hearts to keep this law.\n\n6.\nSixth Commandment: You shall not commit murder.\n\n[Refrain 1]\nLord, have mercy upon us, and incline our hearts to keep this law.\n\n7.\nSeventh Commandment: You shall not commit adultery.\n\n[Refrain 1]\nLord, have mercy upon us, and incline our hearts to keep this law.\n\n8.\nEighth Commandment: You shall not steal.\n\n[Refrain 1]\nLord, have mercy upon us, and incline our hearts to keep this law.\n\n9.\nNinth Commandment: You shall not give false evidence against your neighbour.\n\n[Refrain 1]\nLord, have mercy upon us, and incline our hearts to keep this law.\n\n10.\nTenth Commandment: You shall not covet anything that belongs to others.\n\n[Refrain 2]\nLord, have mercy upon us, and write all\nthese Thy laws in our hearts, we beseech Thee.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.832903146743774,
+    "timestamp": "2025-10-30T17:42:47.061022",
+    "image_path": "merge/389.png",
+    "filename": "389.png"
+  }
+}

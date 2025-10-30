@@ -1,0 +1,21 @@
+{
+  "index": "203",
+  "hymn_number": "203",
+  "title": "SWEET HOUR OF PRAYER",
+  "subtitle": "SWEET HOUR OF PRAYER",
+  "meter_name": "L. M. D.",
+  "theme": "Devotional > Holy Scripture and Prayer",
+  "lyrics_author": "William W. Walford 1845",
+  "music_author": "William Batchelder Bradbury 1859",
+  "lyrics": "1.\nSweet hour of prayer, sweet hour of prayer,\nThat calls me from a world of care,\nAnd bids me at my Father's throne,\nMake all my wants and wishes known!\nIn seasons of distress and grief,\nMy soul has often found relief,\nAnd oft escaped the tempter's snare,\nBy thy return, sweet hour of prayer.\n\n2.\nSweet hour of prayer, sweet hour of prayer,\nThe joys I feel, the bliss I share,\nOf those whose anxious spirits burn,\nWith strong desires for thy return!\nWith such I hasten to the place,\nWhere God my Saviour shows His face,\nAnd gladly take my station there,\nAnd wait for thee, sweet hour of prayer.\n\n3.\nSweet hour of prayer, sweet hour of prayer,\nThy wings shall my petition bear\nTo Him, whose truth and faithfulness\nEngage the waiting soul to bless;\nAnd since He bids me seek His face,\nBelieve His Word, and trust His grace,\nI'll cast on Him my every care,\nAnd wait for thee, sweet hour of prayer.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 5.189552307128906,
+    "timestamp": "2025-10-30T17:22:14.000512",
+    "image_path": "merge/203.png",
+    "filename": "203.png"
+  }
+}

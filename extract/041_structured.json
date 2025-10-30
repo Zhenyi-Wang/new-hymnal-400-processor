@@ -1,0 +1,21 @@
+{
+  "index": "041",
+  "hymn_number": "41",
+  "title": "BLESSED BE THE NAME",
+  "subtitle": "BLESSED BE THE NAME",
+  "meter_name": "8. 6. 8. 6. Ref",
+  "theme": "Adoration and praise > The Son",
+  "lyrics_author": "W. H. Clark 19 century\nRalph E. Hudson refrain",
+  "music_author": "Ralph E. Hudson 1843-1901\nharm. William J. Kirkpatrick 1891",
+  "lyrics": "1.\nAll praise to Him who reigns above\nIn majesty supreme,\nWho gave His Son for man to die,\nThat He might man redeem!\n\n[Refrain]\nBlessed be the name! Blessed be the name!\nBlessed be the name of the Lord!\nBlessed be the name! Blessed be the name!\nBlessed be the name of the Lord!\n\n2.\nHis name above all names shall stand,\nExalted more and more,\nAt God the Father's own right hand,\nWhere angel-hosts adore.\n\n[Refrain]\nBlessed be the name! Blessed be the name!\nBlessed be the name of the Lord!\nBlessed be the name! Blessed be the name!\nBlessed be the name of the Lord!\n\n3.\nRedeemer, Saviour, friend of man\nOnce ruined by the fall,\nThou hast devised salvation's plan,\nFor Thou hast died for all.\n\n[Refrain]\nBlessed be the name! Blessed be the name!\nBlessed be the name of the Lord!\nBlessed be the name! Blessed be the name!\nBlessed be the name of the Lord!\n\n4.\nHis name shall be the Counsellor,\nThe mighty Prince of Peace,\nOf all earth's kingdoms conqueror,\nWhose reign shall never cease.\n\n[Refrain]\nBlessed be the name! Blessed be the name!\nBlessed be the name of the Lord!\nBlessed be the name! Blessed be the name!\nBlessed be the name of the Lord!\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 5.064153671264648,
+    "timestamp": "2025-10-30T17:04:52.297489",
+    "image_path": "merge/041.png",
+    "filename": "041.png"
+  }
+}

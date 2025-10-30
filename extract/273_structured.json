@@ -1,0 +1,21 @@
+{
+  "index": "273",
+  "hymn_number": "273",
+  "title": "GOD HATH NOT PROMISED",
+  "subtitle": "GRACE SUFFICIENT",
+  "meter_name": "8. 9. 8. 9. Ref.",
+  "theme": "Devotional > Following Divine Guidance",
+  "lyrics_author": "Annie J. Flint",
+  "music_author": "William M. Runyan",
+  "lyrics": "1.\nGod hath not promised skies always blue,\nFlower-strewn pathways, all our lives through;\nGod hath not promised sun without rain,\nJoy without sorrow, peace without pain.\n\n[Refrain]\nBut God has promised strength for the day,\nRest for the labour, light for the way,\nGrace for the trials, help from above,\nUnfailing sympathy, Undying love.\n\n2.\nGod hath not promised we shall not know\nToil and temptation, trouble and woe;\nHe hath not told us we shall not bear\nMany a burden, many a care.\n\n[Refrain]\nBut God has promised strength for the day,\nRest for the labour, light for the way,\nGrace for the trials, help from above,\nUnfailing sympathy, Undying love.\n\n3.\nGod hath not promised smooth roads and wide,\nSwift, easy travel, needing no guide;\nNever a mountain, rocky and steep,\nNever a river, turbid and deep.\n\n[Refrain]\nBut God has promised strength for the day,\nRest for the labour, light for the way,\nGrace for the trials, help from above,\nUnfailing sympathy, Undying love.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.531793832778931,
+    "timestamp": "2025-10-30T17:29:51.164753",
+    "image_path": "merge/273.png",
+    "filename": "273.png"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "index": "088",
+  "hymn_number": "88",
+  "title": "ALL GLORY, LAUD, AND HONOUR",
+  "subtitle": "ST. THEODULPH",
+  "meter_name": "7. 6. 7. 6. D.",
+  "theme": "Jesus > the Saviour > His Passion",
+  "lyrics_author": "St. Theodulph of Orleans 800\ntr. John Mason Neale 1854",
+  "music_author": "melody Melchior Teschner c. 1613\nharm. Johann Sebastian Bach 1685-1750",
+  "lyrics": "1.\nAll glory, laud, and honour\nTo Thee, Redeemer, King,\nTo whom the lips of children\nMade sweet hosannas ring.\n\n[Refrain]\nAll glory, laud, and honour\nTo Thee, Redeemer, King,\nTo whom the lips of children\nMade sweet hosannas ring.\n\n2.\nThou art the King of Israel,\nThou David's royal Son,\nWho in the Lord's name comest,\nThe King and blessed one.\n\n[Refrain]\nAll glory, laud, and honour\nTo Thee, Redeemer, King,\nTo whom the lips of children\nMade sweet hosannas ring.\n\n3.\nThe company of angels\nAre praising Thee on high,\nAnd mortal men and all things\nCreated make reply:\n\n[Refrain]\nAll glory, laud, and honour\nTo Thee, Redeemer, King,\nTo whom the lips of children\nMade sweet hosannas ring.\n\n4.\nThe people of the Hebrews\nWith palms before Thee went;\nOur praise and prayer and anthems\nBefore Thee we present.\n\n[Refrain]\nAll glory, laud, and honour\nTo Thee, Redeemer, King,\nTo whom the lips of children\nMade sweet hosannas ring.\n\n5.\nTo Thee before Thy Passion\nThey sang their hymns of praise;\nTo Thee now high exalted\nOur melody we raise.\n\n[Refrain]\nAll glory, laud, and honour\nTo Thee, Redeemer, King,\nTo whom the lips of children\nMade sweet hosannas ring.\n\n6.\nThou didst accept their praises;\nAccept the prayers we bring,\nWho in all good delightest,\nThou good and gracious King.\n\n[Refrain]\nAll glory, laud, and honour\nTo Thee, Redeemer, King,\nTo whom the lips of children\nMade sweet hosannas ring.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.328537940979004,
+    "timestamp": "2025-10-30T17:10:00.307782",
+    "image_path": "merge/088.png",
+    "filename": "088.png"
+  }
+}

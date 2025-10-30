@@ -1,0 +1,21 @@
+{
+  "index": "199",
+  "hymn_number": "199",
+  "title": "STROLLING LONE AT EARLY MORNING*",
+  "subtitle": "PURE HEART",
+  "meter_name": "C. M. D.",
+  "theme": "Devotional > Holy Scripture and Prayer",
+  "lyrics_author": "Rev. Chang c. 1895\ntr. Mildred A. Wiant c. 1966",
+  "music_author": "Yin-Lan Su 1934\narr. Bliss Wiant 1934",
+  "lyrics": "1.\nStrolling lone at early morning,\nLost in meditation,\nNaught do I hear, naught do I see,\nNaught do I see,\nFilled with benediction.\nSuddenly my Lord appeareth,\nWalks as if close by me,\nFondly speaking, as a dear friend,\nDeepening my devotion.\n\n2.\nLone I walk the road at midday,\nWishing good news might spread,\nThink of the grain, time in swift flight,\nHarvest seems too far ahead.\nSuddenly my Lord appeareth,\nWalks as if beside me;\nGently leading me, like a shepherd,\nGives new strength and surety.\n\n3.\nAs I sit alone at evening,\nStudying the gospel,\nReading softly, searching deeply\nTruths more sweet than words can tell,\nSuddenly His face appeareth,\nHe is as before me;\nGently, kindly teaching the Word,\nSudden joy He gives me.\n\n4.\nI'd repent of sore offenses,\nMy love's not yet perfect;\nSaviour, I beg, take away greed,\nMake my heart Thy subject.\nPray Thee, Saviour, stay beside me,\nMove as water living,\nBlame or command, help and protect,\nTill to heav'n I'm homing.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 8.601574897766113,
+    "timestamp": "2025-10-30T17:21:48.562399",
+    "image_path": "merge/199.png",
+    "filename": "199.png"
+  }
+}

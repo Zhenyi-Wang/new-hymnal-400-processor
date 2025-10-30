@@ -1,0 +1,21 @@
+{
+  "index": "066",
+  "hymn_number": "66",
+  "title": "O COME, O COME, EMMANUEL",
+  "subtitle": "VENI EMMANUEL",
+  "meter_name": "8. 8. 8. 8. 8. 8.",
+  "theme": "Jesus > the Saviour > His Birth",
+  "lyrics_author": "based on ancient Latin antiphons c. 9th century\ntr. John Mason Neale 1851",
+  "music_author": "ancient plain song, 13th cent.\nadapt. Thomas Helmore, 1854\nharm. J. F. Ohl, 1917",
+  "lyrics": "1.\nO come, O come, Emmanuel,\nAnd ransom captive Israel,\nThat mourns in lonely exile here,\nUntil the Son of God appear.\n\n(Refrain) Chorus\nRejoice! Rejoice!\nEmmanuel Shall come to thee, O Israel!\n\n2.\nO come, Thou Day-spring, come and cheer\nOur spirits by Thine advent here;\nDisperse the gloomy clouds of night,\nAnd death's dark shadows put to flight.\n\n(Refrain) Chorus\nRejoice! Rejoice!\nEmmanuel Shall come to thee, O Israel!\n\n3.\nO come, Thou Key of David, come,\nAnd open wide our heavenly home;\nMake safe, the way that leads on high,\nAnd close the path to misery.\n\n(Refrain) Chorus\nRejoice! Rejoice!\nEmmanuel Shall come to thee, O Israel!\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 7.10457181930542,
+    "timestamp": "2025-10-30T17:07:33.143879",
+    "image_path": "merge/066.png",
+    "filename": "066.png"
+  }
+}

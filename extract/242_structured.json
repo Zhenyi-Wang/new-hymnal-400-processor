@@ -1,0 +1,21 @@
+{
+  "index": "242",
+  "hymn_number": "242",
+  "title": "I AM SO GLAD THAT JESUS LOVES ME",
+  "subtitle": "JESUS LOVES EVEN ME",
+  "meter_name": "10. 10. 10. 10. Ref.",
+  "theme": "Devotional > Gracious Love of our Lord",
+  "lyrics_author": "Philip P. Bliss 1870",
+  "music_author": "Philip P. Bliss 1870",
+  "lyrics": "1.\nI am so glad that our Father in heav'n\nTells of His love in the book He has giv'n:\nWonderful things in the Bible I see;\nThis is the dearest, that Jesus loves me.\n\n[Refrain]\nI am so glad that Jesus loves me,\nJesus loves me, Jesus loves me,\nI am so glad that Jesus loves me,\nJesus loves even me!\n\n2.\nTho' I forget Him, and wander away,\nStill He doth love me wherever I stray:\nBack to His dear loving arms do I flee,\nWhen I remember that Jesus loves me.\n\n[Refrain]\nI am so glad that Jesus loves me,\nJesus loves me, Jesus loves me,\nI am so glad that Jesus loves me,\nJesus loves even me!\n\n3.\nJesus loves me, and I know I love Him;\nLove brought Him down my poor soul to redeem;\nYes, it was love made Him die on the tree;\nOh, I am certain that Jesus loves me.\n\n[Refrain]\nI am so glad that Jesus loves me,\nJesus loves me, Jesus loves me,\nI am so glad that Jesus loves me,\nJesus loves even me!\n\n4.\nO if there's only one song I can sing,\nWhen in His beauty I see the great King,\nThis shall my song in eternity be,\nO what a wonder that Jesus loves me.\n\n[Refrain]\nI am so glad that Jesus loves me,\nJesus loves me, Jesus loves me,\nI am so glad that Jesus loves me,\nJesus loves even me!\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 5.464715003967285,
+    "timestamp": "2025-10-30T17:26:28.173037",
+    "image_path": "merge/242.png",
+    "filename": "242.png"
+  }
+}

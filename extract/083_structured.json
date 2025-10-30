@@ -1,0 +1,21 @@
+{
+  "index": "083",
+  "hymn_number": "83",
+  "title": "JOYFUL TIDINGS BRING*",
+  "subtitle": "JOYFUL TIDINGS",
+  "meter_name": "10. 10. 11. 11. Ref.",
+  "theme": "Jesus > the Saviour > His Birth",
+  "lyrics_author": "Anonymous (alt.)\ntr. Wenh-in Ng 1994",
+  "music_author": "Chinese traditional melody\narr. Shen-ben Lin 1982",
+  "lyrics": "1.\nJoyful tidings bring, one and all come sing;\nJerusalem rejoice, Messiah's King!\nZion's news is all o'er the earth: Saviour's born!\nJerusalem rejoice, Messiah's King!\n\n[Refrain]\nJesus Christ has emptied Himself to save all.\nEverywhere the faithful receive God's deep grace.\nO, Joyful tidings\nHeavenly hosts with hallelujahs fill the skies.\nbring, one and all come sing, Jerusalem rejoice: Messiah's King!\n\n2.\nJoyful tidings bring, one and all come sing;\nJerusalem rejoice, Messiah's King!\nPeople everywhere tell of Saviour's birth.\nJerusalem rejoice, Messiah's King!\n\n[Refrain]\nJesus Christ has emptied Himself to save all.\nEverywhere the faithful receive God's deep grace.\nO, Joyful tidings\nHeavenly hosts with hallelujahs fill the skies.\nbring, one and all come sing, Jerusalem rejoice: Messiah's King!\n\n3.\nJoyful tidings bring, one and all come sing;\nJerusalem rejoice, Messiah's King!\nReverently we offer up our thankful hearts;\nJerusalem rejoice, Messiah's King!\n\n[Refrain]\nJesus Christ has emptied Himself to save all.\nEverywhere the faithful receive God's deep grace.\nO, Joyful tidings\nHeavenly hosts with hallelujahs fill the skies.\nbring, one and all come sing, Jerusalem rejoice: Messiah's King!\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 7.261782646179199,
+    "timestamp": "2025-10-30T17:09:27.931655",
+    "image_path": "merge/083.png",
+    "filename": "083.png"
+  }
+}

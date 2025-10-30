@@ -1,0 +1,21 @@
+{
+  "index": "150",
+  "hymn_number": "150",
+  "title": "GOD, BE PRAISED AT EARLY MORN**",
+  "subtitle": "EARLY MORN",
+  "meter_name": "7. 7. 7. 7.",
+  "theme": "Church life > Morning, Evening",
+  "lyrics_author": "Da-wei Wang 1981\ntr. fr. Sound of the Bamboo",
+  "music_author": "Da-wei Wang 1981\nharm. Ming-zhen Li 1981",
+  "lyrics": "1.\nGod, be praised at early morn,\nFor protecting me at night;\nOn this day, and as I work,\nKeep me faultless in your sight.\n\n2.\nGod, your glory's radiant beam\nFills the universe with grace;\nShines its light within my heart,\nOf your mercy, heed my praise.\n\n3.\nBy your pow'r, O Spirit blest,\nCleanse my sins and make me new;\nLike my Master, full of trust,\nLet me pledge my love to you.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 3.963582754135132,
+    "timestamp": "2025-10-30T17:16:35.181936",
+    "image_path": "merge/150.png",
+    "filename": "150.png"
+  }
+}

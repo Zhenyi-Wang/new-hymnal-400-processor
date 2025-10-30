@@ -1,0 +1,21 @@
+{
+  "index": "009",
+  "hymn_number": "9",
+  "title": "LONG BEFORE THE UNIVERSE WAS FORMED**",
+  "subtitle": "HEAVENLY LIGHTS",
+  "meter_name": "Irregular",
+  "theme": "Adoration and praise > Holy Trinity",
+  "lyrics_author": "Shengjie Cao 1982\ntr. Ida Bennett Lusk",
+  "music_author": "Qi-gui Shi 1982",
+  "lyrics": "1.\nLong before the universe was formed,\nThe Lord God revealed His grace.\nGod, our Father, heavenly lights did make,\nGod's love and grace, bright light makes our darkness go.\n\n[Refrain]\nSun, moon and star, all for our sake.\nLord God, Source of all light,\nGives all abundant grace shining ever bright.\nGlory to God All praise and acclaim.\nWe all with one voice praise His Holy Name.\n\n2.\nJesus Christ, God's only begotten Son,\nbrings salvation,\nGod's love and grace.\nJesus bright light makes our darkness go.\nHoly Spirit it moves the heart aright,\nHere on earth we see heavenly lights come down.\n\n[Refrain]\nSun, moon and star, all for our sake.\nIf we follow Him, His Life we'll know.\nGreat Triune Lord God, Source of all light,\nGives all abundant grace shining ever bright.\nGlory to God All praise and acclaim.\nWe all with one voice praise His Holy Name.\n\n3.\nIn His image, God created man\nto seek truth and His good-ness know.\nHoly Spirit it moves the heart aright,\nHere on earth we see heavenly lights come down.\n\n[Refrain]\nSun, moon and star, all for our sake.\nShunning all that's dark, follow the Light.\nLord God, Source of all light,\nGives all abundant grace shining ever bright.\nGlory to God All praise and acclaim.\nWe all with one voice praise His Holy Name.\n\n4.\nKnowing God's love keeps our hearts at peace.\nOur Lord leads us, steadies our feet.\nHere on earth we see heavenly lights come down.\n\n[Refrain]\nSun, moon and star, all for our sake.\nEach time sharing Christ, His joy we've found.\nLord God, Source of all light,\nGives all abundant grace shining ever bright.\nGlory to God All praise and acclaim.\nWe all with one voice praise His Holy Name.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 5.864909410476685,
+    "timestamp": "2025-10-30T17:01:27.854450",
+    "image_path": "merge/009.png",
+    "filename": "009.png"
+  }
+}

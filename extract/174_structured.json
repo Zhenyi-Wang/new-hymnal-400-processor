@@ -1,0 +1,21 @@
+{
+  "index": "174",
+  "hymn_number": "174",
+  "title": "WE THANK YOU FATHER",
+  "subtitle": "CHURCH DEDICATION",
+  "meter_name": "L. M.",
+  "theme": "Church life > Ordination, Church Dedication",
+  "lyrics_author": "Da-ling Ren 1981\ntr. Ida Bennett Lusk 1994",
+  "music_author": "Cheng-en Liao 1982",
+  "lyrics": "1.\nWe thank You Father God in heav'n.\nYour flock You've led;\nYour grace You've giv'n.\nTo-day You bless,\nYour church receive,\nYour children now rejoice in You.\n\n2.\nYour Holy Spirit moves our hearts\nTo faithful service, joy imparts.\nAs hearts unite in prayer to You,\nYour grace will come, our souls renew.\n\n3.\nThe Church, Your Body, Lord, our home,\nTogether live, no more to roam.\nWe sing with thanks to praise Your grace,\nThat leads us on to see Your face.\n\n4.\nThe Church is built on Christ alone,\nTo show God's power to all His own.\nYour holy Church will daily say\nPraise You, O God, and daily pray.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 4.444787263870239,
+    "timestamp": "2025-10-30T17:19:04.253911",
+    "image_path": "merge/174.png",
+    "filename": "174.png"
+  }
+}

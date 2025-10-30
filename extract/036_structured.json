@@ -1,0 +1,21 @@
+{
+  "index": "036",
+  "hymn_number": "36",
+  "title": "ALL HAIL THE POWER OF JESUS' NAME",
+  "subtitle": "DIADEM",
+  "meter_name": "C. M. Ref.",
+  "theme": "Adoration and praise > The Son",
+  "lyrics_author": "Edward Perronet 1779, 1780 alt.\nalt. by John Rippon 1787",
+  "music_author": "James Ellor 1819-1899",
+  "lyrics": "1.\nAll hail the power of Jesus' name!\nLet angels prostrate fall;\nLet angels prostrate fall;\nBring forth the royal diadem,\nTo crown Him Lord of all.\n\n(Refrain)\nAnd crown Him, crown Him, crown Him, crown Him,\nAnd crown Him Lord of all.\n\n2.\nHail Him, the heir of David's line,\nWhom David Lord did call,\nThe God incarnate, Man divine,\nTo Him all majesty ascribe,\nTo crown Him Lord of all.\n\n(Refrain)\nAnd crown Him, crown Him, crown Him, crown Him,\nAnd crown Him Lord of all.\n\n3.\nLet every kindred, every tribe,\nOn this terrestrial ball,\nOn this terrestrial ball,\nTo Him all majesty ascribe,\nTo crown Him Lord of all.\n\n(Refrain)\nAnd crown Him, crown Him, crown Him, crown Him,\nAnd crown Him Lord of all.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 7.509134531021118,
+    "timestamp": "2025-10-30T17:04:17.138386",
+    "image_path": "merge/036.png",
+    "filename": "036.png"
+  }
+}

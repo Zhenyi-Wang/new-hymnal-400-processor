@@ -1,0 +1,21 @@
+{
+  "index": "371",
+  "hymn_number": "371",
+  "title": "THERE IS A HAPPY LAND",
+  "subtitle": "HAPPY LAND (WORLD TO COME)",
+  "meter_name": "6. 4. 6. 4. 6. 7. 6. 4.",
+  "theme": "Devotional > Heaven and Life Everlasting",
+  "lyrics_author": "att. Andrew Young 1807-1889\ntr. fr. Chinese by Ivy Balchin 1996 v.2",
+  "music_author": "Indian melody",
+  "lyrics": "1.\nThere is a happy land,\nFar, far away,\nWhere saints in glory stand,\nBright, bright as day.\nO! how they sweetly sing,\n\"Worthy is our Saviour King;\"\nLoud let His praises ring,\nPraise, praise for aye.\n\n2.\nThose in that happy land\nWill not grow old;\nIn peace and health they stand,\nNo cares unfold;\nSinning will not be there,\nLust and filth no one will bear,\nWith angels have a share,\nHail, hail for aye.\n\n3.\nCome to that happy land,\nCome, come away;\nWhy will ye doubting stand?\nWhy still delay?\nO! we shall happy be,\nFrom all sin and sorrow free;\nLord, we shall live with Thee,\nBlest, blest for aye.\n\n4.\nBright in that happy land\nBeams every eye;\nKept by a Father's hand,\nLove can not die;\nThen shall Thy kingdom come,\nSaints shall have a glorious home;\nAnd, brighter than the sun,\nReign, reign for aye.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.634840726852417,
+    "timestamp": "2025-10-30T17:40:49.842267",
+    "image_path": "merge/371.png",
+    "filename": "371.png"
+  }
+}

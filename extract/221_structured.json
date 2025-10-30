@@ -1,0 +1,21 @@
+{
+  "index": "221",
+  "hymn_number": "221",
+  "title": "O JESUS, THOU ART STANDING",
+  "subtitle": "ST. HILDA (ST. EDITH)",
+  "meter_name": "7. 6. 7. 6. D.",
+  "theme": "Devotional > Repentance and Rebirth",
+  "lyrics_author": "William Walsham How 1867",
+  "music_author": "based on melody\nby Justin H. Knecht 1799\nEdward Husband 1871",
+  "lyrics": "1. O Jesus, Thou art standing\nOutside the fast-closed door,\nIn lowly patience waiting\nTo pass the threshold o'er.\nShame on us, Christian brothers,\nHis name and sign who bear;\nO shame, thrice shame upon us,\nTo keep Him standing there!\n\n2. O Jesus, Thou art knocking,\nAnd lo! that hand is scarred,\nAnd thorns Thy brow encircle,\nAnd tears Thy face have marred.\nO love that passeth knowledge,\nSo patiently to wait!\nO sin that hath no equal,\nSo fast to bar the gate!\n\n3. O Jesus, Thou art pleading\nIn accents meek and low,\n\"I died for you, my children,\nAnd will ye treat me so?\"\nO Lord, with shame and sorrow\nWe open now the door;\nDear Saviour, enter, enter,\nAnd leave us nevermore!\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.250702381134033,
+    "timestamp": "2025-10-30T17:24:12.510288",
+    "image_path": "merge/221.png",
+    "filename": "221.png"
+  }
+}

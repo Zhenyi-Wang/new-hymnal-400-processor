@@ -60,6 +60,4 @@ logs/
 .env.local
 .env.production
 
-# Project directories
-extract/
-text/
+# Project directoriesd

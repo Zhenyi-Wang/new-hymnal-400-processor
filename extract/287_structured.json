@@ -1,0 +1,21 @@
+{
+  "index": "287",
+  "hymn_number": "287",
+  "title": "HE WILL HOLD ME FAST",
+  "subtitle": "HE WILL HOLD ME FAST",
+  "meter_name": "7. 5. 7. 5. Ref.",
+  "theme": "Devotional > Trust and Obedience",
+  "lyrics_author": "Ada R. Habershon 1861-1918",
+  "music_author": "Robert Harkness 1880-1961",
+  "lyrics": "1.\nWhen I fear my faith will fail,\nChrist will hold me fast;\nWhen the tempter would prevail,\nHe can hold me fast;\nI could never keep my hold,\nHe will hold me fast;\nFor my love is often cold,\nHe must hold me fast.\n\n[Refrain]\nHe will hold me fast,\nHe will hold me fast;\nFor my Saviour loves me so,\nHe will hold me fast.\n\n2.\nI am precious in His sight,\nHe will hold me fast;\nThose He saves are His delight,\nHe will hold me fast;\nHe'll not let my soul be lost,\nChrist will hold me fast;\nBought by Him at such a cost,\nHe will hold me fast.\n\n[Refrain]\nHe will hold me fast,\nHe will hold me fast;\nFor my Saviour loves me so,\nHe will hold me fast.\n\n3.\nHe'll not let my soul be lost,\nChrist will hold me fast;\nBought by Him at such a cost,\nHe will hold me fast.\n\n[Refrain]\nHe will hold me fast,\nHe will hold me fast;\nFor my Saviour loves me so,\nHe will hold me fast.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 4.263927459716797,
+    "timestamp": "2025-10-30T17:31:35.727129",
+    "image_path": "merge/287.png",
+    "filename": "287.png"
+  }
+}

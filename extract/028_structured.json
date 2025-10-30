@@ -1,0 +1,21 @@
+{
+  "index": "028",
+  "hymn_number": "28",
+  "title": "COME, THOU FOUNT OF EVERY BLESSING",
+  "subtitle": "NETTLETON",
+  "meter_name": "8. 7. 8. 7. D.",
+  "theme": "Adoration and praise > The Father",
+  "lyrics_author": "Robert Robinson 1758",
+  "music_author": "John Wyeth's Repository of Sacred Music, Part Second 1813",
+  "lyrics": "1.\nCome, Thou Fount of every blessing,\nTune my heart to sing Thy grace;\nStreams of mercy, never ceasing,\nCall for songs of loudest praise.\nTeach me some melodious sonnet,\nSung by flaming tongues above;\nPraise the mount! I'm fixed upon it,\nMount of Thy redeeming love!\n\n2.\nHere I find my greatest treasure,\nHither by Thy help I'm come;\nAnd I hope, by Thy good pleasure,\nSafely to arrive at home.\nJesus sought me when a stranger,\nWandering from the fold of God;\nHe, to rescue me from danger,\nInterposed His precious blood.\n\n3.\nO to grace how great a debtor\nDaily I'm constrained to be!\nLet that grace now, like a fetter,\nBind my wandering heart to Thee.\nProne to wander, Lord, I feel it,\nProne to leave the God I love;\nHere's my heart, O take and seal it,\nSeal it for Thy courts above.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 7.8663294315338135,
+    "timestamp": "2025-10-30T17:03:28.203052",
+    "image_path": "merge/028.png",
+    "filename": "028.png"
+  }
+}

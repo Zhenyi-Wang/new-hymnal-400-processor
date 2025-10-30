@@ -1,0 +1,21 @@
+{
+  "index": "003",
+  "hymn_number": "3",
+  "title": "ANCIENT OF DAYS, WHO SITTEST THRONED IN GLORY",
+  "subtitle": "ANCIENT OF DAYS (ALBANY)",
+  "meter_name": "11. 10. 11. 10.",
+  "theme": "Adoration and praise > Holy Trinity",
+  "lyrics_author": "William Croswell Doane 1886",
+  "music_author": "J. Albert Jeffery 1886",
+  "lyrics": "1.\nAncient of Days, who sittest throned in glory,\nTo Thee all knees are bent, all voices pray;\nThy love has blessed the wide world's wondrous story\nWith light and life since Eden's dawning day.\n\n2.\nO holy Father, who hast led Thy children\nIn all the ages with the fire and cloud,\nTo Thee in reverent love, our hearts are bowed.\n\n3.\nO holy Jesus, Prince of peace and Saviour,\nTo Thee we owe the peace that still prevails,\nAnd calming passion's fierce and stormy gales.\n\n4.\nO holy Ghost, the Lord and the Life-giver,\nThine is the quickening power that gives increase;\nOur plenty, wealth, prosperity, and peace.\n\n5.\nO Triune God, with heart and voice adoring\nPraise we the goodness that doth crown our days;\nFrom Thee have flowed, as from a pleasant river,\nThy love and favour, kept to us always.\n\nPray we that Thou wilt hear us, still imploring\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.326117277145386,
+    "timestamp": "2025-10-30T17:00:48.705485",
+    "image_path": "merge/003.png",
+    "filename": "003.png"
+  }
+}

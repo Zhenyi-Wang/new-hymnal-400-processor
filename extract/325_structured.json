@@ -1,0 +1,21 @@
+{
+  "index": "325",
+  "hymn_number": "325",
+  "title": "STAND UP, STAND UP FOR JESUS",
+  "subtitle": "WEBB",
+  "meter_name": "7. 6. 7. 6. D.",
+  "theme": "Devotional > Forward with Jesus",
+  "lyrics_author": "George Duffield 1858",
+  "music_author": "George J. Webb 1837",
+  "lyrics": "1.\nStand up, stand up for Jesus,\nYe soldiers of the cross;\nLift high His royal banner,\nIt must not suffer loss:\nForth to the mighty conflict,\nIn this His glorious day:\nFrom victory unto victory\nHis army shall He lead,\nTill every foe is vanquished,\nAnd Christ is Lord indeed.\n\n2.\nStand up, stand up for Jesus,\nThe trumpet call obey;\nForth to the mighty conflict,\nIn this His glorious day:\nThe arm of flesh will fail you,\nYe dare not trust your own:\nYe that are men now serve Him\nAgainst unnumbered foes;\nLet courage rise with danger,\nAnd strength to strength oppose.\n\n3.\nStand up, stand up for Jesus,\nStand in His strength alone;\nForth to the mighty conflict,\nIn this His glorious day:\nThis day the noise of battle,\nThe next, the victor's song:\nPut on the gospel armour,\nEach piece put on with prayer;\nWhere duty calls or danger,\nBe never wanting there.\n\n4.\nStand up, stand up for Jesus,\nThe strife will not be long;\nForth to the mighty conflict,\nIn this His glorious day:\nThis day the noise of battle,\nThe next, the victor's song:\nTo him that overcometh\nA crown of life shall be;\nHe with the King of glory\nShall reign eternally.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.341799259185791,
+    "timestamp": "2025-10-30T17:35:41.643113",
+    "image_path": "merge/325.png",
+    "filename": "325.png"
+  }
+}

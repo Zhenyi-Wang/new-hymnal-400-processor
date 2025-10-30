@@ -1,0 +1,21 @@
+{
+  "index": "070",
+  "hymn_number": "70",
+  "title": "WHILE SHEPHERDS WATCHED THEIR FLOCKS BY NIGHT",
+  "subtitle": "ST. MARTIN'S",
+  "meter_name": "C. M.",
+  "theme": "Jesus > the Saviour His Birth",
+  "lyrics_author": "Nahum Tate c. 1702",
+  "music_author": "William Tansur 1736",
+  "lyrics": "1.\nWhile shepherds watched their flocks by night,\nAll seated on the ground,\nThe angel of the Lord came down,\nAnd glory shone around.\n\n2.\n\"Fear not,\" said he, for mighty dread\nHad seized their troubled mind,\n\"Glad tidings of great joy I bring\nTo you and all mankind.\n\n3.\n\"To you, in David's town, this day\nIs born of David's line\nThe Saviour, who is Christ the Lord;\nAnd this shall be the sign:\n\n4.\n\"The heavenly Babe you there shall find\nTo human view displayed,\nAll meanly wrapped in swathing bands,\nAnd in a manger laid.\"\n\n5.\nThus spake the seraph; and forthwith\nAppeared a shining throng\nOf angels praising God, who thus\nAddressed their joyful song:\n\n6.\n\"All glory be to God on high,\nAnd to the earth be peace,\nGood will henceforth from heaven to men\nBegin and never cease!\"\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.140878438949585,
+    "timestamp": "2025-10-30T17:08:00.945723",
+    "image_path": "merge/070.png",
+    "filename": "070.png"
+  }
+}

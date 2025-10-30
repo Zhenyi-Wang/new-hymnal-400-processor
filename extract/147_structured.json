@@ -1,0 +1,21 @@
+{
+  "index": "147",
+  "hymn_number": "147",
+  "title": "STILL, STILL WITH THEE,",
+  "subtitle": "WHEN PURPLE MORNING BREAKETH",
+  "meter_name": "CONSOLATION\n11. 10. 11. 10.",
+  "theme": "Church life > Morning, Evening",
+  "lyrics_author": "Harriet Beecher Stowe 1855",
+  "music_author": "Felix Mendelssohn 1809-1847",
+  "lyrics": "1.\nStill, still with Thee,\nwhen purple morning breaketh,\nWhen the bird waketh,\nand the shadows flee;\nFairer than morning,\nlovelier than day-light,\nDawns the sweet consciousness,\nI am with Thee.\n\n2.\nAlone with Thee\namid the mystic shadows,\nThe solemn hush of nature newly born;\nA fresh and solemn splendour still is given,\nAlone with Thee in breathless adoration,\nIn the calm dew and freshness of the morn.\n\n3.\nStill, still with Thee!\nAs to each new-born morning,\nWhen the soul waketh\nand life's shadows flee;\nSo does this blessed consciousness, a waking,\nBreathe each day nearness unto Thee and heav'n.\n\n4.\nSo shall it be\nat last, in that bright morning,\nO in that hour, fairer than day-light dawning,\nShall rise the glorious thought,\nI am with Thee.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 5.7377612590789795,
+    "timestamp": "2025-10-30T17:16:14.934645",
+    "image_path": "merge/147.png",
+    "filename": "147.png"
+  }
+}

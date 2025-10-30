@@ -1,0 +1,21 @@
+{
+  "index": "178",
+  "hymn_number": "178",
+  "title": "CREATOR'S ARTISTIC BRUSH**",
+  "subtitle": "PING SHA",
+  "meter_name": "7. 6. 7. 6. D.",
+  "theme": "Church life > The Nation",
+  "lyrics_author": "Ze-min Chen 1982\ntr. Wenh-in Ng 1994 (alt.)",
+  "music_author": "ancient Chinese chin tune\narr. Ze-min Chen 1956",
+  "lyrics": "1.\nEndless our flat and sandy land,\nSoundless all creation;\nSunset hues light sea and sky,\nWild geese return to rest.\nI'd like to be a free bird,\nTo sight earth from on high,\nView our country being touch'd\nBy the Creator's brush.\n\n2.\nBy God's grace our fertile plains,\nSwift rivers, high peaks bold,\nTheir noble beauty height-en'd\nBy blood and sweat of old.\nOur sages lead let's follow\nOnward from age to age.\nWe join God's creative task,\nA covenant of work.\n\n3.\nWe strive to build a new world\nOf justice, love and peace;\nTo raise the cross in witness,\nChrist's truth widely to spread.\nEveryone with our people\nSelf-reliance we seek;\nUntil the day when work's done,\nNew heav'n and earth we see.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 3.9655134677886963,
+    "timestamp": "2025-10-30T17:19:32.483606",
+    "image_path": "merge/178.png",
+    "filename": "178.png"
+  }
+}

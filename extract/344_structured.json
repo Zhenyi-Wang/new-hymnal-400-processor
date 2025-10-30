@@ -1,0 +1,21 @@
+{
+  "index": "344",
+  "hymn_number": "344",
+  "title": "WE GIVE THEE BUT THINE OWN",
+  "subtitle": "SCHUMANN",
+  "meter_name": "S. M.",
+  "theme": "Devotional > Consecration",
+  "lyrics_author": "William Walsham How c. 1858",
+  "music_author": "arr. fr. Robert Schumann 1850",
+  "lyrics": "1.\nWe give Thee but Thine own,\nWhat e'er the gift may be,\nFor all we have is Thine alone,\nA trust, O Lord, from Thee.\n\n2.\nMay we Thy bounties thus\nAs stewards true receive,\nAnd gladly, as Thou blessest us,\nThen our first fruits give.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 7.4952168464660645,
+    "timestamp": "2025-10-30T17:37:52.215025",
+    "image_path": "merge/344.png",
+    "filename": "344.png"
+  }
+}

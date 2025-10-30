@@ -1,0 +1,21 @@
+{
+  "index": "198",
+  "hymn_number": "198",
+  "title": "DEAR LORD AND FATHER OF MANKIND",
+  "subtitle": "REST (WHITTIER)",
+  "meter_name": "8. 6. 8. 8. 6.",
+  "theme": "Devotional > Holy Scripture and Prayer",
+  "lyrics_author": "John G. Whittier 1872",
+  "music_author": "Frederick C. Maker 1887",
+  "lyrics": "1.\nDear Lord and Father of mankind,\nForgive our foolish ways;\nReclothe us in our rightful mind,\nIn purer lives Thy service find,\nIn deeper reverence, praise.\n\n2.\nIn simple trust like theirs who heard,\nBeside the Syrian sea,\nThe gracious calling of the Lord,\nLet us, like them, without a word,\nRise up and follow Thee.\n\n3.\nO sabbath rest by Galilee!\nO calm of hills above!\nWhere Jesus knelt to share with thee\nThe silence of eternity,\nInterpreted by love.\n\n4.\nDrop Thy still dews of quietness,\nTill all our strivings cease;\nTake from our souls the strain and stress,\nAnd let our ordered lives confess\nThe beauty of Thy peace.\n\n5.\nBreathe thro' the pulses of desire\nThy coolness and Thy balm;\nLet sense be dumb, let flesh retire:\nSpeak thro' the earthquake, wind, and fire,\nO still, small voice of calm.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 3.8457586765289307,
+    "timestamp": "2025-10-30T17:21:39.960432",
+    "image_path": "merge/198.png",
+    "filename": "198.png"
+  }
+}

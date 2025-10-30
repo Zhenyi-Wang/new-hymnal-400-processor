@@ -1,0 +1,21 @@
+{
+  "index": "054",
+  "hymn_number": "54",
+  "title": "LORD, THOU ART WORTHY",
+  "subtitle": "LORD THOU ART WORTHY",
+  "meter_name": "11. 10. 11. 10. Ref.",
+  "theme": "Adoration and praise > The Son",
+  "lyrics_author": "H. D. A. Champney 1891",
+  "music_author": "I. D. Sankey 1840-1908",
+  "lyrics": "1.\nJesus, our Lord, with what joy we adore Thee,\nChanting our praise to Thyself on the throne!\nBlest in Thy presence, we worship before Thee,\nOwn Thou art worthy, and worthy alone!\n\n[Refrain]\nLord, Thou art worthy: Lord, Thou art worthy:\nLord, Thou art worthy, and worthy alone!\n\n2.\nVerily God yet become truly human,\nLower than angels to die in our stead;\nHow hast Thou long-promised \"Seed of the woman,\"\nTrod on the serpent, and bruised his head!\n\n[Refrain]\nLord, Thou art worthy: Lord, Thou art worthy:\nLord, Thou art worthy, and worthy alone!\n\n3.\nHow didst Thou humble Thyself to be taken,\nCreatures, and nailed to the cross!\nHated of men, and of God, too, forsaken,\nShunning not darkness, the curse, and the loss!\n\n[Refrain]\nLord, Thou art worthy: Lord, Thou art worthy:\nLord, Thou art worthy, and worthy alone!\n\n4.\nHow hast Thou triumphed, and triumphed with glory,\nBattled death's forces, rolled back every wave!\nCan we refrain, then, from telling the story?\nLord, Thou art Victor o'er death and the grave!\n\n[Refrain]\nLord, Thou art worthy: Lord, Thou art worthy:\nLord, Thou art worthy, and worthy alone!\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.6473822593688965,
+    "timestamp": "2025-10-30T17:06:16.255019",
+    "image_path": "merge/054.png",
+    "filename": "054.png"
+  }
+}

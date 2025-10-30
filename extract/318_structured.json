@@ -1,0 +1,21 @@
+{
+  "index": "318",
+  "hymn_number": "318",
+  "title": "JESU ONCE LIVED IN OUR WORLD**",
+  "subtitle": "JIN LING",
+  "meter_name": "7. 7. 7. 7.",
+  "theme": "Devotional > Forward with Jesus",
+  "lyrics_author": "Gui-sheng Wu 1982\ntr. Wen-in Ng 1994",
+  "music_author": "Xiao-guang Hu 1982",
+  "lyrics": "1.\nJesu once lived in our world,\nGrew in wisdom aye increased,\nIn all things our example.\n\n2.\nJesus's wisdom aye increased,\nListening, asking,\nstatue too; Word made flesh among us dwelt,\nIn all things our example.\n\n3.\nJesus's stature aye increased,\nIn God's business\nseeking truth; From You Jesu we would learn,\nIn all things our example.\n\n4.\nMay God's favour aye increased,\nGod's will on earth\nlaboured long; Like You Jesu we would be,\nIn all things our example.\n\n5.\nHuman favour aye increased,\nTake the lead in\nbeing obeyed; Jesu we would follow You,\nIn all things our example.\n\n6.\nServing all; More like Jesu we would be,\nLowly, humble, teachable.\n\n7.\nBearing burdens, faithful, strong.\n\n8.\nLoving God more day by day.\n\n9.\nLoving others, just like salt.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.053436756134033,
+    "timestamp": "2025-10-30T17:34:55.253859",
+    "image_path": "merge/318.png",
+    "filename": "318.png"
+  }
+}

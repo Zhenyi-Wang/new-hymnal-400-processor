@@ -1,0 +1,21 @@
+{
+  "index": "194",
+  "hymn_number": "194",
+  "title": "GOD BE WITH YOU TILL WE MEET AGAIN",
+  "subtitle": "GOD BE WITH YOU",
+  "meter_name": "9. 8. 8. 9. Ref.",
+  "theme": "Church life > Farewell",
+  "lyrics_author": "Jeremiah E. Rankin 1882",
+  "music_author": "Willaim G. Tomer 1879",
+  "lyrics": "1.\nGod be with you till we meet again,\nBy His counsels guide, uphold you,\nWith His sheep securely fold you,\nGod be with you till we meet again.\n\n[Refrain]\nTill we meet, till we meet,\ntill we meet at Jesus' feet;\nTill we meet, till we meet,\nGod be with you till we meet again.\n\n2.\nGod be with you till we meet again,\n'Neath His wings securely hide you,\nDaily manna still provide you,\nGod be with you till we meet again.\n\n[Refrain]\nTill we meet, till we meet,\ntill we meet at Jesus' feet;\nTill we meet, till we meet,\nGod be with you till we meet again.\n\n3.\nGod be with you till we meet again,\nWhen life's perils thick confound you,\nPut His arms unfailing round you,\nGod be with you till we meet again.\n\n[Refrain]\nTill we meet, till we meet,\ntill we meet at Jesus' feet;\nTill we meet, till we meet,\nGod be with you till we meet again.\n\n4.\nGod be with you till we meet again,\nKeep love's banner floating o'er you,\nSmite death's threatening wave before you,\nGod be with you till we meet again.\n\n[Refrain]\nTill we meet, till we meet,\ntill we meet at Jesus' feet;\nTill we meet, till we meet,\nGod be with you till we meet again.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.76315450668335,
+    "timestamp": "2025-10-30T17:21:17.225638",
+    "image_path": "merge/194.png",
+    "filename": "194.png"
+  }
+}

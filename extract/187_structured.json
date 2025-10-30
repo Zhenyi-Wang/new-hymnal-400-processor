@@ -1,0 +1,21 @@
+{
+  "index": "187",
+  "hymn_number": "187",
+  "title": "O PERFECT LOVE, ALL HUMAN THOUGHT TRANSCENDING",
+  "subtitle": "PERFECT LOVE",
+  "meter_name": "11. 10. 11. 10.",
+  "theme": "Church life > Marriage",
+  "lyrics_author": "Dorothy Frances Gurney 1883",
+  "music_author": "Joseph Barnby 1889",
+  "lyrics": "1.\nO perfect Love, all human thought transcending,\nLowly we kneel in prayer before Thy throne,\nThat theirs may be the love which knows no ending,\nWhom Thou for evermore dost join in one.\n\n2.\nO perfect Life, be Thou their full assurance,\nOf tender charity and steadfast faith,\nOf patient hope, and quiet, brave endurance,\nWith childlike trust that fears nor pain nor death.\n\n3.\nGrant them the joy which brightens earthly sorrow,\nGrant them the peace which calms all earthly strife,\nAnd to life's day the glorious unknown morrow\nThat dawns upon eternal love and life.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 4.2259345054626465,
+    "timestamp": "2025-10-30T17:20:29.267388",
+    "image_path": "merge/187.png",
+    "filename": "187.png"
+  }
+}

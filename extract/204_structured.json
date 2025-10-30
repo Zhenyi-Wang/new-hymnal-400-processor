@@ -1,0 +1,21 @@
+{
+  "index": "204",
+  "hymn_number": "204",
+  "title": "CONSTANT IN PRAYER*",
+  "subtitle": "HUNAN",
+  "meter_name": "Irregular",
+  "theme": "Devotional > Holy Scripture and Prayer",
+  "lyrics_author": "Tzu-chen Chao 1931\ntr. Andrew T. Roy 1995",
+  "music_author": "traditional Chinese melody\narr. Bliss Wiant 1931",
+  "lyrics": "1.\nTeach me, O Lord, to constantly pray,\nI open my heart to You.\nAccording to Your promises,\nGrant me mercy, Lord, and hear!\nBe my guide, for I'm knocking now,\nOpen the door and lead me thro'!\nHere, before You, I cannot hide,\nWeighted with sin I draw near.\n\n2.\nO gracious Saviour, know me well;\nWith costly blood purify.\nMake my heart so clean within,\nThat I'll hear You when You call.\nSweeter than honey Your teachings are,\nYour law more than gold can buy.\nMay all creation obey Your will,\nMay Your love be shared by all.\n\n3.\nLord, I beseech You to give me Your aid,\nIn sharing Your great good news.\nI want to be a witness for You,\nShow more neighbours loving care!\nMy heart and tongue so dull and so slow,\nIn Your love, You still can use.\nPray transform my works and deeds;\nHelp me witness everywhere.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 7.356199741363525,
+    "timestamp": "2025-10-30T17:22:21.357306",
+    "image_path": "merge/204.png",
+    "filename": "204.png"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "index": "069",
+  "hymn_number": "69",
+  "title": "STARS OF ICE, WHEEL OF MOONLIGHT BRIGHT*",
+  "subtitle": "YEN JING",
+  "meter_name": "Irregular",
+  "theme": "Jesus > the Saviour His Birth",
+  "lyrics_author": "Ching-fu T'ien 1933\ntr. Bliss Wiant",
+  "music_author": "Bliss Wiant 1934",
+  "lyrics": "1.\nStars of ice, wheel of moonlight bright\nShine on sheep with silvery light;\nDies the song, star and moon gently fade,\nShepherds leap for very joy;\nHumble shepherd chatting circled round,\nSit content on grassy height;\nSudden light! Hark, the angels sing!\nShepherds crouch in awe.\nMid the clouds the angels proclaim:\nGod's Son is born in Bethlehem.\n\n2.\nDies the song, star and moon gently fade,\nShepherds leap for very joy;\nLeave their quiet flocks homeward quickly fly,\nWorship then the Holy Boy.\nWondrous news thro' the streets resounds,\nGlad praises fill every home.\nPoor man's Saviour, peasant's Friend,\nComes today to Bethlehem.\n\n3.\nLearned men from far eastern lands\nKneel before the Holy Child,\nBring abundant gifts rare, luxuriant,\nCrowd the age-worn village inn.\nMiles on miles had they come to adore;\nNo distance seemed too far.\nBoundless, saving, peaceful Love,\nNow has come to Bethlehem.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 5.5593883991241455,
+    "timestamp": "2025-10-30T17:07:54.804458",
+    "image_path": "merge/069.png",
+    "filename": "069.png"
+  }
+}

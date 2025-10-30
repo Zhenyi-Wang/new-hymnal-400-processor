@@ -1,0 +1,21 @@
+{
+  "index": "364",
+  "hymn_number": "364",
+  "title": "ALWAYS SPEAK THE TRUTH",
+  "subtitle": "TRUTH",
+  "meter_name": "7. 5. 7. 5. 7. 7. 7. 5.",
+  "theme": "Devotional > Loyalty and Service",
+  "lyrics_author": "Anonymous\nfr. Sacred Songs & Solos",
+  "music_author": "fr. Sacred Songs & Solos",
+  "lyrics": "1.\nBe the matter what it may,\nAlways speak the truth;\nWhether at your work or play,\nAlways speak the truth;\nNever from this rule depart,\nGrave it deeply on your heart,\nWritten 'tis upon your chart:\n\"Always speak the truth!\"\n\n2.\nThere's a charm in honesty,\nAlways speak the truth;\nThere is meanness in a lie,\nAlways speak the truth;\nHe is but a coward slave,\nWho, a present pain to waive,\nStoops to falsehood; then, be brave;\nAlways speak the truth.\n\n3.\nWhen you're wrong, the folly own,\nAlways speak the truth;\nThere's a triumph to be won,\nAlways speak the truth;\nHe who speaks with lying tongue,\nAdds to wrong a greater wrong;\nThen, with courage true and strong,\nAlways speak the truth.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 3.8487749099731445,
+    "timestamp": "2025-10-30T17:39:59.759920",
+    "image_path": "merge/364.png",
+    "filename": "364.png"
+  }
+}

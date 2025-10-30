@@ -1,0 +1,21 @@
+{
+  "index": "166",
+  "hymn_number": "166",
+  "title": "HE TOOK MY CURSE*",
+  "subtitle": "ROCKINGHAM (MASON)",
+  "meter_name": "L. M.",
+  "theme": "Church life > Holy Communion, Breaking the bread",
+  "lyrics_author": "Shou-lin Tang v. 1 1936, vv. 2-4 1981\ntr. Bruce Chan 1994",
+  "music_author": "Lowell Mason 1792-1872",
+  "lyrics": "1.\nHe took my curse, my share is bliss;\nBitter His cup, Love feast I taste,\nNothing can match such grace as this.\nNever my heart, never forget!\n\n2.\nNot for my strength, merit, or gifts,\nNor other minds can outshine\nUnbounded grace, free love to me\nSet sinners free from death's domain.\n\n3.\nLook, on the cross He, Son of God,\nBears all my guilt, my punishment;\nWith His lifeblood redeems my soul,\nMake peace with God, my Father now.\n\n4.\nLord, all my life I'll gladly give\nWholly to You-mould as You will.\nMy Saviour's love strongly compels\nI can but yield, simply submit.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.223751783370972,
+    "timestamp": "2025-10-30T17:18:17.071561",
+    "image_path": "merge/166.png",
+    "filename": "166.png"
+  }
+}

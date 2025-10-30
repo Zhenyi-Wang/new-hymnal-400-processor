@@ -1,0 +1,21 @@
+{
+  "index": "148",
+  "hymn_number": "148",
+  "title": "GOLDEN BREAKS THE DAWN*",
+  "subtitle": "LE PING",
+  "meter_name": "5. 5. 5. 5. D.",
+  "theme": "Church life > Morning, Evening",
+  "lyrics_author": "Tzu-chen Chao 1931\ntr. Frank W. Price 1953",
+  "music_author": "Te-ngai Hu 1934",
+  "lyrics": "1.\nGolden breaks the dawn;\nComes the eastern sun.\nLike a man of brawn,\nSet his course to run.\nBirds above me fly,\nFlowers bloom below.\nThrough the earth and sky\nGod's great mercies flow.\n\n2.\nHoly Father God,\nKeep me safe today.\nHelp me as I plod;\nMake me kind, I pray.\nLet me guide our youth,\nHonour weak and old.\nLet me serve with truth,\nAnd God's love unfold.\n\n3.\nGive me daily bread,\nWhile I do my part;\nBright skies overhead,\nGladness in my heart.\nSimple wants provide,\nEvil let me shun;\nJesus at my side,\nTill the day is done.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 8.249061584472656,
+    "timestamp": "2025-10-30T17:16:23.184091",
+    "image_path": "merge/148.png",
+    "filename": "148.png"
+  }
+}

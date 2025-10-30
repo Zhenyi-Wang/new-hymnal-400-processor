@@ -1,0 +1,21 @@
+{
+  "index": "292",
+  "hymn_number": "292",
+  "title": "BE STILL, MY SOUL",
+  "subtitle": "FINLANDIA",
+  "meter_name": "10. 10. 10. 10. 10. 10.",
+  "theme": "Devotional > Peace and Joy",
+  "lyrics_author": "Katharina von Schlegel 1697-1765\ntr. Jane Laurie Borthwick 1855",
+  "music_author": "melody by Jean Sibelius 1899\narr. for the Hymnal 1932",
+  "lyrics": "1.\nBe still, my soul: the Lord is on thy side;\nBear patiently the cross of grief or pain;\nLeave to thy God to order and provide;\nIn every change He faithful will remain.\nBe still, my soul: thy best, thy heavenly Friend\nThro' thorny ways leads to a joyful end.\n\n2.\nBe still, my soul: thy God doth undertake\nTo guide the future as He has the past.\nThy hope, thy confidence let nothing shake;\nAll now mysterious shall be bright at last.\nBe still, my soul: the waves and winds still know\nHis voice who ruled them while he dwelt below.\n\n3.\nBe still, my soul: when dear-est friends depart,\nAnd all is darkened in the vale of tears,\nThen shall thou better know His love, His heart,\nWho comes to soothe thy sorrow and thy fears.\nBe still, my soul: thy Jesus can repay,\nFrom His own fullness, all He takes away.\n\n4.\nBe still, my soul: the hour is hastening on\nWhen we shall be forever with the Lord,\nWhen disappointment, grief, and fear are gone,\nSorrow forgotten, love's purest joys restored.\nBe still, my soul: when change and tears are past,\nAll safe and blessed we shall meet at last.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 5.5913405418396,
+    "timestamp": "2025-10-30T17:32:09.235100",
+    "image_path": "merge/292.png",
+    "filename": "292.png"
+  }
+}

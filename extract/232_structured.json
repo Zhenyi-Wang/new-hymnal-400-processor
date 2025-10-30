@@ -1,0 +1,21 @@
+{
+  "index": "232",
+  "hymn_number": "232",
+  "title": "HE LOVES ME, TOO",
+  "subtitle": "HE LOVES ME, TOO",
+  "meter_name": "C. M. Ref.",
+  "theme": "Devotional > Gracious Love of our Lord",
+  "lyrics_author": "Maria Straub",
+  "music_author": "S. W. Straub",
+  "lyrics": "1.\nGod sees the little sparrow fall,\nIt meets His tender view;\nIf God so loves the little birds,\nI know He loves me, too.\n\n[Refrain]\nHe loves me, too, He loves me, too,\nI know He loves me, too;\nBecause He loves the little things,\nI know He loves me, too.\n\n2.\nHe paints the lily of the field,\nPerfumes each lily bell;\nIf He so loves the little flow'rs,\nI know He loves me well.\n\n[Refrain]\nHe loves me, too, He loves me, too,\nI know He loves me, too;\nBecause He loves the little things,\nI know He loves me, too.\n\n3.\nGod made the little birds and flow'rs,\nAnd all things large and small;\nHe'll not forget His little ones,\nI know He loves them all.\n\n[Refrain]\nHe loves me, too, He loves me, too,\nI know He loves me, too;\nBecause He loves the little things,\nI know He loves me, too.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 8.190657377243042,
+    "timestamp": "2025-10-30T17:25:22.830174",
+    "image_path": "merge/232.png",
+    "filename": "232.png"
+  }
+}

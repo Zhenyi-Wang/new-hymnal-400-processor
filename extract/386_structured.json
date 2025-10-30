@@ -1,0 +1,21 @@
+{
+  "index": "386",
+  "hymn_number": "386",
+  "title": "LORD BEFORE OUR WORLD WAS FORMED",
+  "subtitle": "YUN DAN",
+  "meter_name": "7. 7. 7. 7. D.",
+  "theme": "Special Canticles > Ancient Chinese Hymns",
+  "lyrics_author": "Yu-shan Wu 1631-1718\ntr. Ivy Balchin and W. H. Wong 1994\nUnison",
+  "music_author": "Poetry chanting tune\narr. Chang-nian Qiu 1920",
+  "lyrics": "1.\nLord, before our world was formed,\nhov'ring high Thou judge of all;\nFor the world Thou gave Thyself,\nnations at Thy cross must fall.\nSatan's power has been foiled,\nHeaven's ladder now is set.\nBurdens now on Christ are laid,\nOn He leads us step by step.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 4.859044790267944,
+    "timestamp": "2025-10-30T17:42:28.016140",
+    "image_path": "merge/386.png",
+    "filename": "386.png"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "index": "073",
+  "hymn_number": "73",
+  "title": "THE FIRST NOWELL THE ANGEL DID SAY",
+  "subtitle": "THE FIRST NOWELL",
+  "meter_name": "Irregular - Ref.",
+  "theme": "Jesus the Saviour > His Birth",
+  "lyrics_author": "English traditional carol 17th century",
+  "music_author": "English traditional melody",
+  "lyrics": "1.\nThe first Nowell the angel did say\nWas to certain poor shepherds in fields as they lay;\nIn fields where they lay keeping their sheep,\nOn a cold winter's night that was so deep.\n\n[Refrain]\nNowell, Nowell, Nowell, Nowell,\nBorn is the King of Israel.\n\n2.\nThey looked up and saw a star\nShining in the east beyond them far,\nAnd to the earth it gave great light,\nAnd so it continued both day and night.\n\n[Refrain]\nNowell, Nowell, Nowell, Nowell,\nBorn is the King of Israel.\n\n3.\nAnd by the light of that same star,\nThree wise men came from country far;\nTo seek for a king was their intent,\nAnd to follow the star wherever it went.\n\n[Refrain]\nNowell, Nowell, Nowell, Nowell,\nBorn is the King of Israel.\n\n4.\nThis star drew nigh to the north-west,\nO'er Bethlehem it took its rest;\nAnd there it did both stop and stay,\nRight over the place where Jesus lay.\n\n[Refrain]\nNowell, Nowell, Nowell, Nowell,\nBorn is the King of Israel.\n\n5.\nThen entered in those wise men three,\nReverently upon their knee,\nAnd offered there, in His presence,\nTheir gold and myrrh and frankincense.\n\n[Refrain]\nNowell, Nowell, Nowell, Nowell,\nBorn is the King of Israel.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 7.979231357574463,
+    "timestamp": "2025-10-30T17:08:20.515454",
+    "image_path": "merge/073.png",
+    "filename": "073.png"
+  }
+}

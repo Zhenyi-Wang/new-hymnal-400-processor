@@ -1,0 +1,21 @@
+{
+  "index": "047",
+  "hymn_number": "47",
+  "title": "JESUS MY LORD**",
+  "subtitle": "PRAISE THE LORD",
+  "meter_name": "L. M. Ref.",
+  "theme": "Adoration and praise > The Son",
+  "lyrics_author": "Qing-cai Qi 1981\ntr. Xian-ying Shen 1990\nalt. Ivy Balchin and W. H. Wong 1996",
+  "music_author": "Sheng-ben Lin 1981",
+  "lyrics": "1.\nJesus my Lord, I will praise Thee,\nThy righteousness like mountain steep;\nThy faithfulness reaches the heaven,\nhigh as the skies;\nThy sound judgments like ocean deep.\n\n[Refrain]\nLord Jesus I will praise Thee,\nO Thou, the fairest of all;\nIn Thee I shall want no more,\nOn earth as 'tis in heav'n.\n\n2.\nJesus my Lord, I will thank Thee,\nThy immense love boundless grace will last for aye,\nThy boundless grace will last for aye,\nFull of peace, Thy guide and advice.\n\n[Refrain]\nLord Jesus I will praise Thee,\nO Thou, the fairest of all;\nIn Thee I shall want no more,\nOn earth as 'tis in heav'n.\n\n3.\nJesus my Lord, I'll follow Thee,\nThy cup of wine for ever sweet;\nThy holy name for ever fair,\nThy fount of life my heart to greet.\n\n[Refrain]\nLord Jesus I will praise Thee,\nO Thou, the fairest of all;\nIn Thee I shall want no more,\nOn earth as 'tis in heav'n.\n\n4.\nVessels of earth Thou'll not forsake,\nFill'd with Spirit cleansed by Thy blood;\nAs light as salt serve all for Thee,\nAlleluia! Glory to God.\n\n[Refrain]\nLord Jesus I will praise Thee,\nO Thou, the fairest of all;\nIn Thee I shall want no more,\nOn earth as 'tis in heav'n.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 5.9751136302948,
+    "timestamp": "2025-10-30T17:05:29.245952",
+    "image_path": "merge/047.png",
+    "filename": "047.png"
+  }
+}

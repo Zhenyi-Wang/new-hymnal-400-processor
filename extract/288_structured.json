@@ -1,0 +1,21 @@
+{
+  "index": "288",
+  "hymn_number": "288",
+  "title": "TRUSTING JESUS",
+  "subtitle": "TRUSTING JESUS",
+  "meter_name": "7. 7. 7. 7. Ref.",
+  "theme": "Devotional > Trust and Obedience",
+  "lyrics_author": "Edgar P. Stites 1836-1921",
+  "music_author": "Ira D. Sankey 1840-1908",
+  "lyrics": "1.\nSimply trusting every day,\nTrusting thro' a stormy way;\nBrightly doth His Spirit shine\nIn to this poor heart of mine;\nEven when my faith is small,\nTrusting Jesus, that is all.\n\n[Refrain]\nTrusting as the moments fly,\nTrusting as the days go by;\nTrusting Him whate'er befall,\nTrusting Jesus, that is all.\n\n2.\nBrightly doth His Spirit shine\nIn to this poor heart of mine;\nWhile He leads I can not fall;\nTrusting Jesus, that is all.\n\n[Refrain]\nTrusting as the moments fly,\nTrusting as the days go by;\nTrusting Him whate'er befall,\nTrusting Jesus, that is all.\n\n3.\nSinging if my way is clear;\nPraying if the path be drear;\nIf in danger, for Him call;\nTrusting Jesus, that is all.\n\n[Refrain]\nTrusting as the moments fly,\nTrusting as the days go by;\nTrusting Him whate'er befall,\nTrusting Jesus, that is all.\n\n4.\nTrusting Him while life shall last,\nTrusting Him till earth be past;\nTill within the jasper wall:\nTrusting Jesus, that is all.\n\n[Refrain]\nTrusting as the moments fly,\nTrusting as the days go by;\nTrusting Him whate'er befall,\nTrusting Jesus, that is all.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.598752498626709,
+    "timestamp": "2025-10-30T17:31:42.326245",
+    "image_path": "merge/288.png",
+    "filename": "288.png"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "index": "355",
+  "hymn_number": "355",
+  "title": "JESUS BIDS US SHINE",
+  "subtitle": "TORCH BEARERS",
+  "meter_name": "10. 11. 10. 10.",
+  "theme": "Devotional > Loyalty and Service",
+  "lyrics_author": "Susan Warner 1819-1885",
+  "music_author": "Edwin O. Excell 1884",
+  "lyrics": "1.\nJesus bids us shine, with a pure, clear light,\nLike a little candle burning in the night.\nIn this world is darkness, so let us shine,\nYou in your small corner, and I in mine.\n\n2.\nJesus bids us shine, first of all for Him;\nWell He sees and knows it, if our light grows dim;\nHe looks down from heaven to see us shine,\nYou in your small corner, and I in mine.\n\n3.\nJesus bids us shine, then, for all around;\nMany kinds of darkness in the world are found\nSin, and want, and sorrow; so we must shine,\nYou in your small corner, and I in mine.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 5.56487512588501,
+    "timestamp": "2025-10-30T17:39:01.652822",
+    "image_path": "merge/355.png",
+    "filename": "355.png"
+  }
+}

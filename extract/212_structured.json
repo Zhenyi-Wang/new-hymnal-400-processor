@@ -1,0 +1,21 @@
+{
+  "index": "212",
+  "hymn_number": "212",
+  "title": "WHEN I SAW THE CLEANSING FOUNTAIN",
+  "subtitle": "I WILL PRAISE HIM",
+  "meter_name": "8. 7. 8. 7. Ref.",
+  "theme": "Devotional > Repentance and Rebirth",
+  "lyrics_author": "Mrs. M. J. Harris b. 1903",
+  "music_author": "Mrs. M. J. Harris b. 1903",
+  "lyrics": "1.\nWhen I saw the cleansing fountain\nOpen wide for all my sin,\nI obeyed the Spirit's wooing,\nWhen He said, Wilt thou be clean?\n\n[Refrain]\nI will praise Him! I will praise Him!\nPraise the Lamb for sinners slain;\nGive Him Glory, all ye people,\nFor His blood can wash away each stain.\n\n2.\nBlessed be the name of Jesus!\nI'm so glad He took me in;\nHe's forgiven my transgressions,\nHe has cleansed my heart from sin.\n\n[Refrain]\nI will praise Him! I will praise Him!\nPraise the Lamb for sinners slain;\nGive Him Glory, all ye people,\nFor His blood can wash away each stain.\n\n3.\nGlory, glory to the Father!\nGlory, glory to the Son!\nGlory to the Three in One!\n\n[Refrain]\nI will praise Him! I will praise Him!\nPraise the Lamb for sinners slain;\nGive Him Glory, all ye people,\nFor His blood can wash away each stain.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.644755601882935,
+    "timestamp": "2025-10-30T17:23:14.254132",
+    "image_path": "merge/212.png",
+    "filename": "212.png"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "index": "061",
+  "hymn_number": "61",
+  "title": "BREATHE ON ME, BREATH OF GOD",
+  "subtitle": "TRENTHAM",
+  "meter_name": "S. M.",
+  "theme": "Adoration and praise > The Holy Spirit",
+  "lyrics_author": "Edwin Hatch 1878",
+  "music_author": "Robert Jackson 1894",
+  "lyrics": "1.\nBreathe on me, Breath of God,\nFill me with life anew,\nThat I may love what Thou dost love\nAnd do what Thou wouldst do.\n\n2.\nBreathe on me, Breath of God,\nUntil my heart is pure,\nUntil with Thee I will one will\nTo do and to endure.\n\n3.\nBreathe on me, Breath of God,\nTill I am wholly Thine,\nUntil this earthly part of me\nGlows with Thy fire divine.\n\n4.\nBreathe on me, Breath of God,\nSo shall I never die,\nBut live with Thee the perfect life\nOf Thine eternity.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 4.511174201965332,
+    "timestamp": "2025-10-30T17:06:59.419406",
+    "image_path": "merge/061.png",
+    "filename": "061.png"
+  }
+}

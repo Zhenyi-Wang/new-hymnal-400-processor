@@ -1,0 +1,21 @@
+{
+  "index": "207",
+  "hymn_number": "207",
+  "title": "HAVE THINE OWN WAY, LORD",
+  "subtitle": "ADELAIDE (POLLARD)",
+  "meter_name": "5. 4. 5. 4. D",
+  "theme": "Devotional > Holy Scripture and Prayer",
+  "lyrics_author": "Adelaide A. Pollard 1907",
+  "music_author": "George C. Stebbins 1907",
+  "lyrics": "1.\nHave Thine own way, Lord! Have Thine own way!\nThou art the potter; I am the clay.\nMold me and make me After Thy will,\nWhile I am waiting, Yielded and still.\n\n2.\nHave Thine own way, Lord! Have Thine own way!\nSearch me and try me, Master, today!\nWhiter than snow, Lord, Wash me just now,\nAs in Thy presence Humbly I bow.\n\n3.\nHave Thine own way, Lord! Have Thine own way!\nWounded and weary, Help me, I pray!\nPower, all power, Surely is Thine!\nTouch me and heal me, Saviour divine!\n\n4.\nHave Thine own way, Lord! Have Thine own way!\nHold o'er my being Absolute sway!\nFill with Thy spirit Till all shall see\nChrist only, always, Living in me!\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 8.191778421401978,
+    "timestamp": "2025-10-30T17:22:39.986020",
+    "image_path": "merge/207.png",
+    "filename": "207.png"
+  }
+}

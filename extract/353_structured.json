@@ -1,0 +1,21 @@
+{
+  "index": "353",
+  "hymn_number": "353",
+  "title": "GRANT, GOOD LORD*",
+  "subtitle": "ANCIENT TUNE",
+  "meter_name": "L. M.",
+  "theme": "Devotional > Loyalty and Service",
+  "lyrics_author": "Ignatius Loyola (1491-1556)\ntr. Lilian Stevenson 1930",
+  "music_author": "Unison\nAncient Chinese tune",
+  "lyrics": "1.\nGrant good Lord, that we serve Thee as we ought,\nThee Who ever dost serve men patiently.\nTeach us all to give And not labouring,\nAsking no reward: Pressing t'ward the goal,\nCaring count the cost, Fighting, heeding not\nWounds and infamy.\n\n2.\nTeach us still to toil And not seek for rest;\nSteadfast but to know That we faithfully\nDo Thy will, O Lord.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 9.128414630889893,
+    "timestamp": "2025-10-30T17:38:52.057919",
+    "image_path": "merge/353.png",
+    "filename": "353.png"
+  }
+}

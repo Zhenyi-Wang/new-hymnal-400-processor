@@ -1,0 +1,21 @@
+{
+  "index": "258",
+  "hymn_number": "258",
+  "title": "HE LEADETH ME: O BLESSED THOUGHT!",
+  "subtitle": "AUGHTON (HE LEADETH ME)",
+  "meter_name": "L. M. Ref.",
+  "theme": "Devotional > Following Divine Guidance",
+  "lyrics_author": "Joseph H. Gilmore 1862",
+  "music_author": "William B. Bradbury 1864",
+  "lyrics": "1.\nHe leadeth me: O blessed thought!\nO words with heavenly comfort fraught!\nWhate'er I do, where'er I be,\n'tis His hand that leadeth me.\n\n[Refrain]\nHe leadeth me, He leadeth me:\nBy His own hand He leadeth me:\nHis faithful follower I would be,\nFor by His hand He leadeth me.\n\n2.\nSometimes 'mid scenes of deepest gloom,\nSometimes where Eden's bowers bloom,\nBy waters calm, o'er troubled sea,\n'tis His hand that leadeth me.\n\n[Refrain]\nHe leadeth me, He leadeth me:\nBy His own hand He leadeth me:\nHis faithful follower I would be,\nFor by His hand He leadeth me.\n\n3.\nLord, I would clasp Thy hand in mine,\nNor ever murmur nor repine;\nContent, whatever lot I see,\n'tis my God that leadeth me.\n\n[Refrain]\nHe leadeth me, He leadeth me:\nBy His own hand He leadeth me:\nHis faithful follower I would be,\nFor by His hand He leadeth me.\n\n4.\nAnd when my task on earth is done,\nWhen, by Thy grace, the victory's won,\nE'en death's cold wave I will not flee,\nSince God through Jordan leadeth me.\n\n[Refrain]\nHe leadeth me, He leadeth me:\nBy His own hand He leadeth me:\nHis faithful follower I would be,\nFor by His hand He leadeth me.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 8.376033782958984,
+    "timestamp": "2025-10-30T17:28:14.833632",
+    "image_path": "merge/258.png",
+    "filename": "258.png"
+  }
+}

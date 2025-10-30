@@ -1,0 +1,21 @@
+{
+  "index": "196",
+  "hymn_number": "196",
+  "title": "CELEBRATE WE A NEW HOUSE BUILT**",
+  "subtitle": "NEW HOUSE",
+  "meter_name": "8. 8. 7. 7. Ref.",
+  "theme": "Church life > Dedications of House",
+  "lyrics_author": "Xin-tian Zhang 1982\ntr. Wen-in Ng 1994",
+  "music_author": "Tian-lun Zhang 1982",
+  "lyrics": "1.\nCelebrate we a new house built,\nTo God's mercy gladly owe all;\nFamily friends good wishes bring,\nJoined in heart felt thanksgiving.\n\n[Refrain]\nBoundless God's love, time and space;\nEndless our song in God's praise.\nBoundless God's love, time and space;\nEndless our song in God's praise.\n\n2.\nGod in mercy grant wind and rain,\nThriving stock and overflowing grain;\nA-bundant harvest year by year,\nGladly building village new.\n\n[Refrain]\nBoundless God's love, time and space;\nEndless our song in God's praise.\nBoundless God's love, time and space;\nEndless our song in God's praise.\n\n3.\nAll thanks to God for healthy days,\nFor neighbours' care and friendly ways;\nFrom unity come strength and pow'r,\nMutual help knits friend and kin.\n\n[Refrain]\nBoundless God's love, time and space;\nEndless our song in God's praise.\nBoundless God's love, time and space;\nEndless our song in God's praise.\n\n4.\nAll our life through keep Bible's truth,\nRooted in Christ our faith so pure;\nChrist the head of this our home,\nAbide with Him most secure.\n\n[Refrain]\nBoundless God's love, time and space;\nEndless our song in God's praise.\nBoundless God's love, time and space;\nEndless our song in God's praise.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.402504920959473,
+    "timestamp": "2025-10-30T17:21:30.076840",
+    "image_path": "merge/196.png",
+    "filename": "196.png"
+  }
+}

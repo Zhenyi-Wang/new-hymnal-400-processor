@@ -1,0 +1,21 @@
+{
+  "index": "333",
+  "hymn_number": "333",
+  "title": "JESUS CALLS US! O'ER THE TUMULT",
+  "subtitle": "GALILEE",
+  "meter_name": "8. 7. 8. 7.",
+  "theme": "Devotional > Consecration",
+  "lyrics_author": "Cecil Frances Alexander 1852",
+  "music_author": "William H. Jude 1874",
+  "lyrics": "1.\nJesus calls us! O'er the tumult\nOf our life's wild, restless sea,\nDay by day His sweet voice soundeth,\nSaying, \"Christian, follow me.\"\n\n2.\nJesus calls us from the worship\nOf the vain world's golden store,\nFrom each idol that would keep us,\nSaying, \"Christian, love me more.\"\n\n3.\nIn our joys and in our sorrows,\nDays of toil and hours of ease,\nStill He calls, in cares and pleasures,\n\"Christian, love Me more than these.\"\n\n4.\nJesus calls us! By Thy mercies, Saviour,\nmay we hear Thy call,\nGive our hearts to Thy obedience,\nServe and love Thee best of all.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 7.209045886993408,
+    "timestamp": "2025-10-30T17:36:40.363443",
+    "image_path": "merge/333.png",
+    "filename": "333.png"
+  }
+}

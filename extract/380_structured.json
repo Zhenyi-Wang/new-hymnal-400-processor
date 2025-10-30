@@ -1,0 +1,21 @@
+{
+  "index": "380",
+  "hymn_number": "380",
+  "title": "PSALM 100**",
+  "subtitle": "PLUM BLOSSOM",
+  "meter_name": "Irregular",
+  "theme": "Special Canticles > Psalms",
+  "lyrics_author": "",
+  "music_author": "Chinese ancient chin tune\narr. Ze-min Chen 1982\narr. W. H. Wong 1995",
+  "lyrics": "1.\nMake a joyful noise unto the Lord, all ye lands,\nserve the Lord with gladness;\ncome before His presence with singing.\nKnow ye that the Lord He is God:\nit is He that hath made us,\nwe are His people, and the sheep of His pasture.\n\n2.\nEnter into His gates with thanksgiving,\nand into His courts with praise;\nbe thankful unto Him, and bless His name.\nFor the Lord is good;\nHis mercy is everlasting;\nand His truth endureth to all generations.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.1136791706085205,
+    "timestamp": "2025-10-30T17:41:50.305244",
+    "image_path": "merge/380.png",
+    "filename": "380.png"
+  }
+}

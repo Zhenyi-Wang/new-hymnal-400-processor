@@ -1,0 +1,21 @@
+{
+  "index": "076",
+  "hymn_number": "76",
+  "title": "O COME, ALL YE FAITHFUL",
+  "subtitle": "ADESTE FIDELES",
+  "meter_name": "Irregular",
+  "theme": "Jesus > the Saviour > His Birth",
+  "lyrics_author": "Latin: John Francis Wade 1711-1786\ntr. Frederick Oakeley 1841 and others",
+  "music_author": "J. F. Wade's Cantus Diversi 1751",
+  "lyrics": "1.\nO come, all ye faithful,\njoyful and triumphant,\nO come ye, O come ye to Bethlehem;\nCome and behold Him,\nborn the King of angels:\n\n[Refrain]\nO come, let us adore Him,\nO come, let us adore Him,\nO come, let us adore Him,\nChrist, the Lord!\n\n2.\nTrue God of true God,\nLight of Light eternal,\nLo! He abhors not the Virgin's womb;\nSon of the Father,\nBegotten, not created:\n\n[Refrain]\nO come, let us adore Him,\nO come, let us adore Him,\nO come, let us adore Him,\nChrist, the Lord!\n\n3.\nSing, choirs of angels,\nsing in exultation,\nSing, all ye citizens of heav'n above!\nGlory to God,\nall glory in the highest:\n\n[Refrain]\nO come, let us adore Him,\nO come, let us adore Him,\nO come, let us adore Him,\nChrist, the Lord!\n\n4.\nYea, Lord, we greet Thee,\nborn this happy morning,\nJesus, to Thee be all glory giv'n;\nWord of the Father,\nnow in flesh appearing:\n\n[Refrain]\nO come, let us adore Him,\nO come, let us adore Him,\nO come, let us adore Him,\nChrist, the Lord!\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.174149036407471,
+    "timestamp": "2025-10-30T17:08:39.880461",
+    "image_path": "merge/076.png",
+    "filename": "076.png"
+  }
+}

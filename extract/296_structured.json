@@ -1,0 +1,21 @@
+{
+  "index": "296",
+  "hymn_number": "296",
+  "title": "O FOR A CLOSER WALK WITH GOD",
+  "subtitle": "BEATITUDO",
+  "meter_name": "C. M.",
+  "theme": "Devotional > Peace and Joy",
+  "lyrics_author": "William Cowper 1772",
+  "music_author": "John B. Dykes 1875",
+  "lyrics": "1.\nO for a closer walk with God, A calm and\nheavenly frame,\nA light to shine upon the\nroad That leads me to the Lamb!\n\n2.\nReturn, O holy Dove, return, Sweet messenger of rest!\nI hate the sins that made Thee mourn And drove Thee from my breast.\n\n3.\nThe dearest idol I have known, Whate'er that idol be,\nHelp me to tear it from Thy throne, And worship only Thee.\n\n4.\nSo shall my walk be close with God, Calm and serene my frame;\nSo purer light shall mark the road That leads me to the Lamb.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 5.85636568069458,
+    "timestamp": "2025-10-30T17:32:34.160666",
+    "image_path": "merge/296.png",
+    "filename": "296.png"
+  }
+}

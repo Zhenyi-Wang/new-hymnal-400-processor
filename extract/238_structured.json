@@ -1,0 +1,21 @@
+{
+  "index": "238",
+  "hymn_number": "238",
+  "title": "LOVE DIVINE, ALL LOVES EXCELLING",
+  "subtitle": "BEECHER (ZUNDEL)",
+  "meter_name": "8. 7. 8. 7. D.",
+  "theme": "Devotional > Gracious Love of our Lord",
+  "lyrics_author": "Charles Wesley 1747",
+  "music_author": "John Zundel 1870",
+  "lyrics": "1.\nLove divine, all loves excelling,\nJoy of heaven, to earth come down,\nFix in us Thy humble dwelling,\nAll Thy faithful mercies crown;\nJesus, Thou art all compassion,\nPure, unbounded love Thou art;\nVisit us with Thy salvation,\nEnter every trembling heart.\n\n2.\nBreathe, O breathe Thy loving Spirit\nInto every troubled breast;\nLet us all in Thee inherit,\nLet us find that promised rest;\nTake away the love of sinning,\nAlpha and Omega be;\nEnd of faith, as its beginning,\nSet our hearts at liberty.\n\n3.\nCome, Almighty to deliver,\nLet us all Thy life receive;\nSuddenly return, and never,\nNevermore Thy temples leave.\nThee we would be always blessing,\nServe Thee as Thy hosts above,\nPray, and praise Thee without ceasing,\nGlory in Thy perfect love.\n\n4.\nFinish, then, Thy new creation,\nPure and spotless let us be;\nLet us see Thy great salvation\nPerfectly restored in Thee;\nChanged from glory into glory,\nTill in heaven we take our place,\nTill we cast our crowns before Thee,\nLost in wonder, love, and praise.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 7.253632307052612,
+    "timestamp": "2025-10-30T17:26:01.171775",
+    "image_path": "merge/238.png",
+    "filename": "238.png"
+  }
+}

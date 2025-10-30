@@ -1,0 +1,21 @@
+{
+  "index": "090",
+  "hymn_number": "90",
+  "title": "IT WAS ALONE THE SAVIOUR PRAYED",
+  "subtitle": "ALONE",
+  "meter_name": "C. M. Ref.",
+  "theme": "Jesus the Saviour > His Passion",
+  "lyrics_author": "Ben H. Price",
+  "music_author": "Ben H. Price",
+  "lyrics": "1.\nIt was alone the Saviour prayed\nIn dark Gethsemane;\nAlone He drained the bitter cup\nAnd suffered there for me.\n\n[Refrain]\nAlone, alone, He bore it all alone,\nyes, all alone;\nHe gave Himself to save His own,\nHe suffered, bled and died alone, alone.\n\n2.\nIt was alone the Saviour stand\nIn Pilate's judgment hall;\nAlone the crown of thorns He wore,\nForsaken thus by all.\n\n[Refrain]\nAlone, alone, He bore it all alone,\nyes, all alone;\nHe gave Himself to save His own,\nHe suffered, bled and died alone, alone.\n\n3.\nAlone upon the cross He hung\nThat others He might save;\nForsaken then by God and friends,\nAlone, His life He gave.\n\n[Refrain]\nAlone, alone, He bore it all alone,\nyes, all alone;\nHe gave Himself to save His own,\nHe suffered, bled and died alone, alone.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 7.712003231048584,
+    "timestamp": "2025-10-30T17:10:12.986930",
+    "image_path": "merge/090.png",
+    "filename": "090.png"
+  }
+}

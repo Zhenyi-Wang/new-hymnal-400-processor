@@ -1,0 +1,21 @@
+{
+  "index": "291",
+  "hymn_number": "291",
+  "title": "SAFE IN THE ARMS OF JESUS",
+  "subtitle": "HEART'S REFUGE",
+  "meter_name": "7. 6. 7. 6. D. Ref.",
+  "theme": "Devotional > Peace and Joy",
+  "lyrics_author": "Fanny J. Crosby 1820-1915",
+  "music_author": "William H. Doane 1832-1915",
+  "lyrics": "1.\nSafe in the arms of Jesus,\nSafe on His gentle breast,\nThere by His love o'ershaded,\nSweetly my soul shall rest.\nHark! 'tis the voice of angels,\nBorne in a song to me,\nOver the fields of glory,\nOver the jasper sea.\n\n[Refrain]\nSafe in the arms of Jesus,\nSafe on His gentle breast,\nThere by His love o'ershaded,\nSweetly my soul shall rest.\n\n2.\nSafe in the arms of Jesus,\nSafe from corroding care,\nSafe from the world's temptations,\nSin cannot harm me there.\nFree from the blight of sorrow,\nFree from my doubts and fears;\nOnly a few more trials,\nOnly a few more tears!\n\n[Refrain]\nSafe in the arms of Jesus,\nSafe on His gentle breast,\nThere by His love o'ershaded,\nSweetly my soul shall rest.\n\n3.\nJesus, my heart's dear refuge,\nJesus has died for me.\nFirm on the Rock of Ages,\nEver my trust shall be.\nHere let me wait with patience,\nWait till the night is o'er;\nWait till I see the morning\nBreak on the golden shore.\n\n[Refrain]\nSafe in the arms of Jesus,\nSafe on His gentle breast,\nThere by His love o'ershaded,\nSweetly my soul shall rest.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 10.38701605796814,
+    "timestamp": "2025-10-30T17:32:03.643207",
+    "image_path": "merge/291.png",
+    "filename": "291.png"
+  }
+}

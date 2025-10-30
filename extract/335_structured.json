@@ -1,0 +1,21 @@
+{
+  "index": "335",
+  "hymn_number": "335",
+  "title": "THINE FOR EVER! GOD OF LOVE",
+  "subtitle": "PLEYEL'S HYMN",
+  "meter_name": "7. 7. 7. 7.",
+  "theme": "Devotional > Consecration",
+  "lyrics_author": "Mary F. Maude 1847",
+  "music_author": "arr. fr. Ignaz J. Pleyel 1790",
+  "lyrics": "1.\nThine for ever: God of love,\nHear us from Thy throne above;\nThine for ever may we be,\nHere and in eternity.\n\n2.\nThine for ever: Oh, how blest\nThey who find in Thee their rest;\nSaviour, Guardian, heavenly Friend,\nOh, defend us to the end!\n\n3.\nThine for ever: Lord of life,\nShiel us through our earthly strife;\nThou the Life, the Truth, the Way,\nGuide us to the realms of day.\n\n4.\nThine for ever: Shepherd, keep\nThese Thy frail and trembling sheep;\nSafe alone beneath Thy care,\nLet us all Thy goodness share.\n\n5.\nThine for ever: Thou our Guide,\nAll our wants by Thee supplied,\nAll our sins by Thee forgiven,\nLead us, Lord, from earth to heav'n.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 8.67139220237732,
+    "timestamp": "2025-10-30T17:36:52.958102",
+    "image_path": "merge/335.png",
+    "filename": "335.png"
+  }
+}

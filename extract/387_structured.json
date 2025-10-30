@@ -1,0 +1,21 @@
+{
+  "index": "387",
+  "hymn_number": "387",
+  "title": "O COME, LET US SING",
+  "subtitle": "(Psalm 95:1-7; 96:9, 13)\nVENITE, EXULTEMUS DOMINO",
+  "meter_name": "",
+  "theme": "Special Canticles > Canticles",
+  "lyrics_author": "",
+  "music_author": "T.S. Dupuis",
+  "lyrics": "1.\nO come, let us sing unto the Lord;\n{let us heartily rejoice}\n{in the} strength of our salvation.\n\n2.\n{Let us come before}\n{His presence with} thanksgiving,\nand show ourselves glad in Him with praise.\n\n3.\nFor the Lord is a great God\nand a great King above all gods.\n\n4.\n{In His hand are}\n{all the corners} of the earth;\n{and the strength of}\n{the} hills is His also.\n\n5.\nThe sea is His and He made it;\nand His hands prepared the dry land.\n\n6.\n{O come, let us}\n{worship and} fall down, and kneel before the Lord our Maker.\n\n7.\nFor He is the Lord our God;\n{and we are the people}\n{of His pasture, and the} sheep of His hand.\n\n8.\n{O worship the Lord}\n{in the} beauty of holiness:\nlet the whole earth stand in awe of Him.\n\n9.\nFor He cometh, for He cometh to judge the earth;\n\n10.\n{And with}\n{righteousness to} judge the world;\nand the people with His truth.\n\n{Glory be to the}\n{Father, and} to the Son, and to the Holy Ghost;\n\n{As it was in the}\n{beginning, is now and} ever shall be;\nworld without end.\n\nAmen",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.449769973754883,
+    "timestamp": "2025-10-30T17:42:34.466307",
+    "image_path": "merge/387.png",
+    "filename": "387.png"
+  }
+}

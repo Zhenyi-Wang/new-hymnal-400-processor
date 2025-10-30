@@ -1,0 +1,21 @@
+{
+  "index": "286",
+  "hymn_number": "286",
+  "title": "BLESSED IS HE THAT IS TRUSTING THE LORD",
+  "subtitle": "TRUSTING THE LORD",
+  "meter_name": "10. 8. 10. 8. Ref.",
+  "theme": "Devotional > Trust and Obedience",
+  "lyrics_author": "Ida L. Reed b. 1865",
+  "music_author": "George C. Stebbins 1846-1945",
+  "lyrics": "1.\nBlessed is he that is trusting the Lord,\nFor the help that he daily needs;\nHe shall inherit the promised reward,\nIf he follow where Jesus leads.\n\n[Refrain]\nTrust in the Lord with all thine heart,\nAnd in all thy ways acknowledge Him,\nAnd He shall direct thy paths;\nTrust in the Lord, oh, trust in the Lord with all thine heart,\nwith all thine heart, And in all thy ways acknowledge Him,\nAnd He shall direct thy paths.\n\n2.\nBlessed is he that is trusting the Lord,\nWho doth follow the heavenly way;\nKeeping with patience and hope the path,\nAll his steps shall be guarded each day.\n\n[Refrain]\nTrust in the Lord with all thine heart,\nAnd in all thy ways acknowledge Him,\nAnd He shall direct thy paths;\nTrust in the Lord, oh, trust in the Lord with all thine heart,\nwith all thine heart, And in all thy ways acknowledge Him,\nAnd He shall direct thy paths.\n\n3.\nBlessed is he whom the Father will aid,\nAnd the Saviour will e'er be friend;\nHe shall not fear, and shall not be dismayed,\nFor the Lord will his soul defend.\n\n[Refrain]\nTrust in the Lord with all thine heart,\nAnd in all thy ways acknowledge Him,\nAnd He shall direct thy paths;\nTrust in the Lord, oh, trust in the Lord with all thine heart,\nwith all thine heart, And in all thy ways acknowledge Him,\nAnd He shall direct thy paths.\n\n4.\nBlessed is he who will keep in the way\nThat will upward and onward lead;\nWalking by faith in His love every day,\nWho supplieth his daily need.\n\n[Refrain]\nTrust in the Lord with all thine heart,\nAnd in all thy ways acknowledge Him,\nAnd He shall direct thy paths;\nTrust in the Lord, oh, trust in the Lord with all thine heart,\nwith all thine heart, And in all thy ways acknowledge Him,\nAnd He shall direct thy paths.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 8.16182255744934,
+    "timestamp": "2025-10-30T17:31:31.462796",
+    "image_path": "merge/286.png",
+    "filename": "286.png"
+  }
+}

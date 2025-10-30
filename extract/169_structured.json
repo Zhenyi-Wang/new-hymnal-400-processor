@@ -1,0 +1,21 @@
+{
+  "index": "169",
+  "hymn_number": "169",
+  "title": "FOR THE BREAD AND FOR THE WINE",
+  "subtitle": "LORD, WE GIVE THANKS TO THEE",
+  "meter_name": "7. 7. 7. 6.",
+  "theme": "Church life > Holy Communion, Breaking the bread",
+  "lyrics_author": "Horatius Bonar 1874 vv. 1-3, 5-8\nalt. John J. Overholt 1970\nW.H. Wong 1996 v.4",
+  "music_author": "Anonymous",
+  "lyrics": "1.\nFor the bread and for the wine,\nFor the pledge that seals Him mine,\nFor the words of love divine,\nLord, we give thanks to Thee.\n\n2.\nOnly bread and only wine,\nYet to faith the solemn sign\nOf the heavenly and divine,\nLord, we give thanks to Thee.\n\n3.\nFor the words that turn our eye\nTo the cross of Calvary,\nBidding us in faith draw nigh,\nLord, we give thanks to Thee.\n\n4.\nSo simple yet so holy,\nFollow Thy command that we\nDo in remembrance of Thee,\nLord, we give thanks to Thee.\n\n5.\nFor the words that tell of home,\nPointing us beyond the tomb,\n\"Do ye this until I come!\"\nLord, we give thanks to Thee.\n\n6.\nTill He come we take the bread,\nType of Him on whom we feed,\nHim who loveth and was dead!\nLord, we give thanks to Thee.\n\n7.\nTill He come we take the cup;\nAs we at His table sup,\nEye and heart are lifted up!\nLord, we give thanks to Thee.\n\n8.\nFor that coming here foreshown,\nFor the glory and the throne,\nFor that day to man unknown,\nLord, we give thanks to Thee.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 7.144840478897095,
+    "timestamp": "2025-10-30T17:18:35.488779",
+    "image_path": "merge/169.png",
+    "filename": "169.png"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "index": "329",
+  "hymn_number": "329",
+  "title": "MY SOUL EXTOLS THE LORD*",
+  "subtitle": "",
+  "meter_name": "Irregular",
+  "theme": "Devotional > Forward with Jesus",
+  "lyrics_author": "fr. The Anointed, v. 1 1954\nLü-ming Hong vv. 2-4 1982\ntr. Ivy Balchin 1995",
+  "music_author": "ZUN ZHU\nGe-shun Ma 1954",
+  "lyrics": "1.\n\"My soul extols the Lord, the Lord,\nMy spirit exults in God my Saviour,\nBecause He has seen my low estate,\nThe low estate of His handmaiden:\nFrom now henceforth, henceforth all generations\nshall call me bless'd.\"\n\n2.\nO wondrous song of praise, of praise,\nThe blessed virgin's heart is fill'd with joy,\nBecause she follow'd God's holy will, God's will,\nBecause she follow'd God's holy will.\nEmmanuel! The world has receiv'd God's grace,\nEmmanuel! The world has receiv'd God's grace.\n\n3.\nWhen Jesus Christ was born, was born,\nThere was no place in the inn for His birth:\nMary stay'd in the stable so bare, so bare,\nMary stay'd in the stable so bare.\nHow great a deed, to nurse the holy Christ-child,\nHow great a deed, to nurse the holy Christ-child.\n\n4.\nHow lovely! Holy pattern, pattern,\nHumble and gentle, virtuous and kind,\nKeeping company with her dear Lord, dear Lord,\nKeeping company with her dear Lord.\nDevout, sincere, for ever praised and ador'd,\nDevout, sincere, for ever praised and ador'd.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 7.028956890106201,
+    "timestamp": "2025-10-30T17:36:11.196110",
+    "image_path": "merge/329.png",
+    "filename": "329.png"
+  }
+}

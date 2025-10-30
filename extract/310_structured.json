@@ -1,0 +1,21 @@
+{
+  "index": "310",
+  "hymn_number": "310",
+  "title": "FORWARD! BE OUR WATCHWORD",
+  "subtitle": "ST. ALBEN (HAYDN)",
+  "meter_name": "6. 5. six lines",
+  "theme": "Devotional > Forward with Jesus",
+  "lyrics_author": "Henry Alford 1871",
+  "music_author": "Franz Joseph Haydn 1774\narr. John B. Dykes 1868",
+  "lyrics": "1.\n\"Forward!\" be our watchword,\nSteps and voices joined;\nSeek the things before us,\nNot a look behind;\nBurns the fiery pillar\nAt our army's head;\nWho shall dream of shrinking,\nBy our Captain led?\nForward through the desert,\nThrough the toil and fight;\nJordan flows before us,\nZion beams with light.\n\n2.\nGlories upon glories\nHath our God prepared,\nBy the souls that love Him,\nOne day to be shared:\nEye hath not beheld them,\nEar hath never heard;\nNor of these hath uttered\nThought or speech a word.\nForward, ever forward,\nClad in armour bright;\nTill the veil be lifted,\nTill our faith be sight.\n\n3.\nFar o'er yon horizon\nRise the city towers,\nWhere our God abideth;\nThat fair home is ours:\nFlash the streets with jasper,\nShine the gates with gold;\nFlows the gladdening river,\nShedding joys untold.\nThither, onward thither,\nIn the Spirit's might;\nPilgrims to your country,\nForward into light.\n\n4.\nTo the eternal Father\nLoudest anthems raise,\nTo the Son and Spirit\nEcho songs of praise;\nTo the Lord of glory,\nBlessed Three in One,\nBe by men and angels\nEndless honour done.\nWeak are earthly praises,\nDull the songs of night:\nForward into triumph,\nForward into light!\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.28384804725647,
+    "timestamp": "2025-10-30T17:34:01.792770",
+    "image_path": "merge/310.png",
+    "filename": "310.png"
+  }
+}

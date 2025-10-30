@@ -1,0 +1,21 @@
+{
+  "index": "189",
+  "hymn_number": "189",
+  "title": "HONOR THE ELDERLY**",
+  "subtitle": "HONOR THE ELDERLY",
+  "meter_name": "7. 7. 7. 7. Ref.",
+  "theme": "Church life > Respect for the Aged",
+  "lyrics_author": "Yan-li Sun 1982\ntr. Wen-in Ng 1994",
+  "music_author": "Yan-li Sun 1982\nharm. Qi-gui Shi 1982",
+  "lyrics": "1.\nYouth to age our human lot,\nLoving others, serving God;\nAncient scriptures teach us clear;\nHonour age, elders obey.\n\n[Refrain]\nDear God all Your children bless,\nLead them on life's pilgrimage;\nMind and body youthful keep,\nCountless blessing, joy and peace.\n\n2.\nEastern sunrise at our youth,\nGrey hair e'en-tide dignify;\nAging comes to everyone,\nThro' God's love is each life lived.\n\n[Refrain]\nDear God all Your children bless,\nLead them on life's pilgrimage;\nMind and body youthful keep,\nCountless blessing, joy and peace.\n\n3.\nMile on mile the Yang-zi rolls,\nAge to age our lives unfold,\nReaping from hard labours past,\nThanking God for plenteous fruit.\n\n[Refrain]\nDear God all Your children bless,\nLead them on life's pilgrimage;\nMind and body youthful keep,\nCountless blessing, joy and peace.\n\n4.\nFrom such good-ly legacy\nCome forth ventures new and bold,\nAs one let us run our race,\nPraising God for endless grace.\n\n[Refrain]\nDear God all Your children bless,\nLead them on life's pilgrimage;\nMind and body youthful keep,\nCountless blessing, joy and peace.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 8.99822473526001,
+    "timestamp": "2025-10-30T17:20:44.445959",
+    "image_path": "merge/189.png",
+    "filename": "189.png"
+  }
+}

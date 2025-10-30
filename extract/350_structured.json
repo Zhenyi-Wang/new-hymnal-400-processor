@@ -1,0 +1,21 @@
+{
+  "index": "350",
+  "hymn_number": "350",
+  "title": "HONOUR GOD, SERVE PEOPLE**",
+  "subtitle": "GLORIFY HIS NAME",
+  "meter_name": "Irregular",
+  "theme": "Devotional > Consecration",
+  "lyrics_author": "Ming-sui Shen 1981\ntr. Donald Snow 1995\nalt. W. H. Wong 1995",
+  "music_author": "Ze-min Chen 1982",
+  "lyrics": "1.\nIn all things I will honour our God's\nname, As weak as I once was.\nThe grace of our Lord lifts my heavy sins,\nBrings me new life.\n\n[Refrain]\nIf any honour have I,\nIt all derives from the Lord.\nWith single-minded love run hard for the goal.\nHonour God, serve people.\n\n2.\nIn all things I will honour our God's\nname, I hasten to search myself.\nAnd if a sprout of sin in my soul I find,\nLord, please rectify.\n\n[Refrain]\nIf any honour have I,\nIt all derives from the Lord.\nWith single-minded love run hard for the goal.\nHonour God, serve people.\n\n3.\nIn all things I will honour our God's\nname, As lowly as I once was.\nPlease take this earthly clay in Your hands, dear Lord,\nThat I might shine.\n\n[Refrain]\nIf any honour have I,\nIt all derives from the Lord.\nWith single-minded love run hard for the goal.\nHonour God, serve people.\n\n4.\nIn all things I will honour our God's\nname, His commands I will keep.\nFor I would always be salt and light for Him,\nThrough all my days.\n\n[Refrain]\nIf any honour have I,\nIt all derives from the Lord.\nWith single-minded love run hard for the goal.\nHonour God, serve people.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.775921583175659,
+    "timestamp": "2025-10-30T17:38:33.036332",
+    "image_path": "merge/350.png",
+    "filename": "350.png"
+  }
+}

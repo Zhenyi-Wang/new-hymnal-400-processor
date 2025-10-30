@@ -1,0 +1,21 @@
+{
+  "index": "040",
+  "hymn_number": "40",
+  "title": "GLORY TO HIS NAME",
+  "subtitle": "GLORY TO HIS NAME",
+  "meter_name": "9. 9. 9. 5. Ref.",
+  "theme": "Adoration and praise > The Son",
+  "lyrics_author": "Elisha A. Hoffman 1839-1929",
+  "music_author": "John H. Stockton 1813-1877",
+  "lyrics": "1.\nDown at the cross where my Saviour died,\nDown where for cleansing from sin I cried,\nThere to my heart was the blood applied;\nGlory to His name.\n\n[Refrain]\nGlory to His name,\nGlory to His name:\nThere to my heart was the blood applied;\nGlory to His name.\n\n2.\nI am so wondrously saved from sin,\nJesus so sweetly abides within;\nThere at the cross where He took me in;\nGlory to His name.\n\n[Refrain]\nGlory to His name,\nGlory to His name:\nThere to my heart was the blood applied;\nGlory to His name.\n\n3.\nOh, precious fountain that saved from sin,\nI am so glad I have entered in;\nThere Jesus saved me and keeps me clean;\nGlory to His name.\n\n[Refrain]\nGlory to His name,\nGlory to His name:\nThere to my heart was the blood applied;\nGlory to His name.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 5.97114372253418,
+    "timestamp": "2025-10-30T17:04:47.232950",
+    "image_path": "merge/040.png",
+    "filename": "040.png"
+  }
+}

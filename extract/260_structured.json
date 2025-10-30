@@ -1,0 +1,21 @@
+{
+  "index": "260",
+  "hymn_number": "260",
+  "title": "THE KING OF LOVE MY SHEPHERD IS",
+  "subtitle": "DOMINUS REGIT ME",
+  "meter_name": "8. 7. 8. 7.",
+  "theme": "Devotional > Following Divine Guidance",
+  "lyrics_author": "based on Psalm 23\nHenry Williams Baker 1868",
+  "music_author": "John Bacchus Dykes 1868",
+  "lyrics": "1.\nThe King of love my Shepherd is,\nWhose goodness faileth never;\nI nothing lack if I am His,\nAnd He is mine for ever.\n\n2.\nWhere streams of living water flow,\nMy ransomed soul He leadeth,\nAnd where the verdant pastures grow,\nWith food celestial feedeth.\n\n3.\nPerverse and foolish oft I strayed,\nBut yet in love He sought me,\nAnd on His shoulder gently laid,\nAnd home rejoicing brought me.\n\n4.\nIn death's dark vale I fear no ill,\nWith Thee, dear Lord, beside me:\nThy rod and staff my comfort still,\nThy cross be-fore to guide me.\n\n5.\nThou spread'st a table in my sight,\nThy unction grace bestoweth,\nAnd O what transport of delight\nFrom Thy pure chalice floweth!\n\n6.\nAnd so through all the length of days\nThy goodness faileth never;\nGood Shepherd, may I sing Thy praise\nWithin Thy house for ever.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 4.4266722202301025,
+    "timestamp": "2025-10-30T17:28:25.186074",
+    "image_path": "merge/260.png",
+    "filename": "260.png"
+  }
+}

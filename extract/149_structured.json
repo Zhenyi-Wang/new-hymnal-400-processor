@@ -1,0 +1,21 @@
+{
+  "index": "149",
+  "hymn_number": "149",
+  "title": "NEW EVERY MORNING IS THE LOVE",
+  "subtitle": "MELCOMBE",
+  "meter_name": "L. M.",
+  "theme": "Church life > Morning, Evening",
+  "lyrics_author": "John Keble 1827",
+  "music_author": "Samuel Webbe 1782",
+  "lyrics": "1.\nNew every morning is the love\nOur wakening and uprising prove;\nThro' sleep and darkness safely brought,\nRestored to life, and pow'r, and thought.\n\n2.\nNew mercies, each returning day,\nHow wondrously they smooth our way;\nNew perils past, new sins forgiven,\nNew thoughts of God, new hopes of heav'n.\n\n3.\nIf on our daily course our mind\nBe set to hallow all we find,\nNew treasures still, of countless price,\nGod will provide for sacrifice.\n\n4.\nOld friends, old scenes, will lovelier be,\nAs more of heav'n in each we see;\nSome soft-'ning gleam of love and prayer\nShall dawn on ev-'ry cross and care.\n\n5.\nThe trivial round, the common task,\nWill furnish all we ought to ask;\nRoom to deny ourselves, a road\nTo bring us daily nearer God.\n\n6.\nOnly, O Lord, in Thy dear love,\nFit us for perfect rest above;\nAnd help us, this and ev-'ry day,\nTo live more nearly as we pray.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 8.03342080116272,
+    "timestamp": "2025-10-30T17:16:31.217897",
+    "image_path": "merge/149.png",
+    "filename": "149.png"
+  }
+}

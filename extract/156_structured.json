@@ -1,0 +1,21 @@
+{
+  "index": "156",
+  "hymn_number": "156",
+  "title": "SUN OF MY SOUL, THOU SAVIOUR DEAR",
+  "subtitle": "HURSLEY",
+  "meter_name": "L. M.",
+  "theme": "Church life > Morning, Evening",
+  "lyrics_author": "John Keble 1820",
+  "music_author": "Katholisches Gesangbuch, Vienna c. 1774\narr. William H. Monk 1861",
+  "lyrics": "1.\nSun of my soul, Thou Saviour dear,\nIt is not night if Thou be near;\nOh, may no earthborn cloud arise\nTo hide Thee from Thy servant's eyes.\n\n2.\nWhen the soft dews of kindly sleep\nMy wearied eyelids gently steep,\nBe my last thought, how sweet to rest\nForever on my Saviour's breast.\n\n3.\nWatch by the sick; enrich the poor\nWith blessings from Thy boundless store;\nBe ev'ry mourner's sleep to rest,\nLike infants' slumbers, pure and light.\n\n4.\nCome near and bless us when we wake,\nEre through the world our way we take,\nTill in the ocean of Thy love\nWe lose ourselves in heav'n above.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 7.062162637710571,
+    "timestamp": "2025-10-30T17:17:12.200350",
+    "image_path": "merge/156.png",
+    "filename": "156.png"
+  }
+}

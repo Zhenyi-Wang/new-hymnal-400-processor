@@ -1,0 +1,21 @@
+{
+  "index": "033",
+  "hymn_number": "33",
+  "title": "GIVE THANKS TO GOD MOST HIGH",
+  "subtitle": "LISCHER",
+  "meter_name": "6. 6. 6. 6. Ref.",
+  "theme": "Adoration and praise > The Father",
+  "lyrics_author": "Anonymous\nEng. tr. C. Elizabeth Reynolds\nand Warren Yang 1976",
+  "music_author": "Frederick Schneider 1841",
+  "lyrics": "1.\nGive thanks to God most high,\nThe mighty King of Kings.\nHis mercy, like the sky,\nRich show'rs of blessing brings.\n\n[Refrain]\nGod's grace, God's pow'r will e'er remain;\nGod's grace, God's pow'r will e'er remain;\nO praise and thank His holy Name!\n\n2.\nHe made the heav'n and earth,\nHung sun, moon, stars sublime.\nHe gave them all their birth,\nCreating earthly time.\n\n[Refrain]\nGod's grace, God's pow'r will e'er remain;\nGod's grace, God's pow'r will e'er remain;\nO praise and thank His holy Name!\n\n3.\nHe pitied men, undone,\nDeep-mired in hopeless sin.\nHe gave His only Son\nThat they might Heaven win.\n\n[Refrain]\nGod's grace, God's pow'r will e'er remain;\nGod's grace, God's pow'r will e'er remain;\nO praise and thank His holy Name!\n\n4.\nThe table of the Lord\nIs spread, our souls to feed.\nGo, spread abroad the Word;\nChrist's grace meets ev'ry need.\n\n[Refrain]\nGod's grace, God's pow'r will e'er remain;\nGod's grace, God's pow'r will e'er remain;\nO praise and thank His holy Name!\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 5.72617769241333,
+    "timestamp": "2025-10-30T17:03:58.262468",
+    "image_path": "merge/033.png",
+    "filename": "033.png"
+  }
+}

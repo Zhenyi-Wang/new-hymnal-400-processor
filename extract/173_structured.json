@@ -1,0 +1,21 @@
+{
+  "index": "173",
+  "hymn_number": "173",
+  "title": "CHURCH COMMEMORATION DAY*",
+  "subtitle": "YORKSHIRE (STOCKPORT)",
+  "meter_name": "10. 10. 10. 10. 10. 10.",
+  "theme": "Church life > Ordination, Church Dedication",
+  "lyrics_author": "Xian-yang Yao 1931\ntr. Andrew T. Roy 1995",
+  "music_author": "John Wainwright 1750",
+  "lyrics": "1.\nChristians, arise, go forward with one heart,\nHail this glad day in holy church rejoice;\nMay comrades taking Thy decrees as guide\nBonded in joy as one before our God;\nSinging forth \"Holy, how holy Thou art!\"\nUnited, sing, and praise with thankful voice.\nPress on until they see grace verified.\nOur Lord has bid us all shed light abroad.\n\n2.\nProclaim good news, Christ's love has set us free;\nWe share Thy truth and seek to follow Thee as guide;\nLike wind and rain Thy Spirit cleansing bring;\nLift high the cross all enmities release;\nCall children home a great new light to see.\nWe sow and know the yield Thou wilt provide.\nNourish our homeland till she buds with spring.\nProfound rebirth provide eternal peace.\n\n3.\nOne faith, one baptism we, one family share;\nTrue bread of life given freely take. Joy's\nLift wearied limbs, speed on to reach the goal.\nMay all the world His lasting love proclaim! Hal-\nsupporting we trust our Father's care.\nriver flows from out a boundless lake.\nHoly Spirit strengthen each soul.\nlelujah, all glory to His name!\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 5.9647252559661865,
+    "timestamp": "2025-10-30T17:18:59.808628",
+    "image_path": "merge/173.png",
+    "filename": "173.png"
+  }
+}

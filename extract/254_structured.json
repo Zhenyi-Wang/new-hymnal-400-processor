@@ -1,0 +1,21 @@
+{
+  "index": "254",
+  "hymn_number": "254",
+  "title": "MY JESUS, I LOVE THEE",
+  "subtitle": "GORDON",
+  "meter_name": "11. 11. 11. 11.",
+  "theme": "Devotional > Gracious Love of our Lord",
+  "lyrics_author": "William R. Featherstone 1846-1873",
+  "music_author": "Adoniram J. Gordon 1876",
+  "lyrics": "1.\nMy Jesus, I love Thee, I know Thou art mine;\nFor Thee, all the follies of sin I resign;\nMy gracious Redeemer, my Saviour art Thou;\nIf ever I loved Thee, my Jesus, 'tis now.\n\n2.\nI love Thee, because Thou hast first loved me,\nAnd purchased my pardon on Calvary's tree;\nI love Thee for wearing the thorns on Thy brow;\nIf ever I loved Thee, my Jesus, 'tis now.\n\n3.\nI'll love Thee in life, I will love Thee in death,\nAnd praise Thee as long as Thou lendest me breath;\nAnd say when the death-dew lies cold on my brow;\nIf ever I loved Thee, my Jesus, 'tis now.\n\n4.\nIn mansions of glory and endless delight,\nI'll ever adore Thee in heaven so bright;\nI'll sing with the glittering crown on my brow;\nIf ever I loved Thee, my Jesus, 'tis now.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 8.530700922012329,
+    "timestamp": "2025-10-30T17:27:49.373587",
+    "image_path": "merge/254.png",
+    "filename": "254.png"
+  }
+}

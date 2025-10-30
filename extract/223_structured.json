@@ -1,0 +1,21 @@
+{
+  "index": "223",
+  "hymn_number": "223",
+  "title": "BEHOLD ME STANDING AT THE DOOR!",
+  "subtitle": "MAY I COME IN",
+  "meter_name": "L. M. Ref.",
+  "theme": "Devotional > Repentance and Rebirth",
+  "lyrics_author": "Fanny J. Crosby 1820-1915",
+  "music_author": "Phoebe P. Knapp 1839-1898",
+  "lyrics": "1.\nBehold Me standing at the door,\nAnd hear Me pleading evermore:\nWith gentle voice: oh, heart of sin,\nMay I come in? may I come in?\n\n[Refrain]\nBehold Me standing at the door,\nAnd hear Me pleading evermore:\nSay, weary heart, oppressed with sin,\nMay I come in? may I come in?\n\n2.\nI would not plead with thee in vain;\nRemember all My grief and pain;\nI died to ransom thee from sin:\nMay I come in? may I come in?\n\n[Refrain]\nBehold Me standing at the door,\nAnd hear Me pleading evermore:\nSay, weary heart, oppressed with sin,\nMay I come in? may I come in?\n\n3.\nI bring thee joy from heaven above,\nI bring thee pardon, peace, and love:\nSay, weary heart, oppressed with sin,\nMay I come in? may I come in?\n\n[Refrain]\nBehold Me standing at the door,\nAnd hear Me pleading evermore:\nSay, weary heart, oppressed with sin,\nMay I come in? may I come in?\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.43041467666626,
+    "timestamp": "2025-10-30T17:24:24.784076",
+    "image_path": "merge/223.png",
+    "filename": "223.png"
+  }
+}

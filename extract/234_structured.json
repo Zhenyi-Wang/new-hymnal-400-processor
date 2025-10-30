@@ -1,0 +1,21 @@
+{
+  "index": "234",
+  "hymn_number": "234",
+  "title": "SWEETER AS THE YEARS GO BY",
+  "subtitle": "SWEETER AS THE YEARS GO BY",
+  "meter_name": "7. 6. 7. 6. D. Ref.",
+  "theme": "Devotional > Gracious Love of our Lord",
+  "lyrics_author": "Lelia N. Morris 1862-1929",
+  "music_author": "Lelia N. Morris 1862-1929",
+  "lyrics": "1.\nOf Jesus' love that sought me,\nWhen I was lost in sin;\nOf wondrous grace that brought me\nBack to His fold again;\nOf heights and depths of mercy,\nFar deeper than the sea,\nAnd higher than the heavens,\nMy theme shall ever be.\n\n[Refrain]\nSweeter as the years go by,\nSweeter as the years go by;\nRich-er, fuller, deeper,\nJesus' love is sweeter,\nSweeter as the years go by.\n\n2.\nHe trod in old Judea\nA Life's pathway long ago;\nThe people thronged about Him\nHis saving grace to know;\nHe healed the broken-hearted,\nAnd caused the blind to see;\nAnd still His great heart yearneth\nIn love for even me.\n\n[Refrain]\nSweeter as the years go by,\nSweeter as the years go by;\nRich-er, fuller, deeper,\nJesus' love is sweeter,\nSweeter as the years go by.\n\n3.\n'Twas wondrous love which led Him\nFor us to suffer loss\nTo bear without a murmur\nThe anguish of the cross;\nWith saints redeemed in glory\nLet us our voices raise,\nTill heaven and earth re-echo\nWith our Redeemer's praise.\n\n[Refrain]\nSweeter as the years go by,\nSweeter as the years go by;\nRich-er, fuller, deeper,\nJesus' love is sweeter,\nSweeter as the years go by.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 7.464590549468994,
+    "timestamp": "2025-10-30T17:25:35.083010",
+    "image_path": "merge/234.png",
+    "filename": "234.png"
+  }
+}

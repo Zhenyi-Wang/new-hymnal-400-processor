@@ -1,0 +1,21 @@
+{
+  "index": "079",
+  "hymn_number": "79",
+  "title": "HOLY NIGHT, BLESSED NIGHT**",
+  "subtitle": "SHENG YE JING",
+  "meter_name": "6. 7. 8. 9. 8.",
+  "theme": "Jesus > the Saviour > His Birth",
+  "lyrics_author": "Wei-yu Zhu and Jing-ren Wu 1921\npara. Kathleen Moody",
+  "music_author": "Qi-gui Shi 1982",
+  "lyrics": "1.\nHoly night, Blessed night,\nStars shine brightly,\nearth is still:\nHills and valleys, field and woodlands,\nAll surround the small town Bethlehem.\nIn a manger Christ the Lord sleeps.\n\n2.\nHoly night, Blessed night,\nAngels sing praise, shepherds fear.\nEarth and heaven ring with praises,\nAlleluia all creation sings.\nTell the good news: Christ is born now.\n\n3.\nHoly night, Blessed night,\nChrist has come down, dwells with us.\nSacrifice, love, peace and justice\nShine upon us like the morning sun.\nGrace and glory bless the whole world.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 5.876472473144531,
+    "timestamp": "2025-10-30T17:09:01.263017",
+    "image_path": "merge/079.png",
+    "filename": "079.png"
+  }
+}

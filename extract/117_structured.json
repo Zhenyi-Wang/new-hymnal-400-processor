@@ -1,0 +1,21 @@
+{
+  "index": "117",
+  "hymn_number": "117",
+  "title": "WHEN THE ROLL IS CALLED UP YONDER",
+  "subtitle": "ROLL CALL",
+  "meter_name": "15. 11. 15. 11. Ref.",
+  "theme": "Jesus the Saviour > His Return",
+  "lyrics_author": "James M. Black 1856-1938",
+  "music_author": "James M. Black 1856-1938",
+  "lyrics": "1.\nWhen the trumpet of the Lord shall sound,\nand time shall be no more,\nAnd the morning breaks, eternal, bright, and fair;\nWhen the saved of earth shall gather over on the other shore,\nAnd the roll is called up yonder, I'll be there.\n\n[Refrain]\nWhen the roll is called up yonder,\nWhen the roll is called up yonder,\nWhen the roll is called up yonder,\nI'll be there.\n\n2.\nOn that bright and cloudless morning when the dead in Christ shall rise,\nAnd the glory of His resurrection share;\nWhen His chosen ones shall gather to their home beyond the skies,\nAnd the roll is called up yonder, I'll be there.\n\n[Refrain]\nWhen the roll is called up yonder,\nWhen the roll is called up yonder,\nWhen the roll is called up yonder,\nI'll be there.\n\n3.\nLet us labor for the Master from the dawn till setting sun,\nLet us talk of all His wondrous love and care;\nThen when all of life is over, and our work on earth is done,\nAnd the roll is called up yonder, I'll be there.\n\n[Refrain]\nWhen the roll is called up yonder,\nWhen the roll is called up yonder,\nWhen the roll is called up yonder,\nI'll be there.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.654032468795776,
+    "timestamp": "2025-10-30T17:13:03.280720",
+    "image_path": "merge/117.png",
+    "filename": "117.png"
+  }
+}

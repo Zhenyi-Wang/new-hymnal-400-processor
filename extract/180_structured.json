@@ -1,0 +1,21 @@
+{
+  "index": "180",
+  "hymn_number": "180",
+  "title": "ANOTHER YEAR HAS PASSED",
+  "subtitle": "BOYLSTON",
+  "meter_name": "S. M.",
+  "theme": "Church life > New Year and Spring Festival",
+  "lyrics_author": "Anonymous\ntr. Wenh-in Ng 1994 (alt.)",
+  "music_author": "Lowell Mason 1832",
+  "lyrics": "1.\nAnother year has passed,\nWhat's gone will ne'er return.\nSeasons change at an eye's twinkling,\nLet heart and soul take heed.\n\n2.\nAnother year has passed,\nOne year's affairs complete.\nPuzzles, worries, still unresolved,\nNo longer will entwine.\n\n3.\nAnother year has passed,\nMay God help us prepare\nOn judgment day our God to meet,\nAmidst the chosen ones.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 3.5252394676208496,
+    "timestamp": "2025-10-30T17:19:45.270307",
+    "image_path": "merge/180.png",
+    "filename": "180.png"
+  }
+}

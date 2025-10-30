@@ -1,0 +1,21 @@
+{
+  "index": "130",
+  "hymn_number": "130",
+  "title": "WE GATHER IN THY HOUSE*",
+  "subtitle": "FELLOWSHIP HYMN",
+  "meter_name": "S. M.",
+  "theme": "Church life > Church, Fellowship",
+  "lyrics_author": "Tzu-chen Chao 1930\ntr. Mildred A. Wiant vv. 1, 3, 4, 5 c. 1966\nIvy Balchin v. 2 1977",
+  "music_author": "Bliss Wiant 1935",
+  "lyrics": "1.\nWe gather in Thy house,\nClose bound in mutual love.\nThy truth we share,\nThy presence feel,\nOne mind in Thee we prove.\n\n2.\nBefore God's solemn throne,\nWe bow in earnest prayer.\nOur bonds more firm than gold and stone,\nOne great intent we share.\n\n3.\nAll bear each other's pain,\nEach feels the other's woe.\nRaise high Thy precious,\ndazzling cross,\nTogether forward go.\n\n4.\nAll share one sacred task,\nWith saints above, below.\nHis kingdom dwells within the heart,\nWherever we may go.\n\n5.\nThough we at times must part,\nWhat suffering should there be?\nThis fellowship, like mighty hills,\nShall last eternally.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 4.692288398742676,
+    "timestamp": "2025-10-30T17:14:29.583791",
+    "image_path": "merge/130.png",
+    "filename": "130.png"
+  }
+}

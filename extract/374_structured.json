@@ -1,0 +1,21 @@
+{
+  "index": "374",
+  "hymn_number": "374",
+  "title": "NEARER, MY GOD, TO THEE",
+  "subtitle": "BETHANY",
+  "meter_name": "6. 4. 6. 4. 6. 6. 6. 4.",
+  "theme": "Devotional > Heaven and Life Everlasting",
+  "lyrics_author": "Sarah F. Adams 1841",
+  "music_author": "Lowell Mason 1856",
+  "lyrics": "1.\nNearer, my God, to Thee, Nearer to Thee,\nE'en though it be a cross That raiseth me;\nStill all my song would be,\nNearer, my God, to Thee,\nNearer, my God, to Thee, Nearer to Thee.\n\n2.\nThough like the wanderer, The sun gone down,\nDarkness be over me, My rest a stone,\nYet in my dreams I'd be,\nNearer, my God, to Thee,\nNearer, my God, to Thee, Nearer to Thee.\n\n3.\nThere let the way appear Steps unto heav'n;\nAll that Thou sendest me In mercy giv'n;\nAngels to beckon me,\nNearer, my God, to Thee,\nNearer, my God, to Thee, Nearer to Thee.\n\n4.\nThen, with my waking thoughts Bright with Thy praise,\nOut of my stony griefs Beth-el I'll raise;\nSo by my woes to be,\nNearer, my God, to Thee,\nNearer, my God, to Thee, Nearer to Thee.\n\n5.\nOr if on joyful wing Cleaving the sky,\nSun, moon, and stars forgot, Upward I fly,\nStill all my song shall be,\nNearer, my God, to Thee,\nNearer, my God, to Thee, Nearer to Thee.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 4.668440580368042,
+    "timestamp": "2025-10-30T17:41:09.028071",
+    "image_path": "merge/374.png",
+    "filename": "374.png"
+  }
+}

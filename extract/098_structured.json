@@ -1,0 +1,21 @@
+{
+  "index": "098",
+  "hymn_number": "98",
+  "title": "WHEN I SURVEY THE WONDROUS CROSS",
+  "subtitle": "HAMBURG",
+  "meter_name": "L. M.",
+  "theme": "Jesus the Saviour > His Passion",
+  "lyrics_author": "Isaac Watts 1707",
+  "music_author": "Based on Gregorian Chant\narr. Lowell Mason 1824",
+  "lyrics": "1.\nWhen I survey the wondrous cross\nOn which the Prince of glory died,\nMy rich-est gain I count but loss,\nAnd pour contempt on all my pride.\n\n2.\nForbid it, Lord, that I should boast,\nSave in the death of Christ, my God;\nAll the vain things that charm me most,\nI sac-ri-fice them to His blood.\n\n3.\nSee, from His head, His hands, His feet,\nSorrow and love flow min-gled down;\nDid e'er such love and sor-row meet,\nOr thorns com-pose so rich a crown?\n\n4.\nWere the whole realm of na-ture mine,\nThat were a pre-sent far too small;\nLove so a-maz-ing, so di-vine,\nDe-mands my soul, my life, my all.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 7.290289878845215,
+    "timestamp": "2025-10-30T17:11:02.363299",
+    "image_path": "merge/098.png",
+    "filename": "098.png"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "index": "251",
+  "hymn_number": "251",
+  "title": "LORD JESUS, WHEN I THINK OF YOU*",
+  "subtitle": "LORD JESUS, WHEN I THINK OF YOU",
+  "meter_name": "C.M. Ref.",
+  "theme": "Devotional > Gracious Love of our Lord",
+  "lyrics_author": "Shou-lin Tang 1929\ntr. Andrew T. Roy 1995",
+  "music_author": "Zong-jie Mao 1931",
+  "lyrics": "1.\nLord Jesus, when I think of You,\nA sweetness fills my heart.\nI deeply long to see You soon\nAnd never from You part.\n\n(Refrain)\nO Lord, my garden's sweet narcissus;\nThe lily of my valley too;\nYou are my rose of Sharon, Lord,\nWhom can I love, but You?\n\n2.\nNo voice on earth can tell us all\nThat grace showers from above.\nOur human wisdom can add naught\nTo You all perfect love.\n\n(Refrain)\nO Lord, my garden's sweet narcissus;\nThe lily of my valley too;\nYou are my rose of Sharon, Lord,\nWhom can I love, but You?\n\n3.\nWhat best could fill my heart with joy,\nBeyond Your human love and grace,\nWould be that I could meet with You\nAnd Yours, Lord, face to face.\n\n(Refrain)\nO Lord, my garden's sweet narcissus;\nThe lily of my valley too;\nYou are my rose of Sharon, Lord,\nWhom can I love, but You?\n\n4.\nYour love, so lasting, deep and great,\nNo human can explore.\nYour loved ones, only, truly know,\n\"What glories are in store!\"\n\n(Refrain)\nO Lord, my garden's sweet narcissus;\nThe lily of my valley too;\nYou are my rose of Sharon, Lord,\nWhom can I love, but You?\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.568982124328613,
+    "timestamp": "2025-10-30T17:27:30.470945",
+    "image_path": "merge/251.png",
+    "filename": "251.png"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "index": "263",
+  "hymn_number": "263",
+  "title": "SOMETIME WE'LL UNDERSTAND",
+  "subtitle": "SOMETIME WE'LL UNDERSTAND.",
+  "meter_name": "L. M. Ref.",
+  "theme": "Devotional > Following Divine Guidance",
+  "lyrics_author": "Maxwell N. Cornelius 1842-1893",
+  "music_author": "James McGranahan 1840-1907",
+  "lyrics": "1.\nNot now but in the coming years,\nIt may be in the better land,\nWe'll read the meaning of our tears,\nAnd there, sometime, we'll understand.\n\n2.\nWe'll catch the broken threads again,\nAnd finish what we here began;\nHeav'n will the mysteries explain,\nAnd then, ah then, we'll understand.\n\n3.\nWe'll know why clouds instead of sun\nWere over man cherished plan;\nWhy song has ceased when scarce begun;\nAnd there, sometime, we'll understand.\n\n4.\nWhy what we long for most of all,\nEludes so oft our eager hand;\nWhy hopes are crushed and castles fall,\nAnd there, sometime, we'll understand.\n\n5.\nGod knows the way, He holds the key,\nHe guides us with unerring hand;\nSome time with tearless eyes we'll see;\nYes, there, up there, we'll understand.\n\n[Refrain]\nThen trust in God thro' all thy days;\nFear not, for He doth hold thy hand;\nTho' dark thy way, still sing and praise;\nSome time, some time, we'll understand.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 5.6100616455078125,
+    "timestamp": "2025-10-30T17:28:48.049321",
+    "image_path": "merge/263.png",
+    "filename": "263.png"
+  }
+}

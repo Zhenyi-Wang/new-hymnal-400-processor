@@ -1,0 +1,21 @@
+{
+  "index": "092",
+  "hymn_number": "92",
+  "title": "THERE IS A GREEN HILL FAR AWAY",
+  "subtitle": "STEBBINS",
+  "meter_name": "C. M. Ref.",
+  "theme": "Jesus > the Saviour > His Passion",
+  "lyrics_author": "Cecil Frances Alexander 1848",
+  "music_author": "George C. Stebbins 1878",
+  "lyrics": "1.\nThere is a green hill far away,\nWithout a city wall,\nWhere the dear Lord was crucified\nWho died to save us all.\n\n[Refrain]\nO dearly, dearly has He loved!\nAnd we must love Him too,\nAnd trust in His redeeming blood,\nAnd try His works to do.\n\n2.\nWe may not know, we cannot tell,\nWhat pains He had to bear,\nBut we believe it was for us\nHe hung and suffered there.\n\n[Refrain]\nO dearly, dearly has He loved!\nAnd we must love Him too,\nAnd trust in His redeeming blood,\nAnd try His works to do.\n\n3.\nHe died that we might be forgiven,\nHe died to make us good,\nThat we might go at last to heaven,\nSaved by His precious blood.\n\n[Refrain]\nO dearly, dearly has He loved!\nAnd we must love Him too,\nAnd trust in His redeeming blood,\nAnd try His works to do.\n\n4.\nThere was no other good enough\nTo pay the price of sin,\nHe only could unlock the gate\nOf heaven and let us in.\n\n[Refrain]\nO dearly, dearly has He loved!\nAnd we must love Him too,\nAnd trust in His redeeming blood,\nAnd try His works to do.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 4.621935844421387,
+    "timestamp": "2025-10-30T17:10:22.927388",
+    "image_path": "merge/092.png",
+    "filename": "092.png"
+  }
+}

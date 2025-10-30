@@ -1,0 +1,21 @@
+{
+  "index": "119",
+  "hymn_number": "119",
+  "title": "WILL JESUS FIND US WATCHING",
+  "subtitle": "WOODSTOCK",
+  "meter_name": "10. 7. 10. 7. Ref.",
+  "theme": "Jesus > the Saviour\nHis Return",
+  "lyrics_author": "Fanny J. Crosby 1876",
+  "music_author": "William H. Doane 1876",
+  "lyrics": "1.\nWhen Jesus comes to reward His servants,\nWhether it be noon or night,\nFaithful to Him will He find us watching,\nWith our lamps all trimmed and bright?\n\n[Refrain]\nOh, can we say we are ready, brother?\nReady for the soul's bright home?\nSay, will He find you and me still watching,\nWaiting, watching when the Lord shall come?\n\n2.\nIf, at the dawn of the early morning,\nHe shall call us one by one,\nWhen to the Lord we restore our talents,\nWill He answer us, \"Well done\"?\n\n[Refrain]\nOh, can we say we are ready, brother?\nReady for the soul's bright home?\nSay, will He find you and me still watching,\nWaiting, watching when the Lord shall come?\n\n3.\nHave we been true to the trust He left us?\nDo we seek to do our best?\nIf in our hearts there is naught condemns us,\nWe shall have a glorious rest.\n\n[Refrain]\nOh, can we say we are ready, brother?\nReady for the soul's bright home?\nSay, will He find you and me still watching,\nWaiting, watching when the Lord shall come?\n\n4.\nBlessed are those whom the Lord finds watching,\nIn His glory they shall share;\nIf He shall come at the dawn or midnight,\nWill He find us watching there?\n\n[Refrain]\nOh, can we say we are ready, brother?\nReady for the soul's bright home?\nSay, will He find you and me still watching,\nWaiting, watching when the Lord shall come?\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 7.097143173217773,
+    "timestamp": "2025-10-30T17:13:15.877299",
+    "image_path": "merge/119.png",
+    "filename": "119.png"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "index": "151",
+  "hymn_number": "151",
+  "title": "WORSHIP GOD AT MORN**",
+  "subtitle": "MORNING DEVOTIONS",
+  "meter_name": "5. 5. 5. 5. 5. 5.",
+  "theme": "Church life > Morning, Evening",
+  "lyrics_author": "Yu-zhen Duan 1982\ntr. Xian-ying Shen 1987\nalt. W.H. Wong 1996",
+  "music_author": "Yu-zhen Duan 1982",
+  "lyrics": "1.\nWorship God at morn,\nAll as still can be;\nFlowers yet to bloom,\nDawn I dimly see,\nQuiet hour of prayer,\nLord, do speak with me.\n\n2.\nListen to Thy word,\nHappiness to reap;\nA light to my path,\nShining far and deep,\nLighting up my soul,\nAnd my steps to keep.\n\n3.\nAs I hum a hymn,\nSongbirds echo pure;\nSo gentle and sweet\nWith warmth and rapture,\nHeart and mouth accord,\nPleasing Thee for sure.\n\n4.\nBow before Thy feet,\nThinking on Thy love;\nFount of life bestow\nStrong faith from above,\nMay this humble heart\nForget not Thy love.\n\n5.\nMorning glows my way,\nJoy o'erbrims my soul;\nLord, my constant guide,\nI shall reach my goal,\nLove people and God,\nYield a harvest whole.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.3803465366363525,
+    "timestamp": "2025-10-30T17:16:41.562658",
+    "image_path": "merge/151.png",
+    "filename": "151.png"
+  }
+}

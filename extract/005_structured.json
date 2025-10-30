@@ -1,0 +1,21 @@
+{
+  "index": "005",
+  "hymn_number": "5",
+  "title": "THE GOD OF ABRAHAM PRAISE",
+  "subtitle": "LEONI",
+  "meter_name": "6. 6. 8. 4. D.",
+  "theme": "Adoration and praise > Holy Trinity",
+  "lyrics_author": "based on the Yigdal\nDaniel ben Judah Dayyan 14th cent.\ntr. and versified by Thomas Olivers c. 1770, alt.",
+  "music_author": "adapted from a Hebrew melody\nby Meyer Lyon (Leoni) c. 1770",
+  "lyrics": "1.\nThe God of Abraham praise, Who reigns enthroned above;\nThere dwells the Lord, our King, The Lord, our Righteousness,\nHe by Himself hath sworn: I on His oath depend;\nThe whole triumphant host Give thanks to God on high;\nAncient of everlasting days, And God of love;\nTriumphant o'er the world and sin, The Prince of Peace;\nI shall, on eagle wings upborne, To heaven ascend:\n\"Hail! Father, Son, and Holy Ghost!\" They ever cry;\nThe one eternal God, Ere aught that now appears;\nOn Sion's sacred height His kingdom He maintains,\nI shall behold His face, I shall His power adore,\nHail! Abraham's God and mine! I join the heavenly lays;\nThe First, the Last: beyond all thought His timeless years!\nAnd, glorious with His saints in light, For ever reigns.\nAnd sing the wonders of His grace For ever more.\nAll-might and majesty are Thine And endless praise.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 7.082628488540649,
+    "timestamp": "2025-10-30T17:01:02.015129",
+    "image_path": "merge/005.png",
+    "filename": "005.png"
+  }
+}

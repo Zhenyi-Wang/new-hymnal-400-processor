@@ -1,0 +1,21 @@
+{
+  "index": "348",
+  "hymn_number": "348",
+  "title": "I'LL GO WHERE YOU WANT ME TO GO",
+  "subtitle": "MANCHESTER",
+  "meter_name": "9. 7. 9. 7. 9. 6. 9. 8. Ref.",
+  "theme": "Devotional > Consecration",
+  "lyrics_author": "Mary Brown v. 1 1895\nCharles E. Pryor vv. 2, 3 1895",
+  "music_author": "Carrie E. Rounsefell 1895",
+  "lyrics": "1.\nIt may not be on the mountain's height,\nOr over the stormy sea;\nIt may not be at the battle's front\nMy Lord will have need of me;\nBut if by a still, small voice He calls\nTo paths I do not know,\nI'll answer, dear Lord, with my hand in Thine,\nI'll go where You want me to go.\n\n[Refrain]\nI'll go where You want me to go,\ndear Lord, O'er mountain or plain or sea;\nI'll say what You want me to say,\nI'll be what You want me to be.\n\n2.\nPerhaps today there are loving words\nWhich Jesus would have me speak;\nThere may be now, in the paths of sin,\nSome wanderer whom I should seek;\nO Saviour, if Thou wilt be my guide,\nTho' dark and rugged the way,\nMy voice shall echo the message sweet,\nI'll say what You want me to say.\n\n[Refrain]\nI'll go where You want me to go,\ndear Lord, O'er mountain or plain or sea;\nI'll say what You want me to say,\nI'll be what You want me to be.\n\n3.\nThere's surely somewhere a lowly place\nIn earth's harvest fields so wide,\nWhere I may labor through life's short day,\nFor Jesus the crucified;\nSo, trusting my all unto Thy care,\nI know Thou lovest me,\nI'll do Thy will with a heart sincere,\nI'll be what You want me to be.\n\n[Refrain]\nI'll go where You want me to go,\ndear Lord, O'er mountain or plain or sea;\nI'll say what You want me to say,\nI'll be what You want me to be.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 8.217239379882812,
+    "timestamp": "2025-10-30T17:38:19.710075",
+    "image_path": "merge/348.png",
+    "filename": "348.png"
+  }
+}

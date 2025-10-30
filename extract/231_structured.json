@@ -1,0 +1,21 @@
+{
+  "index": "231",
+  "hymn_number": "231",
+  "title": "THOU DIDST LEAVE THY THRONE",
+  "subtitle": "ROOM FOR THEE",
+  "meter_name": "Irregular",
+  "theme": "Devotional > Gracious Love of our Lord",
+  "lyrics_author": "Emily E. S. Elliott 1864",
+  "music_author": "Ira D. Sankey 1840-1908",
+  "lyrics": "1.\nThou didst leave Thy throne\nAnd Thy Kingly crown,\nWhen Thou camest to earth for me;\nBut in Bethlehem's home was there found no room\nFor Thy holy nativity.\n\n[Refrain]\nO come to my heart, Lord Jesus,\nThere is room in my heart for Thee;\nO come to my heart, Lord Jesus,\ncome, There is room in my heart for Thee.\n\n2.\nThe foxes found rest,\nAnd the birds their nest\nIn the shade of the forest tree;\nBut Thy couch was the sod, O Thou Son of God,\nIn the deserts of Galilee.\n\n[Refrain]\nO come to my heart, Lord Jesus,\nThere is room in my heart for Thee;\nO come to my heart, Lord Jesus,\ncome, There is room in my heart for Thee.\n\n3.\nThou camest, O Lord,\nWith the living Word\nThat should set Thy people free;\nBut with mocking scorn, and with crown of thorn,\nThey bore Thee to Calvary.\n\n[Refrain]\nO come to my heart, Lord Jesus,\nThere is room in my heart for Thee;\nO come to my heart, Lord Jesus,\ncome, There is room in my heart for Thee.\n\n4.\nWhen the heavens shall ring,\nAnd the angels sing,\nAt Thy coming to victory,\nLet Thy voice call me home, saying,\n\"Yet there is room, There is room at My side for thee.\"\n\n[Refrain]\nAnd my heart shall rejoice, Lord Jesus,\nWhen Thou comest and callest for me;\nAnd my heart shall rejoice, Lord Jesus!\nWhen Thou comest and callest for me.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.756157398223877,
+    "timestamp": "2025-10-30T17:25:14.638897",
+    "image_path": "merge/231.png",
+    "filename": "231.png"
+  }
+}

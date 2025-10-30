@@ -1,0 +1,21 @@
+{
+  "index": "013",
+  "hymn_number": "13",
+  "title": "NATURE GLOWS WITH COLOURS RARE*",
+  "subtitle": "JI LE YIN",
+  "meter_name": "7. 7. 7. 7. 7. 7.",
+  "theme": "Adoration and praise > The Father",
+  "lyrics_author": "Ernest Y. L. Yang 1933\ntr. Ivy Balchin 1973",
+  "music_author": "Chinese ancient chin tune\narr. Ernest Y. L. Yang 1929",
+  "lyrics": "1.\nNature glows with colours rare,\nPoet's verse blooms from his pen,\nHeav'n pours forth its music pure,\nGod shows new art to all men.\nHe with grace sublime portrays\nTruth to man by myriad ways.\n\n2.\nChildhood days were pure and strong,\nLove was constant, true and meek;\nJoy and sadness left their mark,\nClear hearts became false and weak.\nBeauteous Lord, Thy grace impart,\nFrom all blemish cleanse each heart.\n\n3.\nWaters sweet green shade refresh,\nHappy children run around,\nUntold beauty brings forth joy,\nHate is destroyed, love is found.\nGod's Word tells that Heav'n is known\nWhere His will is fully done.\n\n4.\nNurture, Lord, our faith in Thee,\nSpur us ever on to go,\nServing, loving God and man,\nTo men the way e'er to show.\nLord, increase our spirit's strength,\nMake true joy complete at length.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.3706231117248535,
+    "timestamp": "2025-10-30T17:01:53.573624",
+    "image_path": "merge/013.png",
+    "filename": "013.png"
+  }
+}

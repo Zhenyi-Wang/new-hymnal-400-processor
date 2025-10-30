@@ -1,0 +1,21 @@
+{
+  "index": "358",
+  "hymn_number": "358",
+  "title": "NEIGHBOUR AT OUR SIDE**",
+  "subtitle": "NEIGHBOUR",
+  "meter_name": "7. 5. 7. 5. Ref.",
+  "theme": "Devotional > Loyalty and Service",
+  "lyrics_author": "Sheng-jie Cao 1982\ntr. Donald Snow 1996\nalt. Ivy Balchin and W. H. Wong 1997",
+  "music_author": "Qi-gui Shi 1982",
+  "lyrics": "1.\nLove the Lord with all your heart,\nOthers as yourself.\nWho's your neighbour if you'd know,\nLord's will you must seek.\n\n[Refrain]\nOur neighbour stands right at our side,\nWaiting for our help.\n\n2.\nPriest and Levite sought to please,\nSacrificed and sang.\nWhen they saw a man in need,\nWalked by with no thought.\n\n[Refrain]\nOur neighbour stands right at our side,\nWaiting for our help.\n\n3.\nA Samaritan passing by,\nWho was fill'd with love.\nOil'd and bound the hurt man's wounds,\nWinning the Lord's praise.\n\n[Refrain]\nOur neighbour stands right at our side,\nWaiting for our help.\n\n4.\nAs I meditate on these words,\nLight comes to my heart.\nGoing where God's spirit leads,\nRacin' toward the mark.\n\n[Refrain]\nOur neighbour stands right at our side,\nWaiting for our help.\n\nMay we seek to love like God,\nWalking in His way.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 7.640690803527832,
+    "timestamp": "2025-10-30T17:39:22.614835",
+    "image_path": "merge/358.png",
+    "filename": "358.png"
+  }
+}

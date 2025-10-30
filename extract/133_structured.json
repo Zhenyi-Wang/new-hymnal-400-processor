@@ -1,0 +1,21 @@
+{
+  "index": "133",
+  "hymn_number": "133",
+  "title": "BE SILENT",
+  "subtitle": "BE SILENT",
+  "meter_name": "11. 11. 11. 11.",
+  "theme": "Church life > Public worship, Meetings",
+  "lyrics_author": "Fanny J. Crosby 1820-1915",
+  "music_author": "William H. Doane 1832-1915",
+  "lyrics": "1.\nBe silent, be silent, A whisper is heard;\nBe silent, and listen, O treasure each word.\n\n[Refrain]\nTread softly, tread softly, The Master is here.\nTread softly, tread softly, He bids us draw near.\n\n2.\nBe silent, be silent, We tread sacred ground;\nIn accents here spoken The true life is found.\n\n[Refrain]\nTread softly, tread softly, The Master is here.\nTread softly, tread softly, He bids us draw near.\n\n3.\nBe silent, be silent, In prayer humbly ask;\nAs in Eden's garden, Its joys now hold fast.\n\n[Refrain]\nTread softly, tread softly, The Master is here.\nTread softly, tread softly, He bids us draw near.\n\n4.\nBe silent and worship The High Holy One\nIn awe truly reverence Jehovah's great name.\n\n[Refrain]\nTread softly, tread softly, The Master is here.\nTread softly, tread softly, He bids us draw near.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.1836159229278564,
+    "timestamp": "2025-10-30T17:14:47.414515",
+    "image_path": "merge/133.png",
+    "filename": "133.png"
+  }
+}

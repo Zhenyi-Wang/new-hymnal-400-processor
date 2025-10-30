@@ -1,0 +1,21 @@
+{
+  "index": "201",
+  "hymn_number": "201",
+  "title": "GIVE ME THE BIBLE",
+  "subtitle": "GIVE ME THE BIBLE",
+  "meter_name": "10. 10. 11. 10. D.",
+  "theme": "Devotional > Holy Scripture and Prayer",
+  "lyrics_author": "Priscilla J. Owens 1829-1907",
+  "music_author": "E.S. Lorenz",
+  "lyrics": "1.\nGive me the Bible, star of gladness gleaming,\nTo cheer the wanderer lone and tempest-tossed;\nNo storm can hide that peaceful radiance beaming,\nSince Jesus came to seek and save the lost.\n\n2.\nGive me the Bible, when my heart is broken,\nWhen sin and grief have filled my soul with fear;\nGive me the precious words by Jesus spoken,\nHold up faith's lamp to show my Saviour near.\n\n3.\nGive me the Bible, lamp of life immortal,\nHold up that splendour by the open grave;\nShow me the light from heaven's shining portal,\nShow me the glory gilding Jordan's wave.\n\n[Refrain]\nGive me the Bible, Holy message shining,\nThy light shall guide me in the narrow way.\nGive me the Bible, Holy message shining,\nThy light shall guide me in the narrow way.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 7.246110200881958,
+    "timestamp": "2025-10-30T17:22:00.386835",
+    "image_path": "merge/201.png",
+    "filename": "201.png"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "index": "392",
+  "hymn_number": "392",
+  "title": "GLORIA PATRI",
+  "subtitle": "",
+  "meter_name": "",
+  "theme": "Special Canticles > Canticles",
+  "lyrics_author": "Anonymous",
+  "music_author": "Charles Meineke 1782-1850",
+  "lyrics": "1.\nGlory be to the Father,\nAnd to the Son,\nand to the Holy Ghost;\nAs it was in the beginning,\nIs now, and ever shall be,\nWorld without end.\nA-men, A-men.",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 7.0185887813568115,
+    "timestamp": "2025-10-30T17:43:07.525761",
+    "image_path": "merge/392.png",
+    "filename": "392.png"
+  }
+}

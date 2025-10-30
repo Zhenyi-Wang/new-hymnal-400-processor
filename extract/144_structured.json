@@ -1,0 +1,21 @@
+{
+  "index": "144",
+  "hymn_number": "144",
+  "title": "ANOTHER SIX DAYS' WORK IS DONE",
+  "subtitle": "HENDON",
+  "meter_name": "8. 8. 8. 8.",
+  "theme": "Church life > Public worship, Meetings",
+  "lyrics_author": "Joseph Stennett 1663-1713",
+  "music_author": "H.A. César Malan 1827",
+  "lyrics": "1.\nAnother six days' work is done,\nAnother Sabbath is begun;\nReturn, my soul, enjoy thy rest,\nImprove the day thy God has blest.\n\n2.\nCome, bless the Lord, whose love as signs,\nSo sweet a rest to wearied minds,\nPast of heav'n joy thy rest,\nAnd gives this day the food of sev'n.\n\n3.\nOh that our thoughts and thanks may rise\nAs grateful incense to the skies,\nSweet repose Which none but he that feels it knows,\nWhich none but he that feels it knows.\n\n4.\nThis heavenly calm with in the breast,\nIs the dear pledge of glorious rest,\nGod remains The end of cares, the end of pains,\nThe end of cares, the end of pains.\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 6.135152816772461,
+    "timestamp": "2025-10-30T17:15:55.578973",
+    "image_path": "merge/144.png",
+    "filename": "144.png"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "index": "105",
+  "hymn_number": "105",
+  "title": "THE STRIFE IS O'ER, THE BATTLE DONE",
+  "subtitle": "VICTORY (PALESTRINA)",
+  "meter_name": "8. 8. 8. with Alleluia",
+  "theme": "Jesus > the Saviour > His Resurrection",
+  "lyrics_author": "Latin 14th century",
+  "music_author": "adapt. from Gloria Patri by\nGiovanni Pierlugi da Palestrina 1591\nby William Henry Monk 1861",
+  "lyrics": "Alleluia! Alleluia! Alleluia!\n\n1.\nThe strife is o'er, the battle done;\nThe victory of life is won;\nThe song of triumph has begun:\nAlleluia! Alleluia! Alleluia!\n\n2.\nThe powers of death have done their worst,\nBut Christ their legions hath dispersed;\nLet shouts of holy joy outburst:\nAlleluia! Alleluia! Alleluia!\n\n3.\nThe three sad days are quickly sped,\nHe rises glorious from the dead;\nAll glory to our risen Head!\nAlleluia! Alleluia! Alleluia!\n\n4.\nHe closed the yawning gates of hell;\nThe bars from heaven's high portals fell:\nLet hymns of praise His triumph tell.\nAlleluia! Alleluia! Alleluia!\n\n5.\nLord, by the stripes which wounded Thee,\nFrom death's dread sting Thy servants free,\nThat we may live and sing to Thee:\nAlleluia! Alleluia! Alleluia!\n\n(Amen)",
+  "meta": {
+    "api_url": "https://home.346751.xyz:38403/v1",
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "rpm_limit": 10,
+    "min_interval": 6.0,
+    "processing_time": 8.856996297836304,
+    "timestamp": "2025-10-30T17:11:46.257075",
+    "image_path": "merge/105.png",
+    "filename": "105.png"
+  }
+}
