@@ -17,6 +17,9 @@ python3 step3_extract_hymn_structured.py
 
 # 步骤4：转换为文本格式
 python3 step4_convert_to_text.py
+
+# 步骤5：Web校对工具（可视化校对和修正）
+python3 step5_proofreader.py
 ```
 
 ### 调试和预览模式
@@ -40,11 +43,31 @@ python3 step3_extract_hymn_structured.py merge/001.png
 python3 step4_convert_to_text.py extract/001_structured.json
 ```
 
+### Step5 Web校对工具
+```bash
+# 启动Web校对工具（默认端口8080）
+python3 step5_proofreader.py
+
+# 指定端口启动
+python3 step5_proofreader.py --port 9000
+
+# 允许外部访问
+python3 step5_proofreader.py --host 0.0.0.0
+
+# 启动调试模式
+python3 step5_proofreader.py --debug
+
+# 跳过依赖检查
+python3 step5_proofreader.py --skip-deps
+```
+
 ## 高层架构
 
 ### 数据流水线
 ```
 orig (原始扫描件) → grid (调试可视化) → merge (合并页面) → extract (结构化JSON) → text (格式化文本)
+                                                                      ↓
+                                                              Web校对界面 (step5)
 ```
 
 ### 核心处理逻辑
@@ -71,6 +94,14 @@ orig (原始扫描件) → grid (调试可视化) → merge (合并页面) → e
 - 将JSON转换为规范化文本格式
 - 生成标准文件名：{index}_HYMN_{标题}.txt
 - 包含完整的元数据信息（韵律、主题、词曲作者等）
+
+**步骤5**：Web校对界面
+- 提供可视化校对界面，左右分栏显示图片和表单
+- 左侧显示merge目录的歌谱图片，支持横向充满和纵向滚动
+- 右侧表单显示extract目录的JSON数据所有字段
+- 工具栏功能：保存、前一篇、后一篇、跳转到指定篇
+- 实时保存修改到JSON文件，支持键盘快捷键操作
+- 响应式设计，支持不同屏幕尺寸
 
 ### 配置管理
 所有参数集中在`config.py`：
