@@ -53,6 +53,7 @@ DIRECTORIES = {
     'grid': 'grid',  # 网格输出目录
     'merge': 'merge',  # 合并输出目录
     'extract': 'extract',  # 提取数据输出目录
+    'text': 'text',  # 文本文件输出目录
 }
 
 # 多进程配置
