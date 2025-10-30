@@ -1,8 +1,36 @@
 #!/usr/bin/env python3
 """
-赞美诗结构化数据提取脚本
-使用OpenAI API和Pydantic从图片中提取规范化的赞美诗数据
-支持批量处理和断点续传功能
+赞美诗处理流程 - Step 3: 结构化数据提取
+
+本脚本是赞美诗处理流程的第三步，主要功能包括：
+1. 使用OpenAI Vision API从合并后的赞美诗图片中提取结构化数据
+2. 利用Pydantic模型进行数据验证和格式化
+3. 提取赞美诗的各个组成部分：编号、标题、副标题、韵律、主题、词曲作者、歌词等
+4. 支持批量处理和断点续传功能
+5. 内置API限流管理器，避免超出API调用限制
+6. 提供详细的处理进度和统计信息
+
+提取的数据结构：
+- index: 文件名中的数字索引
+- hymn_number: 赞美诗编号
+- title: 主标题
+- subtitle: 副标题
+- meter_name: 韵律名称（如C.M., S.M., 8.6.8.6等）
+- theme: 主题分类（支持层级结构）
+- lyrics_author: 作词作者信息（包含原始格式）
+- music_author: 作曲作者信息（包含原始格式）
+- lyrics: 格式化的歌词内容（按歌唱顺序，包含副歌重复）
+- meta: 处理元数据（API信息、处理时间等）
+
+使用方法：
+- python3 step3_extract_hymn_structured.py                 # 批量处理merge目录中的所有图片
+- python3 step3_extract_hymn_structured.py 001.png         # 处理单个图片文件
+- python3 step3_extract_hymn_structured.py --help          # 显示帮助信息
+
+环境要求：
+- 需要设置OPENAI_API_KEY环境变量
+- 可选设置OPENAI_BASE_URL、OPENAI_MODEL、OPENAI_RPM_LIMIT等
+- 支持.env文件配置
 """
 
 import base64

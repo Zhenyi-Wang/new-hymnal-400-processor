@@ -1,7 +1,28 @@
 #!/usr/bin/env python3
 """
-最终处理脚本
-将没有文字的图片按切割线分割并拼接到前一张有文字的图片上
+赞美诗处理流程 - Step 2: 合并图片和分割处理
+
+本脚本是赞美诗处理流程的第二步，主要功能包括：
+1. 分析orig目录中的图片，检测每张图片是否包含文字内容
+2. 将没有文字的图片按切割线分割，取下半部分
+3. 将分割后的下半部分拼接到前一张有文字的图片上
+4. 对前一张有文字的图片应用底部剪切，为拼接腾出空间
+5. 生成最终合并的图片文件，保存到merge目录
+6. 支持预览模式，可以查看拼接计划而不实际处理
+
+处理逻辑：
+- 识别有文字的图片作为基础图片
+- 收集后续连续的无文字图片
+- 将无文字图片按切割线分割，保留下半部分内容
+- 垂直拼接所有部分，生成最终图片
+- 输出文件按顺序编号：001.png, 002.png...
+
+使用方法：
+- python3 step2_merge_sheets.py                    # 正常处理模式
+- python3 step2_merge_sheets.py --preview          # 预览拼接计划
+- python3 step2_merge_sheets.py --cut-bottom 150   # 设置底部剪切高度为150px
+- python3 step2_merge_sheets.py --input orig       # 指定输入目录
+- python3 step2_merge_sheets.py --output merge     # 指定输出目录
 """
 
 import os
