@@ -10,12 +10,12 @@
   "lyrics": "1.\nGreat are Thy mercies, Heavenly Father,\nFood and raiment Thou dost still bestow.\nLet me praise Thee always,\nserve Thee all my days.\nThou the spring wind, I the grass;\non me blow!\n\n2.\nBe not so anxious, O my brothers,\nWhat you daily eat and what you wear.\nOur Father sees and knows\nall our wants and woes.\nHumbly let us work and trust\nHis great care.\n\n3.\nBirds of the air fly here and yonder,\nLilies bloom, arrayed by nature thus;\nThey sow not, nor reap in,\nneither do they spin.\nYet our Father cares for them.\nMore for us!\n\n4.\nCould Solomon in all his glory\nMatch these brilliant birds and lovely flow'rs?\nO brothers, do not fret;\nGod's love fails not yet.\nThis world He made is your home,\nyours and ours.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 5.318302392959595,
-    "timestamp": "2025-10-30T17:03:40.490627",
+    "filename": "030.png",
     "image_path": "merge/030.png",
-    "filename": "030.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 5.318302392959595,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:03:40.490627"
   }
 }

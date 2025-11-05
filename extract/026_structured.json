@@ -7,15 +7,15 @@
   "theme": "Adoration and praise > The Father",
   "lyrics_author": "Folliott S. Pierpoint 1864",
   "music_author": "Conrad Köcher 1838",
-  "lyrics": "1.\nFor the beauty of the earth,\nFor the beauty of the skies,\nFor the beauty of each hour\nOf the day and of the night,\nFor the joy of ear and eye,\nFor the heart and mind's delight,\nFor the love which from our birth\nOver and around us lies,\nHill and vale, and tree and flower,\nSun and moon, and stars of light,\nFor the mystic harmony\nLinking sense to sound and sight,\nFriends on earth, and friends above,\nFor all gentle thoughts and mild,\n\nLord of all, to Thee we raise\nThis our hymn of grateful praise.\n\n2.\nFor the beauty of each hour\nOf the day and of the night,\nFor the joy of ear and eye,\nFor the heart and mind's delight,\nFor the love which from our birth\nOver and around us lies,\nHill and vale, and tree and flower,\nSun and moon, and stars of light,\nFor the mystic harmony\nLinking sense to sound and sight,\nFriends on earth, and friends above,\nFor all gentle thoughts and mild,\n\nLord of all, to Thee we raise\nThis our hymn of grateful praise.\n\n3.\nFor the joy of ear and eye,\nFor the heart and mind's delight,\nFor the love which from our birth\nOver and around us lies,\nHill and vale, and tree and flower,\nSun and moon, and stars of light,\nFor the mystic harmony\nLinking sense to sound and sight,\nFriends on earth, and friends above,\nFor all gentle thoughts and mild,\n\nLord of all, to Thee we raise\nThis our hymn of grateful praise.\n\n4.\nFor the joy of human love,\nBrother, sister, parent, child,\nFor the love which from our birth\nOver and around us lies,\nHill and vale, and tree and flower,\nSun and moon, and stars of light,\nFor the mystic harmony\nLinking sense to sound and sight,\nFriends on earth, and friends above,\nFor all gentle thoughts and mild,\n\nLord of all, to Thee we raise\nThis our hymn of grateful praise.\n\n(Amen)",
+  "lyrics": "1.\nFor the beauty of the earth,\nFor the beauty of the skies,\nFor the love which from our birth\nOver and around us lies,\nLord of all, to Thee we raise\nThis our hymn of grateful praise.\n\n2.\nFor the beauty of each hour\nOf the day and of the night,\nHill and vale, and tree and flower,\nSun and moon, and stars of light,\nLord of all, to Thee we raise\nThis our hymn of grateful praise.\n\n3.\nFor the joy of ear and eye,\nFor the heart and mind's delight,\nFor the mystic harmony\nLinking sense to sound and sight,\nLord of all, to Thee we raise\nThis our hymn of grateful praise.\n\n4.\nFor the joy of human love,\nBrother, sister, parent, child,\nFriends on earth, and friends above,\nFor all gentle thoughts and mild,\nLord of all, to Thee we raise\nThis our hymn of grateful praise.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.984694480895996,
-    "timestamp": "2025-10-30T17:03:16.100394",
+    "filename": "026.png",
     "image_path": "merge/026.png",
-    "filename": "026.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.984694480895996,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:03:16.100394"
   }
 }

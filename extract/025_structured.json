@@ -7,15 +7,15 @@
   "theme": "Adoration and praise > The Father",
   "lyrics_author": "Oliver Wendell Holmes 1848",
   "music_author": "Virgil Corydon Taylor 1847",
-  "lyrics": "1.\nLord of all being, throned afar,\nThy glory flames from sun and star;\nCentre and soul of every sphere,\nYet to each loving heart how near!\n\n2.\nSun of our life, Thy quickening ray\nSheds on our path the glow of day;\nStar of our hope, Thy softened light\nCheers the long watches of the night.\n\n3.\nOur midnight is Thy smile withdrawn;\nOur noontide is Thy gracious dawn;\nOur rainbow arch, Thy mercy's sign;\nAll, save the clouds of sin, are Thine.\n\n4.\nLord of all life, below, above,\nA bove, Whose light is truth, whose warmth is love,\nBefore Thy everblazing throne\nWe ask no lustre of our own.\n\n5.\nGrant us Thy truth to make us free,\nAnd kindling hearts that burn for Thee,\nTill all Thy living altars claim\nOne holy light, one heavenly flame.\n\n(Amen)",
+  "lyrics": "1.\nLord of all being, throned afar,\nThy glory flames from sun and star;\nCentre and soul of ev‘ry sphere,\nYet to each loving heart how near!\n\n2.\nSun of our life, Thy quick’ning ray\nSheds on our path the glow of day;\nStar of our hope, Thy softened light\nCheers the long watches of the night.\n\n3.\nOur midnight is Thy smile withdrawn;\nOur noontide is Thy gracious dawn;\nOur rainbow arch, Thy mercy's sign;\nAll, save the clouds of sin, are Thine.\n\n4.\nLord of all life, below, above,\nWhose light is truth, whose warmth is love,\nBefore Thy everblazing throne\nWe ask no lustre of our own.\n\n5.\nGrant us Thy truth to make us free,\nAnd kindling hearts that burn for Thee,\nTill all Thy living altars claim\nOne holy light, one heavenly flame.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.633407115936279,
-    "timestamp": "2025-10-30T17:03:09.115338",
+    "filename": "025.png",
     "image_path": "merge/025.png",
-    "filename": "025.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.633407115936279,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:03:09.115338"
   }
 }

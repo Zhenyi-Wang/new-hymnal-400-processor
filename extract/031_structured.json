@@ -7,15 +7,15 @@
   "theme": "Adoration and praise > The Father",
   "lyrics_author": "Tzu-chen Chao 1931\ntr. Janice Wickeri 1995",
   "music_author": "Traditional Chinese melody\narr. Bliss Wiant 1931",
-  "lyrics": "1.\nHeavenly Lord of mercy and power,\nAbove us Your grace-light shines.\nGlory like the sun and moon,\nMercy as the sea does flow.\n\n2.\nHeavenly Lord of mercy and power,\nWe thank You for endless grace.\nFor Your only Son our Lord,\nSent to save us by His blood.\n\n3.\nHeavenly Lord of mercy and power,\nChange our hearts as You desire.\nYour Advocate to us sent,\nOur hearts and minds to renew.\n\n4.\nHeavenly Lord of mercy and power,\nYou pity us in our plight.\nJust are Your judgments O Lord,\nAnd Your salvation complete.\n\n5.\nHeavenly Lord of mercy and power,\nLove for church and people teach.\nAid me always Lord I pray\nto work with a cheerful heart.\n\n(Amen)",
+  "lyrics": "1.\nHeav'nly Lord of mercy and power,\nAbove us Your grace-light shines.\nGlory like the sun and moon,\nMercy as the sea does flow.\n\n2.\nHeav'nly Lord of mercy and power,\nWe thank You for endless grace.\nFor Your only Son our Lord,\nSent to save us by His blood.\n\n3.\nHeav'nly Lord of mercy and power,\nChange our hearts as You desire.\nYour Advocate to us sent,\nOur hearts and minds to renew.\n\n4.\nHeav'nly Lord of mercy and power,\nYou pity us in our plight.\nJust are Your judgments O Lord,\nAnd Your salvation complete.\n\n5.\nHeav'nly Lord of mercy and power,\nLove for church and people teach.\nAid me always Lord I pray\nto work with a cheerful heart.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 5.744268894195557,
-    "timestamp": "2025-10-30T17:03:46.235276",
+    "filename": "031.png",
     "image_path": "merge/031.png",
-    "filename": "031.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 5.744268894195557,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:03:46.235276"
   }
 }

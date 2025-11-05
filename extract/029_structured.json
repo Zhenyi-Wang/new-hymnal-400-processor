@@ -7,15 +7,15 @@
   "theme": "Adoration and praise > The Father",
   "lyrics_author": "Fanny J. Crosby 1820-1915",
   "music_author": "William J. Kirkpatrick 1838-1921",
-  "lyrics": "1.\nWe are never, never weary of the grand old song;\nGlory to God, hallelujah! We can sing it loud as ever,\nwith our faith more strong:\nGlory to God, hallelujah!\n\n[Refrain]\nO, the children of the Lord have a right to shout and sing,\nFor the way is growing bright and our souls are on the wing;\nWe are going by and by to the palace of a King!\nGlory to God, hallelujah!\n\n2.\nWe are lost amid the rapture of redeeming love;\nGlory to God, hallelujah! We can sing it loud as ever,\nwith our faith more strong:\nGlory to God, hallelujah!\n\n[Refrain]\nO, the children of the Lord have a right to shout and sing,\nFor the way is growing bright and our souls are on the wing;\nWe are going by and by to the palace of a King!\nGlory to God, hallelujah!\n\n3.\nWe are going to a palace that is built of gold;\nGlory to God, hallelujah! Where the King in all His splendor\nwe shall soon behold:\nGlory to God, hallelujah!\n\n[Refrain]\nO, the children of the Lord have a right to shout and sing,\nFor the way is growing bright and our souls are on the wing;\nWe are going by and by to the palace of a King!\nGlory to God, hallelujah!\n\n4.\nThere we'll shout redeeming mercy in a glad, new song;\nGlory to God, hallelujah! There we'll sing the praise of Jesus\nwith the blood-washed throng:\nGlory to God, hallelujah!\n\n[Refrain]\nO, the children of the Lord have a right to shout and sing,\nFor the way is growing bright and our souls are on the wing;\nWe are going by and by to the palace of a King!\nGlory to God, hallelujah!\n\n(Amen)",
+  "lyrics": "1.\nWe are never, never weary \nof the grand old song;\nGlory to God, hallelujah! \nWe can sing it loud as ever,\nwith our faith more strong:\nGlory to God, hallelujah!\n\n[Refrain]\nO, the children of the Lord \nhave a right to shout and sing,\nFor the way is growing bright \nand our souls are on the wing;\nWe are going by and by \nto the palace of a King!\nGlory to God, hallelujah!\n\n2.\nWe are lost amid the \nrapture of redeeming love;\nGlory to God, hallelujah! \nWe can rising on its pinious\nto the hills above:\nGlory to God, hallelujah!\n\n[Refrain]\nO, the children of the Lord \nhave a right to shout and sing,\nFor the way is growing bright \nand our souls are on the wing;\nWe are going by and by \nto the palace of a King!\nGlory to God, hallelujah!\n\n3.\nWe are going to \na palace that is built of gold;\nGlory to God, hallelujah! \nWhere the King in all His splendor\nwe shall soon behold:\nGlory to God, hallelujah!\n\n[Refrain]\nO, the children of the Lord \nhave a right to shout and sing,\nFor the way is growing bright \nand our souls are on the wing;\nWe are going by and by \nto the palace of a King!\nGlory to God, hallelujah!\n\n4.\nThere we'll shout redeeming mercy \nin a glad, new song;\nGlory to God, hallelujah! \nThere we'll sing the praise of Jesus\nwith the blood-washed throng:\nGlory to God, hallelujah!\n\n[Refrain]\nO, the children of the Lord \nhave a right to shout and sing,\nFor the way is growing bright \nand our souls are on the wing;\nWe are going by and by \nto the palace of a King!\nGlory to God, hallelujah!\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.968566656112671,
-    "timestamp": "2025-10-30T17:03:35.171966",
+    "filename": "029.png",
     "image_path": "merge/029.png",
-    "filename": "029.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.968566656112671,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:03:35.171966"
   }
 }
