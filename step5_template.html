@@ -573,6 +573,9 @@
                             e.preventDefault();
                             saveData();
                             break;
+                    }
+                } else if (e.altKey) {
+                    switch(e.key) {
                         case 'ArrowLeft':
                             e.preventDefault();
                             navigatePrev();
