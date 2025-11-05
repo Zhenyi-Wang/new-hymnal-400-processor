@@ -7,15 +7,15 @@
   "theme": "Adoration and praise > The Father",
   "lyrics_author": "based on Psalm 100\nWilliam Kethe 1561",
   "music_author": "Thomas Williams' Psalmodis Evangelica 1789",
-  "lyrics": "1.\nAll people that on earth do dwell,\nSing to the Lord with cheerful voice;\nHim serve with mirth, His praise forth tell,\nCome ye before Him and rejoice.\n\n2.\nThe Lord, ye know, is God in deed;\nWithout our aid He did us make;\nWe are His folk, He doth us feed,\nAnd for His sheep He doth us take.\n\n3.\nO enter then His gates with praise,\nApproach with joy His courts unto;\nPraise, laud, and bless His name always,\nFor it is seemly so to do.\n\n4.\nFor why? the Lord our God is good,\nHis mercy is for ever sure;\nHis truth at all timed firmly stood,\nAnd shall from age to age endure.\n\n(Amen)",
+  "lyrics": "1.\nAll people that on earth do dwell,\nSing to the Lord with cheerful voice;\nHim serve with mirth, His praise forth tell,\nCome ye before Him and rejoice.\n\n2.\nThe Lord, ye know, is God indeed;\nWithout our aid He did us make;\nWe are His folk, He doth us feed,\nAnd for His sheep He doth us take.\n\n3.\nO enter then His gates with praise,\nApproach with joy His courts unto;\nPraise, laud, and bless His name always,\nFor it is seemly so to do.\n\n4.\nFor why? the Lord our God is good,\nHis mercy is forever sure;\nHis truth at all timed firmly stood,\nAnd shall from age to age endure.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.202129602432251,
-    "timestamp": "2025-10-30T17:02:08.411405",
+    "filename": "015.png",
     "image_path": "merge/015.png",
-    "filename": "015.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.202129602432251,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:02:08.411405"
   }
 }

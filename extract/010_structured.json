@@ -10,12 +10,12 @@
   "lyrics": "1.\nNow thank we all our God\nWith heart and hands and voices,\nWho wondrous things hath done,\nIn whom His world rejoices,\nWho, from our mothers' arms,\nHath blessed us on our way\nWith countless gifts of love,\nAnd still is ours today.\n\n2.\nO may this bounteous God\nThrough all our life be near us,\nWith ever joyful hearts\nAnd blessed peace to cheer us,\nAnd keep us in His grace,\nAnd guide us when perplexed,\nAnd free us from all ills\nIn this world and the next.\n\n3.\nAll praise and thanks to God\nThe Father now be given,\nThe Son, and Him who reigns\nWith them in highest heaven,\nThe one eternal God,\nWhom earth and heaven adore,\nFor thus it was, is now,\nAnd shall be evermore.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 3.602295398712158,
-    "timestamp": "2025-10-30T17:01:31.457099",
+    "filename": "010.png",
     "image_path": "merge/010.png",
-    "filename": "010.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 3.602295398712158,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:01:31.457099"
   }
 }

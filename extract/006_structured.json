@@ -7,15 +7,15 @@
   "theme": "Adoration and praise > Holy Trinity",
   "lyrics_author": "Horatius Bonar 1864",
   "music_author": "Freylinghausen's Gesangbuch 1704",
-  "lyrics": "1.\nAll praise to Him Who built the hills,\nAll praise to Him the streams Who fills;\nAll praise to Him Who lights each star\nThat sparkles in the sky afar.\n\n2.\nAll praise to Him Who wakes the morn,\nAnd bids it glow with beams new-born;\nWho draws the shadows of the night,\nLike curtains, o'er our wearied sight.\n\n3.\nAll praise to Him Whose love has giv'n,\nIn Christ His Son, the life of heav'n;\nWho gives us, for our darkness, light,\nAnd turns to day our deepest night.\n\n4.\nAll praise to Him in love Who came,\nTo bear our woe, and sin, and shame;\nWho lived to died Who died to rise,\nAll prevailing Sacrifice.\n\n5.\nAll praise to Him Who sheds abroad\nWith-in our hearts the love of God,\nThe Spirit of all truth and peace,\nFount of joy and holiness.\n\n6.\nTo Father, Son and Spirit now\nOur hands we lift, our knees we bow;\nTo Thee, blest Trinity, we raise\nE'en here, in exile, song of praise.\n\n(Amen)",
+  "lyrics": "1.\nAll praise to Him Who built the hills,\nAll praise to Him the streams Who fills;\nAll praise to Him Who lights each star\nThat sparkles in the sky afar.\n\n2.\nAll praise to Him Who wakes the morn,\nAnd bids it glow with beams new-born;\nWho draws the shadows of the night,\nLike curtains, o'er our wearied sight.\n\n3.\nAll praise to Him Whose love has giv'n,\nIn Christ His Son, the life of heav'n;\nWho gives us, for our darkness, light,\nAnd turns to day our deepest night.\n\n4.\nAll praise to Him in love Who came,\nTo bear our woe, and sin, and shame;\nWho lived to died Who died to rise,\nThe all prevailing Sacrifice.\n\n5.\nAll praise to Him Who sheds abroad\nWith-in our hearts the love of God,\nThe Spirit of all truth and peace,\nThe fount of joy and holiness.\n\n6.\nTo Father, Son and Spirit now\nOur hands we lift, our knees we bow;\nTo Thee, blest Trinity, we raise\nE'en here, in exile, song of praise.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 4.582580804824829,
-    "timestamp": "2025-10-30T17:01:06.598059",
+    "filename": "006.png",
     "image_path": "merge/006.png",
-    "filename": "006.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 4.582580804824829,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:01:06.598059"
   }
 }

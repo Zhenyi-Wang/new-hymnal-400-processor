@@ -7,15 +7,15 @@
   "theme": "Adoration and praise > The Father",
   "lyrics_author": "Julia C. Cory c.1902",
   "music_author": "Netherland Folk Song\narr. Edward Kremser 1877",
-  "lyrics": "1.\nWe praise Thee, O God, our Redeemer, Creator,\nIn grateful devotion our tribute we bring.\nWe lay it before Thee, we kneel and adore Thee,\nWe bless Thy holy name, glad praises we sing.\n\n2.\nWe worship Thee, God of our fathers, we bless Thee;\nThrough life's storm and tempest our guide hast Thou been.\nWhen perils o'er take us, Thou wilt not forsake us,\nAnd with Thy help, O Lord, life's battles we win.\n\n3.\nWith voices united our praises we offer,\nAnd gladly our songs of true worship we raise.\nThy strong arm will guide us, our God is beside us,\nTo Thee, our great Redeemer, for ever be praise.\n\n(Amen)",
+  "lyrics": "1.\nWe praise Thee, O God, our Redeemer, Creator,\nIn grateful devotion our tribute we bring.\nWe lay it before Thee, we kneel and adore Thee,\nWe bless Thy holy name, glad praises we sing.\n\n2.\nWe worship Thee, God of our fathers, we bless Thee;\nThrough life's storm and tempest our guide hast Thou been.\nWhen perils o'er take us, Thou wilt not forsake us,\nAnd with Thy help, O Lord, life's battles we win.\n\n3.\nWith voices united our praises we offer,\nAnd gladly our songs of true worship we raise.\nThy strong arm will guide us, our God is beside us,\nTo Thee, our great Redeemer, forever be praise.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 9.863692045211792,
-    "timestamp": "2025-10-30T17:02:58.749352",
+    "filename": "023.png",
     "image_path": "merge/023.png",
-    "filename": "023.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 9.863692045211792,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:02:58.749352"
   }
 }

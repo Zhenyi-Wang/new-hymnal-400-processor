@@ -7,15 +7,15 @@
   "theme": "Adoration and praise > Holy Trinity",
   "lyrics_author": "Athelstan Riley 1906",
   "music_author": "Geistliche Kirchengesäng, Cologne 1623",
-  "lyrics": "1.\nYe watchers and ye holy ones,\nBright seraphs, cherubim and thrones,\nRaise the glad strain, Alleluia! Cry\nout, dominions, princedoms, pow'rs,\nLead their praises, Alleluia! Thou\nbearer of the eternal Word,\nAlleluia, Alleluia! Ye\nholy twelve, ye martyrs strong,\nAlleluia, Alleluia! To\nGod the Father, God the Son,\n\n[Refrain]\nVirtues, archangels, angels' choirs,\nMost gracious, magnify the Lord\nAll saints triumphant raise the song,\nAlleluia, Alleluia,\nAnd God the Spirit, Three in One,\nAlleluia, Alleluia, Alleluia!\n\n2.\nO higher than the cherubim,\nMore glorious than the seraphim,\nRaise the glad strain, Alleluia! Cry\nout, dominions, princedoms, pow'rs,\nLead their praises, Alleluia! Thou\nbearer of the eternal Word,\nAlleluia, Alleluia! Ye\nholy twelve, ye martyrs strong,\nAlleluia, Alleluia! To\nGod the Father, God the Son,\n\n[Refrain]\nVirtues, archangels, angels' choirs,\nMost gracious, magnify the Lord\nAll saints triumphant raise the song,\nAlleluia, Alleluia,\nAnd God the Spirit, Three in One,\nAlleluia, Alleluia, Alleluia!\n\n3.\nRespond, ye souls in endless rest,\nYe patriarchs and prophets blest,\nRaise the glad strain, Alleluia! Cry\nout, dominions, princedoms, pow'rs,\nLead their praises, Alleluia! Thou\nbearer of the eternal Word,\nAlleluia, Alleluia! Ye\nholy twelve, ye martyrs strong,\nAlleluia, Alleluia! To\nGod the Father, God the Son,\n\n[Refrain]\nVirtues, archangels, angels' choirs,\nMost gracious, magnify the Lord\nAll saints triumphant raise the song,\nAlleluia, Alleluia,\nAnd God the Spirit, Three in One,\nAlleluia, Alleluia, Alleluia!\n\n4.\nO friends, in gladness let us sing,\nSupernal anthems echoing,\nRaise the glad strain, Alleluia! Cry\nout, dominions, princedoms, pow'rs,\nLead their praises, Alleluia! Thou\nbearer of the eternal Word,\nAlleluia, Alleluia! Ye\nholy twelve, ye martyrs strong,\nAlleluia, Alleluia! To\nGod the Father, God the Son,\n\n[Refrain]\nVirtues, archangels, angels' choirs,\nMost gracious, magnify the Lord\nAll saints triumphant raise the song,\nAlleluia, Alleluia,\nAnd God the Spirit, Three in One,\nAlleluia, Alleluia, Alleluia!\n\n(Amen)",
+  "lyrics": "1.\nYe watchers and ye holy ones,\nBright seraphs, cherubim and thrones,\nRaise the glad strain, Alleluia\nCry out, dominions, princedoms, pow'rs,\nVirtues, archangels, angels' choirs,\n\n[Refrain]\nAlleluia, Alleluia,\nAlleluia, Alleluia, Alleluia!\n\n2.\nO higher than the cherubim,\nMore glorious than the seraphim,\nLead their praises, Alleluia! \nThou bearer of the eternal Word,\nMost gracious, magnify the Lord\n\n[Refrain]\nAlleluia, Alleluia,\nAlleluia, Alleluia, Alleluia!\n\n3.\nRespond, ye souls in endless rest,\nYe patriarchs and prophets blest,\nAlleluia, Alleluia!\nYe holy twelve, ye martyrs strong,\nAll saints triumphant raise the song,\n\n[Refrain]\nAlleluia, Alleluia,\nAlleluia, Alleluia, Alleluia!\n\n4.\nO friends, in gladness let us sing,\nSupernal anthems echoing,\nAlleluia, Alleluia! \nTo God the Father, God the Son,\nAnd God the Spirit, Three in One,\n\n[Refrain]\nAlleluia, Alleluia,\nAlleluia, Alleluia, Alleluia!\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 9.25505542755127,
-    "timestamp": "2025-10-30T17:01:21.989167",
+    "filename": "008.png",
     "image_path": "merge/008.png",
-    "filename": "008.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 9.25505542755127,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:01:21.989167"
   }
 }

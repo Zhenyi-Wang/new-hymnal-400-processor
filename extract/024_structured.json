@@ -7,15 +7,15 @@
   "theme": "Adoration and praise > The Father",
   "lyrics_author": "John Milton 1623 alt.",
   "music_author": "J. Freylinghausen's Geitreiches Gesangbuch 1704\nadapt. John Antes c. 1800\narr. John Bernard Wilkes 1861",
-  "lyrics": "1.\nLet us with a gladsome mind\nPraise the Lord, for He is kind;\nFor His mercies shall endure,\nEver faithful, ever sure.\n\n2.\nLet us sound His name abroad,\nFor of gods He is the God:\nWho by His all-commanding might\nDid fill the new-made world with light.\n\n3.\nHe the golden-tressed sun,\nCaused all day His course to run;\nThe horned moon to shine by night\n'Mid her spangled sisters bright.\n\n4.\nAll things living He doth feed;\nHis full hand supplies their need;\nFor His mercies shall endure,\nEver faithful, ever sure.\n\n(Amen)",
+  "lyrics": "1.\nLet us with a gladsome mind\nPraise the Lord, for He is kind;\nFor His mercies shall endure,\nEver faithful, ever sure.\n\n2.\nLet us sound His name abroad,\nFor of gods He is the God:\nWho by His all-commanding might\nDid fill the new-made world with light.\n\n3.\nHe the golden tressed sun,\nCaused all day His course to run;\nThe horned moon to shine by night\n'Mid her spangled sisters bright.\n\n4.\nAll things living He doth feed;\nHis full hand supplies their need;\nFor His mercies shall endure,\nEver faithful, ever sure.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 3.73188853263855,
-    "timestamp": "2025-10-30T17:03:02.481607",
+    "filename": "024.png",
     "image_path": "merge/024.png",
-    "filename": "024.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 3.73188853263855,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:03:02.481607"
   }
 }

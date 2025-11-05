@@ -7,15 +7,15 @@
   "theme": "Adoration and praise > The Father",
   "lyrics_author": "Isaac Watts 1674-1748",
   "music_author": "George F. Root 1820-1895",
-  "lyrics": "1.\nI sing the mighty power of God,\nThat made the mountains rise;\nThat spread the flowing seas abroad,\nAnd built the lofty skies.\nI sing the wisdom that ordained\nThe sun to rule the day;\nLord, how Thy wonders are displayed,\nWherever I turn mine eye,\n\n2.\nI sing the goodness of the Lord,\nThat filled the earth with food;\nHe formed the creatures with His word,\nAnd then pronounced them good.\nWhile all that borrows life from Thee\nIs ever in Thy care,\nThe moon shines full at His command,\nAnd all the stars obey.\n\n3.\nThere's not a plant or flower below\nBut makes Thy glories known;\nAnd clouds arise, and tempests blow\nBy order from Thy throne;\nIf I survey the ground I tread,\nOr gaze upon the sky!\nAnd every where that man can be,\nThou God, art present there.\n\n(Amen)",
+  "lyrics": "1.\nI sing the mighty power of God,\nThat made the mountains rise;\nThat spread the flowing seas abroad,\nAnd built the lofty skies.\nI sing the wisdom that ordained\nThe sun to rule the day;\nThe moon shines full at His command,\nAnd all the starts obey.\n\n2.\nI sing the goodness of the Lord,\nThat filled the earth with food;\nHe formed the creatures with His word,\nAnd then pronounced them good.\nLord, how Thy wonders are desplyed,\nWhere'er I turn mine eye,\nIf I survey the ground I tread,\nOr gaze upon the sky!\n\n3.\nThere's not a plant or flow'r below\nBut makes Thy glories known;\nAnd clouds arise, and tempests blow\nBy order from Thy throne;\nWhile all that borrows life from Thee\nIs ever in Thy care,\nAnd ev'rywhere that man can be,\nThou God, art present there.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 4.573493957519531,
-    "timestamp": "2025-10-30T17:01:47.202625",
+    "filename": "012.png",
     "image_path": "merge/012.png",
-    "filename": "012.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 4.573493957519531,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:01:47.202625"
   }
 }

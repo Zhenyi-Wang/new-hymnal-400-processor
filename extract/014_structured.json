@@ -7,15 +7,15 @@
   "theme": "Adoration and praise > The Father",
   "lyrics_author": "St. Francis of Assisi 1182-1226\ntr. Andrew T. Roy 1994",
   "music_author": "Louise S. Hammond 1931",
-  "lyrics": "1.\nMost high, powerful and all good God;\nglo-ry and praise are Yours alone,\nwe praise You, Lord, for sister moon,\nwe praise You, Lord, for star-lit night;\nwho strong, robust, in darkness glows;\nMajestic rule abides in You,\nblessings, honour attend Your throne;\nwe praise You, Lord, for creatures all,\nso for our brother sun,\nwho brings the day and brings the light,\nYour glories may be known.\n\n2.\nWe praise You, Lord, for sister moon,\nand that through space and darkest earth,\nwe praise You, Lord, for brother wind,\nwe praise You, Lord, for brother wind,\nwho brings the new weather, warmth and cold,\nwater too we praise, who humbly serves in ways untold.\n\n3.\nWe praise You, Lord, for our friend fire,\nwe praise You, Lord, for mother earth,\nwe praise You, Lord, for kindly folk,\nwho moved by love, forgive their foes;\nLord, for righteous folk, for You may we love and humbly learn to serve You Lord.\n\n4.\nPraise be, You died for all, and with\nthe saints we'll see You face to face,\nwho yearly flowers and fruits bestows;\nas-sured of Your forgiving grace;\nWe glorify and praise You Lord, we thank\nfully revere our Lord; sincere and\nfervent may we love, and humbly learn to serve You Lord.\n\n(Amen)",
+  "lyrics": "1.\nMost high, powerful and all good God;\nglory and praise are Yours alone,\nMajestic rule abides in You,\nblessings, honour attend Your throne;\nWe praise You, Lord, for creatures all;\nand also for our brother sun,\nwho brings the day and brings the light,\nthat all Your glories may be known.\n\n2.\nWe praise You, Lord, for sister moon,\nwe praise You, Lord, for starlit night;\nand that through space and darkest earth,\nYou share the wonderous gift of light;\nwe praise You, Lord, for brother wind,\nwho brings the new weather, warmth and cold,\nFor sister water too we praise, \nwho humbly serves in ways untold.\n\n3.\nWe praise You, Lord, for our friend fire,\nwho strong, robust in darkness glows;\nWe praise You, Lord, for mother earth,\nwho yearly flowers and fruits bestows;\nWe praise You, Lord, for kindly folk,\nwho moved by love, forgive their foes;\nWe praise You, Lord, for righteous folk, \nfor You harsh surf'ring undergoes.\n\n4.\nPraise be, You died for all, and with\nthe saints we'll see You face to face,\nWe'll move ahead and follow You,\nassured of Your forgiving grace;\nWe glorify and praise You Lord, \nwe thankfully revere our Lord; \nsincere and fervent may we love, \nand humbly learn to serve You Lord.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 8.634923934936523,
-    "timestamp": "2025-10-30T17:02:02.208914",
+    "filename": "014.png",
     "image_path": "merge/014.png",
-    "filename": "014.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 8.634923934936523,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:02:02.208914"
   }
 }

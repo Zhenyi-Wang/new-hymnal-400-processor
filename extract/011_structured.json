@@ -10,12 +10,12 @@
   "lyrics": "1.\nTo God be the glory, great things He hath done;\nSo loved He the world that He gave us His Son,\nWho yielded His life an atonement for sin,\nAnd opened the life-gate that all may go in.\n\n[Refrain]\nPraise the Lord, praise the Lord,\nLet the earth hear His voice!\nPraise the Lord, praise the Lord,\nLet the people rejoice!\nO come to the Father, thro' Jesus the Son,\nAnd give Him the glory, great things He hath done.\n\n2.\nO perfect redemption, the purchase of blood,\nTo ev'ry believer the promise of God;\nThe vilest offender who truly believes,\nThat moment from Jesus a pardon receives.\n\n[Refrain]\nPraise the Lord, praise the Lord,\nLet the earth hear His voice!\nPraise the Lord, praise the Lord,\nLet the people rejoice!\nO come to the Father, thro' Jesus the Son,\nAnd give Him the glory, great things He hath done.\n\n3.\nGreat things He hath taught us, great things He hath done,\nAnd great our rejoicing thro' Jesus the Son;\nBut purer, and higher, and greater will be\nOur wonder, our transport, when Jesus we see.\n\n[Refrain]\nPraise the Lord, praise the Lord,\nLet the earth hear His voice!\nPraise the Lord, praise the Lord,\nLet the people rejoice!\nO come to the Father, thro' Jesus the Son,\nAnd give Him the glory, great things He hath done.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 11.171162128448486,
-    "timestamp": "2025-10-30T17:01:42.628626",
+    "filename": "011.png",
     "image_path": "merge/011.png",
-    "filename": "011.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 11.171162128448486,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:01:42.628626"
   }
 }
