@@ -7,15 +7,15 @@
   "theme": "Adoration and praise > The Son",
   "lyrics_author": "Matthew Bridges 1851 vv. 1, 2, 4\nGodfrey Thring 1874 v. 3",
   "music_author": "George Job Elvey 1868",
-  "lyrics": "1.\nCrown Him with many crowns,\nThe Lamb upon His throne;\nHark! how the heavenly anthem drowns\nAll music but its own;\nAwake, my soul, and sing\nOf Him who died for thee,\nAnd hail Him as thy matchless King\nThrough all eternity.\n\n2.\nCrown Him the Son of God\nBefore the worlds began,\nAnd ye, who tread where He hath trod,\nCrown Him the Son of man;\nWho every grief hath known\nThat wrings the human breast,\nAnd takes and bears them for His own,\nThat all in Him may rest.\n\n3.\nCrown Him the Lord of life,\nWho triumphed o'er the grave,\nAnd rose victorious in the strife\nFor those He came to save;\nHis glories now we sing\nWho died, and rose on high,\nAnd lives that death may die,\nBorn to eternal life to bring.\n\n4.\nCrown Him the Lord of heaven,\nEnthroned in worlds above;\nCrown Him the King, to Whom is given\nThe wondrous name of love.\nCrown Him with many crowns,\nAs thrones before Him fall,\nCrown Him, ye kings, with many crowns,\nFor He is King of all.\n\n(Amen)",
+  "lyrics": "1.\nCrown Him with many crowns,\nThe Lamb upon His throne;\nHark! how the heav'nly anthem drowns\nAll music but its own;\nAwake, my soul, and sing\nOf Him who died for thee,\nAnd hail Him as thy matchless King\nThrough all eternity.\n\n2.\nCrown Him the Son of God\nBefore the worlds began,\nAnd ye, who tread where He hath trod,\nCrown Him the Son of man;\nWho ev'ry grief hath known\nThat wrings the human breast,\nAnd takes and bears them for His own,\nThat all in Him may rest.\n\n3.\nCrown Him the Lord of life,\nWho triumphed o'er the grave,\nAnd rose victorious in the strife\nFor those He came to save;\nHis glories now we sing\nWho died, and rose on high,\nWho died, eternal life to bring,\nAnd lives that death may die,\n\n4.\nCrown Him the Lord of heav'n,\nEnthroned in worlds above;\nCrown Him the King, to Whom is giv'n\nThe wondrous name of love.\nCrown Him with many crowns,\nAs thrones before Him fall,\nCrown Him, ye kings, with many crowns,\nFor He is King of all.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.566169023513794,
-    "timestamp": "2025-10-30T17:04:41.261454",
+    "filename": "039.png",
     "image_path": "merge/039.png",
-    "filename": "039.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.566169023513794,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:04:41.261454"
   }
 }

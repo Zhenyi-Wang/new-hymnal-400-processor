@@ -7,15 +7,15 @@
   "theme": "Adoration and praise > The Son",
   "lyrics_author": "Fanny J. Crosby 1869",
   "music_author": "Chester G. Allen 1869",
-  "lyrics": "1.\nPraise Him! Praise Him! Jesus, our blessed Redeemer!\nSing, O Earth, His wonderful love proclaim!\nHail Him! Hail Him! highest archangels in glory;\nStrength and honor give to His holy name!\nLike a shepherd, Jesus will guard His children;\nIn His arms He carries them all day long:\n\n(Refrain)\nPraise Him! Praise Him! Tell of His excellent greatness;\nPraise Him! Praise Him! Ever in joyful song!\n\n2.\nPraise Him! Praise Him! Jesus, our blessed Redeemer!\nFor our sins He suffered and bled and died;\nHe our Rock, our hope of eternal salvation,\nHail Him! Hail Him! Jesus the crucified:\nSound His praises! Jesus who bore our sorrows,\nLove unbounded, wonderful, deep, and strong:\n\n(Refrain)\nPraise Him! Praise Him! Tell of His excellent greatness;\nPraise Him! Praise Him! Ever in joyful song!\n\n3.\nPraise Him! Praise Him! Jesus, our blessed Redeemer!\nHeav'nly portals loud with hosannas ring!\nJesus, Saviour, reigneth for ever and ever;\nCrown Him! Crown Him! prophet and priest and King!\nChrist is coming, over the world victorious,\nPow'r and glory unto the Lord belong:\n\n(Refrain)\nPraise Him! Praise Him! Tell of His excellent greatness;\nPraise Him! Praise Him! Ever in joyful song!\n\n(Amen)",
+  "lyrics": "1.\nPraise Him! Praise Him! \nJesus, our blessed Redeemer!\nSing, O Earth, His \nwonderful love proclaim!\nHail Him! Hail Him! \nhighest archangels in glory;\nStrength and honor \ngive to His holy name!\nLike a shepherd, \nJesus will guard His children;\nIn His arms He \ncarries them all day long:\n\n(Refrain)\nPraise Him! Praise Him! \nTell of His excellent greatness;\nPraise Him! Praise Him! \nEver in joyful song!\n\n2.\nPraise Him! Praise Him! \nJesus, our blessed Redeemer!\nFor our sins He \nsuffered and bled and died;\nHe our Rock, our \nhope of eternal salvation,\nHail Him! Hail Him! \nJesus the crucified:\nSound His praises! \nJesus who bore our sorrows,\nLove unbounded, \nwonderful, deep, and strong:\n\n(Refrain)\nPraise Him! Praise Him! \nTell of His excellent greatness;\nPraise Him! Praise Him! \nEver in joyful song!\n\n3.\nPraise Him! Praise Him! \nJesus, our blessed Redeemer!\nHeav'nly portals loud with hosannas ring!\nJesus, Saviour, reigneth for ever and ever;\nCrown Him! Crown Him! \nprophet and priest and King!\nChrist is coming, \nover the world victorious,\nPow'r and glory \nunto the Lord belong:\n\n(Refrain)\nPraise Him! Praise Him! \nTell of His excellent greatness;\nPraise Him! Praise Him! \nEver in joyful song!\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.9590678215026855,
-    "timestamp": "2025-10-30T17:04:34.694789",
+    "filename": "038.png",
     "image_path": "merge/038.png",
-    "filename": "038.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.9590678215026855,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:04:34.694789"
   }
 }

@@ -7,15 +7,15 @@
   "theme": "Adoration and praise > The Son",
   "lyrics_author": "Lydia Baxter 1871",
   "music_author": "William H. Doane 1871",
-  "lyrics": "1.\nTake the name of Jesus with you,\nChild of sorrow and of woe;\nIt will joy and comfort give you,\nTake it then where'er you go.\n\n[Refrain]\nPrecious name, O how sweet!\nHope of earth and joy of heav'n.\n\n2.\nTake the name of Jesus ever,\nAs a shield from ev'ry snare;\nIf temptations round you gather,\nBreathe that holy name in prayer.\n\n[Refrain]\nPrecious name, O how sweet!\nHope of earth and joy of heav'n.\n\n3.\nO the precious name of Jesus!\nHow it thrills our souls with joy,\nWhen His loving arms receive us,\nAnd His songs our tongues employ.\n\n[Refrain]\nPrecious name, O how sweet!\nHope of earth and joy of heav'n.\n\n4.\nAt the name of Jesus bowing,\nFalling prostrate at His feet,\nKing of kings in heav'n we'll crown Him,\nWhen our journey is complete.\n\n[Refrain]\nPrecious name, O how sweet!\nHope of earth and joy of heav'n.\n\n(Amen)",
+  "lyrics": "1.\nTake the name of Jesus with you,\nChild of sorrow and of woe;\nIt will joy and comfort give you,\nTake it then where'er you go.\n\n[Refrain]\nPrecious name, O how sweet!\nHope of earth and joy of heav'n.\nPrecious name, O how sweet!\nHope of earth and joy of heav'n.\n\n2.\nTake the name of Jesus ever,\nAs a shield from ev'ry snare;\nIf temptations round you gather,\nBreathe that holy name in prayer.\n\n[Refrain]\nPrecious name, O how sweet!\nHope of earth and joy of heav'n.\nPrecious name, O how sweet!\nHope of earth and joy of heav'n.\n\n3.\nO the precious name of Jesus!\nHow it thrills our souls with joy,\nWhen His loving arms receive us,\nAnd His songs our tongues employ.\n\n[Refrain]\nPrecious name, O how sweet!\nHope of earth and joy of heav'n.\nPrecious name, O how sweet!\nHope of earth and joy of heav'n.\n\n4.\nAt the name of Jesus bowing,\nFalling prostrate at His feet,\nKing of kings in heav'n we'll crown Him,\nWhen our journey is complete.\n\n[Refrain]\nPrecious name, O how sweet!\nHope of earth and joy of heav'n.\nPrecious name, O how sweet!\nHope of earth and joy of heav'n.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 4.681110620498657,
-    "timestamp": "2025-10-30T17:04:56.978966",
+    "filename": "042.png",
     "image_path": "merge/042.png",
-    "filename": "042.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 4.681110620498657,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:04:56.978966"
   }
 }
