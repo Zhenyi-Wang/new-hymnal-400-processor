@@ -7,15 +7,15 @@
   "theme": "Adoration and praise > The Son",
   "lyrics_author": "Anonymous\ntr. from Chinese C. Elizabeth Reynolds\nand Warren Yang 1976",
   "music_author": "Anonymous",
-  "lyrics": "1.\nPraise ye the Saviour's grace;\nNo words can be enough;\nGive thanks as fervently,\nAs fiery flames rise up.\n\n(Refrain)\nYes, God's Son died,\nWas crucified\nin agony,\nFor you, for me.\n\n2.\nNo parent's love so great\nAnd angels can't conceive\nHow sinners can be saved,\nIf they will but believe.\n\n(Refrain)\nYes, God's Son died,\nWas crucified\nin agony,\nFor you, for me.\n\n3.\nDestroyed is Satan's pow'r;\nTo lost men life is giv'n.\nRelaxed and free at home\nFor e'er to live in heav'n.\n\n(Refrain)\nYes, God's Son died,\nWas crucified\nin agony,\nFor you, for me.\n\n(Amen)",
+  "lyrics": "1.\nPraise ye the Saviour's grace;\nNo words can be enough;\nGive thanks as fervently,\nAs fi'ry flames rise up.\n\n(Refrain)\nYes, God's Son died,\nWas crucified\nin agony,\nFor you, for me.\n\n2.\nNo parent's love so great\nAnd angels can't conceive\nHow sinners can be saved,\nIf they will but believe.\n\n(Refrain)\nYes, God's Son died,\nWas crucified\nin agony,\nFor you, for me.\n\n3.\nDestroyed is Satan's pow'r;\nTo lost men life is giv'n.\nRelaxed and free at home\nFore'er to live in heav'n.\n\n(Refrain)\nYes, God's Son died,\nWas crucified\nin agony,\nFor you, for me.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 7.0351243019104,
-    "timestamp": "2025-10-30T17:05:23.270496",
+    "filename": "046.png",
     "image_path": "merge/046.png",
-    "filename": "046.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 7.0351243019104,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:05:23.270496"
   }
 }

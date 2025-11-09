@@ -7,15 +7,15 @@
   "theme": "Adoration and praise > The Son",
   "lyrics_author": "Yu-ming Jia 1879-1964\ntr. Donald Snow 1995",
   "music_author": "William H. Doane 1870",
-  "lyrics": "1.\nMy heart will praise the Lord, lift up His name.\nI'll not forget all His love and His grace.\nFor-give my many sins, heal all my illness.\nMy heart is at peace. You make me young and I fly like an eagle.\nPleased to forgive. God's anger quickly fades, leaving no shadow.\n\n[Refrain]\nSave my life and from death set me free.\nI lift my eyes and my strength is renewed.\nGod's mighty love is high as the heavens.\nTake all my sins from me, far as can be.\n\n2.\nPlace on my lowly head Your crown of love.\nGrant me Your gifts so my heart is at peace.\nYou make me young and I fly like an eagle.\n\n[Refrain]\nSave my life and from death set me free.\nI lift my eyes and my strength is renewed.\nGod's mighty love is high as the heavens.\nTake all my sins from me, far as can be.\n\n3.\nYahwah is righteousness, He rights our wrongs.\nHe's filled with love and is pleased to forgive.\nGod's anger quickly fades, leaving no shadow.\nAngels in heav'n on high, all bow before Him.\n\n[Refrain]\nSave my life and from death set me free.\nI lift my eyes and my strength is renewed.\nGod's mighty love is high as the heavens.\nTake all my sins from me, far as can be.\n\n4.\nGod blesses us so much, how can we thank Him?\nLift up the cup and give praise for His grace.\nHe pities us like a father His young,\nMay the creator's name always be praised.\n\n[Refrain]\nSave my life and from death set me free.\nI lift my eyes and my strength is renewed.\nGod's mighty love is high as the heavens.\nTake all my sins from me, far as can be.\n\n(Amen)",
+  "lyrics": "1.\nMy heart will praise the Lord,\nlift up His name.\nI'll not forget \nall His love and His grace.\nForgive my many sins, \nheal all my illness.\nSave my life\nand from death set me free\n\n[Refrain]\nGod's mighty love is high,\nhigh as the heavens.\nTake all my sins from me, \nfar as can be.\n\n2.\nPlace on my lowly head \nYour crown of love.\nGrant me Your gifts \nso my heart is at peace.\nYou make me young and I \nfly like an eagle.\nI lift my eyes and my strength is renewed.\n\n[Refrain]\nGod's mighty love is high,\nhigh as the heavens.\nTake all my sins from me, \nfar as can be.\n\n3.\nYahwah is righteousness, \nHe rights our wrongs.\nHe's filled with love \nand is pleased to forgive.\nGod's anger quickly fades, \nleaving no shadow.\nHe pities us\nlike a father His young,\n\n[Refrain]\nGod's mighty love is high,\nhigh as the heavens.\nTake all my sins from me, \nfar as can be.\n\n4.\nGod blesses us so much, \nhow can we thank Him?\nLift up the cup \nand give praise for His grace.\nAngels in heav'n on high,\nall bow before Him.\nMay the crea-\ntor's name always be praised.\n\n[Refrain]\nGod's mighty love is high,\nhigh as the heavens.\nTake all my sins from me, \nfar as can be.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 4.754945755004883,
-    "timestamp": "2025-10-30T17:06:21.010569",
+    "filename": "055.png",
     "image_path": "merge/055.png",
-    "filename": "055.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 4.754945755004883,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:06:21.010569"
   }
 }

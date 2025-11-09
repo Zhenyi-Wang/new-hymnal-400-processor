@@ -10,12 +10,12 @@
   "lyrics": "1.\nThou art the Way: to Thee alone\nFrom sin and death we flee;\nAnd he who would the Father seek\nMust seek Him Lord, by Thee.\n\n2.\nThou art the Truth: Thy word alone\nTrue wisdom can impart;\nThou only canst inform the mind\nAnd purify the heart.\n\n3.\nThou art the Life: the rending tomb\nProclaims Thy conq'ring arm,\nAnd those who put their trust in Thee\nNor death nor hell shall harm.\n\n4.\nThou art the Way, the Truth, the Life:\nGrant us that Way to know,\nThat Truth to keep, that Life to win,\nWhose joys eternal flow.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.623986482620239,
-    "timestamp": "2025-10-30T17:05:35.870451",
+    "filename": "048.png",
     "image_path": "merge/048.png",
-    "filename": "048.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.623986482620239,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:05:35.870451"
   }
 }

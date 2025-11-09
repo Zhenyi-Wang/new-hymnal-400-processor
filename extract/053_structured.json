@@ -7,15 +7,15 @@
   "theme": "Adoration and praise > The Son",
   "lyrics_author": "Elisha A. Hoffman 1891",
   "music_author": "Elisha A. Hoffman 1891",
-  "lyrics": "1.\nChrist has for sin atonement made,\nWhat a wonderful Saviour!\nI am redeemed, the price is paid;\nWhat a wonderful Saviour!\n\n(Refrain)\nWhat a wonderful Saviour is Jesus, my Jesus!\nWhat a wonderful Saviour is Jesus, my Lord!\n\n2.\nI praise Him for the cleansing blood,\nWhat a wonderful Saviour!\nThat reconciled my soul to God;\nWhat a wonderful Saviour!\n\n(Refrain)\nWhat a wonderful Saviour is Jesus, my Jesus!\nWhat a wonderful Saviour is Jesus, my Lord!\n\n3.\nHe cleansed my heart from all its sin,\nWhat a wonderful Saviour!\nAnd now He reigns and rules therein;\nWhat a wonderful Saviour!\n\n(Refrain)\nWhat a wonderful Saviour is Jesus, my Jesus!\nWhat a wonderful Saviour is Jesus, my Lord!\n\n4.\nHe gives me overcoming pow'r,\nWhat a wonderful Saviour!\nAnd triumph in each trying hour;\nWhat a wonderful Saviour!\n\n(Refrain)\nWhat a wonderful Saviour is Jesus, my Jesus!\nWhat a wonderful Saviour is Jesus, my Lord!\n\n(Amen)",
+  "lyrics": "1.\nChrist has for sin atonement made,\nWhat a wonderful Saviour!\nI am redeemed, the price is paid;\nWhat a wonderful Saviour!\n\n(Refrain)\nWhat a wonderful Saviour \nis Jesus, my Jesus!\nWhat a wonderful Saviour \nis Jesus, my Lord!\n\n2.\nI praise Him for the cleansing blood,\nWhat a wonderful Saviour!\nThat reconciled my soul to God;\nWhat a wonderful Saviour!\n\n(Refrain)\nWhat a wonderful Saviour \nis Jesus, my Jesus!\nWhat a wonderful Saviour \nis Jesus, my Lord!\n\n3.\nHe cleansed my heart from all its sin,\nWhat a wonderful Saviour!\nAnd now He reigns and rules therein;\nWhat a wonderful Saviour!\n\n(Refrain)\nWhat a wonderful Saviour \nis Jesus, my Jesus!\nWhat a wonderful Saviour \nis Jesus, my Lord!\n\n4.\nHe gives me overcoming pow'r,\nWhat a wonderful Saviour!\nAnd triumph in each trying hour;\nWhat a wonderful Saviour!\n\n(Refrain)\nWhat a wonderful Saviour \nis Jesus, my Jesus!\nWhat a wonderful Saviour \nis Jesus, my Lord!\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.573450803756714,
-    "timestamp": "2025-10-30T17:06:09.607255",
+    "filename": "053.png",
     "image_path": "merge/053.png",
-    "filename": "053.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.573450803756714,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:06:09.607255"
   }
 }
