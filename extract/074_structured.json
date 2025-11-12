@@ -7,15 +7,15 @@
   "theme": "Jesus the Saviour > His Birth",
   "lyrics_author": "Charles Wesley 1739",
   "music_author": "Felix Mendelssohn 1840\narr. William Hayman Cummings 1855",
-  "lyrics": "1.\nHark! the herald angels sing,\n\"Glory to the newborn King:\npeace on earth, and mercy mild,\nGod and sinners reconciled!\"\nJoyful, all ye nations, rise,\njoin the triumph of the skies;\nwith th'angelic host proclaim,\n\"Christ is born in Bethlehem!\"\n\n[Refrain]\nHark! the herald angels sing,\n\"Glory to the newborn King!\"\n\n2.\nChrist, by highest heaven adored,\nChrist, the everlasting Lord,\nlate in time behold him come,\noffspring of the Virgin's womb:\nveiled in flesh the Godhead see;\nhail th'incarnate Deity,\npleased as man with men to dwell,\nJesus, our Emmanuel.\n\n[Refrain]\nHark! the herald angels sing,\n\"Glory to the newborn King!\"\n\n3.\nHail the heaven-born Prince of Peace!\nHail the Sun of Righteousness!\nLight and life to all he brings,\nrisen with healing in his wings.\nMild he lays his glory by,\nborn that man no more may die,\nborn to raise the sons of earth,\nborn to give them second birth.\n\n[Refrain]\nHark! the herald angels sing,\n\"Glory to the newborn King!\"\n\n(Amen)",
+  "lyrics": "1.\nHark! the herald angels sing,\n\"Glory to the newborn King:\npeace on earth, and mercy mild,\nGod and sinners reconciled!\"\nJoyful, all ye nations, rise,\njoin the triumph of the skies;\nwith th'angelic host proclaim,\n\"Christ is born in Bethlehem!\"\n\n[Refrain]\nHark! the herald angels sing,\n\"Glory to the newborn King!\"\n\n2.\nChrist, by highest heav'n adored,\nChrist, the everlasting Lord,\nlate in time behold him come,\noffspring of the Virgin's womb:\nveiled in flesh the Godhead see;\nhail th'incarnate Deity,\npleased as man with men to dwell,\nJesus, our Emmanuel.\n\n[Refrain]\nHark! the herald angels sing,\n\"Glory to the newborn King!\"\n\n3.\nHail the heav'n-born Prince of Peace!\nHail the Sun of Righteousness!\nLight and life to all he brings,\nris'n with healing in his wings.\nMild he lays his glory by,\nborn that man no more may die,\nborn to raise the sons of earth,\nborn to give them second birth.\n\n[Refrain]\nHark! the herald angels sing,\n\"Glory to the newborn King!\"\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 7.732785940170288,
-    "timestamp": "2025-10-30T17:08:28.248803",
+    "filename": "074.png",
     "image_path": "merge/074.png",
-    "filename": "074.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 7.732785940170288,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:08:28.248803"
   }
 }
