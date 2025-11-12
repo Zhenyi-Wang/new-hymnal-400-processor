@@ -7,15 +7,15 @@
   "theme": "Adoration and praise > The Holy Spirit",
   "lyrics_author": "Thomas Toke Lynch 1855",
   "music_author": "Haye Blackith 1893",
-  "lyrics": "1.\nGracious Spirit, dwell with me!\nI myself would gracious be,\nAnd with words that help and heal\nWould Thy life in mine reveal;\nAnd with actions bold and meek\nWould for Christ, my Saviour, speak.\n\n2.\nTruthful Spirit, dwell with me!\nI myself would truthful be,\nAnd with wisdom kind and clear\nLet Thy life in mine appear;\nAnd with actions brotherly\nSpeak my Lord's sincerity.\n\n3.\nMighty Spirit, dwell with me!\nI myself would mighty be,\nMighty so as to prevail\nWhere unaided man must fail;\nAnd with actions mighty hope\nPressing on and bearing up.\n\n4.\nHoly Spirit, dwell with me!\nI myself would holy be,\nSeparate from sin, I would\nChoose and cherish all things good,\nAnd whatever I can be\nGive to Him who gave me Thee.\n\n(Amen)",
+  "lyrics": "1.\nGracious Spirit, dwell with me!\nI myself would gracious be,\nAnd with words that help and heal\nWould Thy life in mine reveal;\nAnd with actions bold and meek\nWould for Christ, my Saviour, speak.\n\n2.\nTruthful Spirit, dwell with me!\nI myself would truthful be,\nAnd with wisdom kind and clear\nLet Thy life in mine appear;\nAnd with actions brotherly\nSpeak my Lord's sincerity.\n\n3.\nMighty Spirit, dwell with me!\nI myself would mighty be,\nMighty so as to prevail\nWhere unaided man must fail;\nEver by a mighty hope\nPressing on and bearing up.\n\n4.\nHoly Spirit, dwell with me!\nI myself would holy be,\nSeparate from sin, I would\nChoose and cherish all things good,\nAnd whatever I can be\nGive to Him who gave me Thee.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 7.25740122795105,
-    "timestamp": "2025-10-30T17:06:34.636603",
+    "filename": "057.png",
     "image_path": "merge/057.png",
-    "filename": "057.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 7.25740122795105,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:06:34.636603"
   }
 }

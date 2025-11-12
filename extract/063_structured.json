@@ -7,15 +7,15 @@
   "theme": "Adoration and praise > The Holy Spirit",
   "lyrics_author": "C. H. Morris",
   "music_author": "C. H. Morris",
-  "lyrics": "1.\n\"I will pray the Father,\" Jesus said,\n\"He will send the Spirit in My stead.\"\nAnswered is His condescending pray'r:\nchosen dwelling place, wondrous temples of the Holy Ghost,\nHe has come the promised Comforter.\nCleansed and saved to the uttermost.\nReign in pow'r within and reign alone.\n\n[Refrain]\nHe has come, to abide;\nHe has come to abide;\nThe Comforter has come to abide;\nBid Him welcome today, every door open wide,\nFor the Comforter has come to abide.\n\n2.\nHe in love and never failing grace,\nMakes the heart His chosen dwelling place,\nWondrous temples of the Holy Ghost,\nHe has come the promised Comforter.\nCleansed and saved to the uttermost.\nReign in pow'r within and reign alone.\n\n[Refrain]\nHe has come, to abide;\nHe has come to abide;\nThe Comforter has come to abide;\nBid Him welcome today, every door open wide,\nFor the Comforter has come to abide.\n\n3.\nVery God in truth I know Thou art,\nHoly Spirit come and fill my heart;\nCleanse the temple, idols all dethrone,\nHe has come the promised Comforter.\nCleansed and saved to the uttermost.\nReign in pow'r within and reign alone.\n\n[Refrain]\nHe has come, to abide;\nHe has come to abide;\nThe Comforter has come to abide;\nBid Him welcome today, every door open wide,\nFor the Comforter has come to abide.\n\n(Amen)",
+  "lyrics": "1.\n\"I will pray the Father,\" Jesus said,\n\"He will send the Spirit in My stead.\"\nAnswered is His condescending pray'r:\nHe has come the promised Comforter.\n\n[Refrain]\nHe has come, He has come;\nThe Comforter has come to abide;\nBid Him welcome today, ev'ry door open wide,\nFor the Comforter has come to abide.\n\n2.\nHe in love and never failing grace,\nMakes the heart His chosen dwelling place,\nWondrous temples of the Holy Ghost,\nCleansed and saved to the uttermost.\n\n[Refrain]\nHe has come, He has come;\nThe Comforter has come to abide;\nBid Him welcome today, ev'ry door open wide,\nFor the Comforter has come to abide.\n\n3.\nVery God in truth I know Thou art,\nHoly Spirit come and fill my heart;\nCleanse the temple, idols all dethrone,\nReign in pow'r within and reign alone.\n\n[Refrain]\nHe has come, He has come;\nThe Comforter has come to abide;\nBid Him welcome today, ev'ry door open wide,\nFor the Comforter has come to abide.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 5.931660413742065,
-    "timestamp": "2025-10-30T17:07:13.620628",
+    "filename": "063.png",
     "image_path": "merge/063.png",
-    "filename": "063.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 5.931660413742065,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:07:13.620628"
   }
 }

@@ -7,15 +7,15 @@
   "theme": "Adoration and praise > The Holy Spirit",
   "lyrics_author": "Elwood R. Stokes 1815-1895",
   "music_author": "John R. Sweney 1837-1899",
-  "lyrics": "1.\nHover o'er me, Holy Spirit,\nBathe my trembling heart and brow;\nThou canst fill me, gracious Spirit,\nThough I cannot tell Thee how;\nFill me with Thy hallowed presence,\nCome, O come and fill me now.\n\n[Refrain]\nFill me now, fill me now,\nJesus, come and fill me now;\nFill me with Thy hallowed presence,\nCome, O come and fill me now.\n\n2.\nBut I need Thee, greatly need Thee,\nCome, O come and fill me now.\nBlest, divine, eternal Spirit,\nFill with pow'r, and fill me now.\nFill me with Thy hallowed presence,\nCome, O come and fill me now.\n\n[Refrain]\nFill me now, fill me now,\nJesus, come and fill me now;\nFill me with Thy hallowed presence,\nCome, O come and fill me now.\n\n3.\nI am weak-ness, full of weakness,\nAt Thy sacred feet I bow;\nThou art comforting and saving,\nThou art sweetly filling now.\nFill me with Thy hallowed presence,\nCome, O come and fill me now.\n\n[Refrain]\nFill me now, fill me now,\nJesus, come and fill me now;\nFill me with Thy hallowed presence,\nCome, O come and fill me now.\n\n4.\nCleanse and comfort, bless and save me,\nBathe, O bathe my heart and brow;\nThou art comforting and saving,\nThou art sweetly filling now.\nFill me with Thy hallowed presence,\nCome, O come and fill me now.\n\n[Refrain]\nFill me now, fill me now,\nJesus, come and fill me now;\nFill me with Thy hallowed presence,\nCome, O come and fill me now.\n\n(Amen)",
+  "lyrics": "1.\nHover o'er me, Holy Spirit,\nBathe my trembling heart and brow;\nFill me with Thy hallow'd presence,\nCome, O come and fill me now.\n\n[Refrain]\nFill me now, fill me now,\nJesus, come and fill me now;\nFill me with Thy hallow'd presence,\nCome, O come and fill me now.\n\n2.\nWhout canst fill me, gracious Sprit,\nThough I cannot tell The how;\nBut I need Thee, greatly need Thee,\nCome, O come and fill me now.\n\n[Refrain]\nFill me now, fill me now,\nJesus, come and fill me now;\nFill me with Thy hallow'd presence,\nCome, O come and fill me now.\n\n3.\nI am weak-ness, full of weakness,\nAt Thy sacred feet I bow;\nBlest, divine, eternal Spirit,\nFill with pow'r, and fill me now.\n\n[Refrain]\nFill me now, fill me now,\nJesus, come and fill me now;\nFill me with Thy hallow'd presence,\nCome, O come and fill me now.\n\n4.\nCleanse and comfort, bless and save me,\nBathe, O bathe my heart and brow;\nThou art comforting and saving,\nThou art sweetly filling now.\n\n[Refrain]\nFill me now, fill me now,\nJesus, come and fill me now;\nFill me with Thy hallow'd presence,\nCome, O come and fill me now.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 5.6022868156433105,
-    "timestamp": "2025-10-30T17:07:26.038884",
+    "filename": "065.png",
     "image_path": "merge/065.png",
-    "filename": "065.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 5.6022868156433105,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:07:26.038884"
   }
 }

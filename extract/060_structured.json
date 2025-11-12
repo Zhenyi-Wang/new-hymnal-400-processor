@@ -7,15 +7,15 @@
   "theme": "Adoration and praise > The Holy Spirit",
   "lyrics_author": "Simon Browne 1720\nfrom the Bristol Collection 1769",
   "music_author": "John E. Gould 1822-1875",
-  "lyrics": "1.\nCome, gracious Spirit, heavenly Dove,\nWith light and comfort from above;\nBe Thou our Guardian, Thou our Guide,\nO'er every thought and step preside.\n\n2.\nTo us the light of truth display,\nAnd make us know and choose Thy way;\nPlant holy fear in every heart,\nThat we from God may ne'er depart.\n\n3.\nLead us to holiness, the road\nWhich we must take to dwell with God;\nLead us to Christ, the living way,\nNor let us from His pastures stray.\n\n4.\nLead us to God, our final rest,\nTo be with Him for ever blest;\nLead us to heaven, its bliss to share,\nFullness of joy for ever there.\n\n(Amen)",
+  "lyrics": "1.\nCome, gracious Spirit, heav'nly Dove,\nWith light and comfort from above;\nBe Thou our Guardian, Thou our Guide,\nO'er ev'ry thought and step preside.\n\n2.\nTo us the light of truth display,\nAnd make us know and choose Thy way;\nPlant holy fear in ev'ry heart,\nThat we from God may ne'er depart.\n\n3.\nLead us to holiness, the road\nWhich we must take to dwell with God;\nLead us to Christ, the living way,\nNor let us from His pastures stray.\n\n4.\nLead us to God, our final rest,\nTo be with Him for ever blest;\nLead us to heav'n, its bliss to share,\nFullness of joy forever there.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 5.030696868896484,
-    "timestamp": "2025-10-30T17:06:54.907871",
+    "filename": "060.png",
     "image_path": "merge/060.png",
-    "filename": "060.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 5.030696868896484,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:06:54.907871"
   }
 }

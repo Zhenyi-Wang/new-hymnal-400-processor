@@ -10,12 +10,12 @@
   "lyrics": "1.\nThirsty men don't need to sigh again,\nFor our Lord has done a new thing.\nIn the desert living waters spring,\nGod has achieved a new thing.\n\n[Refrain]\nHallelujah! Spirit of God,\nLike rivers in deserts o'erflow.\n'Tis the new thing done by the Lord,\nAll who thirst, come, drink and live.\n\n2.\nDesert blossoms fragrant and fair,\nFor the Lord has done this new thing.\nMountains changed in beauty like Carmel,\nOnly God does this new thing.\n\n[Refrain]\nHallelujah! Spirit of God,\nLike rivers in deserts o'erflow.\n'Tis the new thing done by the Lord,\nAll who thirst, come, drink and live.\n\n3.\nStreams of love now from my heart do flow,\nBecause God has done this new thing.\nMiracle of life now I can know,\nSince my Lord did such new thing.\n\n[Refrain]\nHallelujah! Spirit of God,\nLike rivers in deserts o'erflow.\n'Tis the new thing done by the Lord,\nAll who thirst, come, drink and live.\n\n4.\nLo, the Lord in deserts far and near\nHas already done a new thing.\nBe all people ev'rywhere,\nLetting God achieve new thing.\n\n[Refrain]\nHallelujah! Spirit of God,\nLike rivers in deserts o'erflow.\n'Tis the new thing done by the Lord,\nAll who thirst, come, drink and live.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.81480860710144,
-    "timestamp": "2025-10-30T17:07:20.435961",
+    "filename": "064.png",
     "image_path": "merge/064.png",
-    "filename": "064.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.81480860710144,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:07:20.435961"
   }
 }
