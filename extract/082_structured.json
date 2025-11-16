@@ -10,12 +10,12 @@
   "lyrics": "1.\nAngels we have heard on high\nSweetly singing o'er the plains,\nAnd the mountains in reply\nEcho back their joyous strains.\n\n[Refrain]\nGloria in excelsis Deo,\nGloria in excelsis Deo!\n\n2.\nShepherds why this jubilee?\nWhy your joyous strains prolong?\nWhat the gladsome tidings be,\nWhich inspire your heav'nly song?\n\n[Refrain]\nGloria in excelsis Deo,\nGloria in excelsis Deo!\n\n3.\nCome to Bethlehem and see\nHim whose birth the angels sing;\nCome, adore on bended knee\nChrist, the Lord, the newborn King.\n\n[Refrain]\nGloria in excelsis Deo,\nGloria in excelsis Deo!\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 3.6753642559051514,
-    "timestamp": "2025-10-30T17:09:20.669480",
+    "filename": "082.png",
     "image_path": "merge/082.png",
-    "filename": "082.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 3.6753642559051514,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:09:20.669480"
   }
 }

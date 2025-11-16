@@ -7,15 +7,15 @@
   "theme": "Jesus the Saviour > His Birth",
   "lyrics_author": "Phillips Brooks 1868",
   "music_author": "Lewis H. Redner 1868",
-  "lyrics": "1.\nO little town of Bethlehem,\nHow still we see thee lie!\nAbove thy deep and dreamless sleep\nThe silent stars go by;\nYet in thy dark streets shineth\nThe everlasting Light;\nThe hopes and fears of all the years\nAre met in thee tonight.\n\n2.\nFor Christ is born of Mary,\nAnd gathered all above,\nWhile mortals sleep, the angels keep\nTheir watch of wondering love.\nO morning stars, together,\nProclaim the holy birth,\nAnd praises sing to God the King,\nAnd peace to men on earth!\n\n3.\nHow silently, how silently,\nThe wondrous gift is giv'n!\nSo God imparts to human hearts\nThe blessings of His heav'n.\nNo ear may hear His coming,\nBut in this world of sin,\nWhere meek souls will receive Him, still\nThe dear Christ enters in.\n\n4.\nO holy Child of Bethlehem!\nDescend to us, we pray;\nCast out our sin, and enter in,\nBe born in us today!\nWe hear the Christmas angels\nThe great glad tidings tell;\nO come to us, abide with us,\nOur God Emmanuel!\n\n(Amen)",
+  "lyrics": "1.\nO little town of Bethlehem,\nHow still we see thee lie!\nAbove thy deep and dreamless sleep\nThe silent stars go by;\nYet in thy dark streets shineth\nThe everlasting Light;\nThe hopes and fears of all the years\nAre met in thee tonight.\n\n2.\nFor Christ is born of Mary,\nAnd gathered all above,\nWhile mortals sleep, the angels keep\nTheir watch of wond'ring love.\nO morning stars, together,\nProclaim the holy birth,\nAnd praises sing to God the King,\nAnd peace to men on earth!\n\n3.\nHow silently, how silently,\nThe wondrous gift is giv'n!\nSo God imparts to human hearts\nThe blessings of His heav'n.\nNo ear may hear His coming,\nBut in this world of sin,\nWhere meek souls will receive Him, still\nThe dear Christ enters in.\n\n4.\nO holy Child of Bethlehem!\nDescend to us, we pray;\nCast out our sin, and enter in,\nBe born in us today!\nWe hear the Christmas angels\nThe great glad tidings tell;\nO come to us, abide with us,\nOur God Emmanuel!\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 4.6541478633880615,
-    "timestamp": "2025-10-30T17:08:44.534999",
+    "filename": "077.png",
     "image_path": "merge/077.png",
-    "filename": "077.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 4.6541478633880615,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:08:44.534999"
   }
 }
