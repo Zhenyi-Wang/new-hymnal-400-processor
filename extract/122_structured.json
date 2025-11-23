@@ -7,15 +7,15 @@
   "theme": "Church life > Church, Fellowship",
   "lyrics_author": "Samuel J. Stone 1866",
   "music_author": "Samuel S. Wesley 1864",
-  "lyrics": "1.\nThe Church's one foundation\nIs Jesus Christ her Lord.\nShe is His new creation\nBy water and the Word;\nFrom heaven He came and sought her\nTo be His holy bride,\nWith His own blood He bought her,\nAnd for her life He died.\n\n2.\nElect from every nation,\nYet one o'er all the earth,\nHer charter of salvation,\nOne Lord, one faith, one birth;\nOne holy name she blesses,\nPartakes one holy food,\nAnd to one hope she presses,\nWith every grace endued.\n\n3.\n'Mid toil and tribulation,\nAnd tumult of her war,\nShe waits the consummation\nOf peace for evermore;\nTill with the vision glorious,\nHer longing eyes are blest,\nAnd the great Church victorious\nShall be the Church at rest.\n\n4.\nYet she on earth hath union\nWith God, the Three in One,\nAnd mystic sweet communion\nWith those whose rest is won.\nO happy ones and holy!\nLord, give us grace that we\nLike them, the meek and lowly,\nOn high may dwell with Thee.\n\n(Amen)",
+  "lyrics": "1.\nThe Church's one foundation\nIs Jesus Christ her Lord.\nShe is His new creation\nBy water and the Word;\nFrom heav'n He came and sought her\nTo be His holy bride,\nWith His own blood He bought her,\nAnd for her life He died.\n\n2.\nElect from ev'ry nation,\nYet one o'er all the earth,\nHer charter of salvation,\nOne Lord, one faith, one birth;\nOne holy name she blesses,\nPartakes one holy food,\nAnd to one hope she presses,\nWith ev'ry grace endued.\n\n3.\n'Mid toil and tribulation,\nAnd tumult of her war,\nShe waits the consummation\nOf peace for evermore;\nTill with the vision glorious,\nHer longing eyes are blest,\nAnd the great Church victorious\nShall be the Church at rest.\n\n4.\nYet she on earth hath union\nWith God, the Three in One,\nAnd mystic sweet communion\nWith those whose rest is won.\nO happy ones and holy!\nLord, give us grace that we\nLike them, the meek and lowly,\nOn high may dwell with Thee.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 5.62941575050354,
-    "timestamp": "2025-10-30T17:13:35.937994",
+    "filename": "122.png",
     "image_path": "merge/122.png",
-    "filename": "122.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 5.62941575050354,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:13:35.937994"
   }
 }

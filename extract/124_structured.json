@@ -7,15 +7,15 @@
   "theme": "Church life > Church, Fellowship",
   "lyrics_author": "Xue-han Hu 1982\ntr. Ivy Balchin 1996",
   "music_author": "Qing-liu Zeng 1982",
-  "lyrics": "1.\nChurch of China self-govern'd now,\nPure and glorious\nwithout blemish,\nMust in all things follow God's will;\nTemple of our Lord like a strong rock.\n\n2.\nChurch of China self-reliant now,\nFollowing glorious\nsaints examples,\nDedication all for His use,\nHis abundant grace transcends all thought.\n\n3.\nChurch of China strives for self-hood,\nFor a gospel\npure and whole,\nFor a spirit witnessing His Words,\nFor a great love covering the earth.\n\n4.\nThe Church is set guided by Him,\nPeacefully living\nunder His laws;\nAll join'd as one body in Christ,\nPraise to Father, Son, Holy Spirit.\n\n(Amen)",
+  "lyrics": "1.\nChurch of China self-govern'd now,\nPure and glorious without blemish,\nMust in all things follow God's will;\nTemple of our Lord like a strong rock.\n\n2.\nChurch of China self-reliant now,\nFollowing glorious saints examples,\nDedication all for His use,\nHis abundant grace transcends all thought.\n\n3.\nChurch of China strives for selfhood,\nFor a gospel pure and whole,\nFor a spirit witnessing His Words,\nFor a great love cov'ring the earth.\n\n4.\nThe Church is set guided by Him,\nPeacefully living under His laws;\nAll join'd as one body in Christ,\nPraise to Father, Son, Holy Spirit.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.269045114517212,
-    "timestamp": "2025-10-30T17:13:46.654686",
+    "filename": "124.png",
     "image_path": "merge/124.png",
-    "filename": "124.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.269045114517212,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:13:46.654686"
   }
 }

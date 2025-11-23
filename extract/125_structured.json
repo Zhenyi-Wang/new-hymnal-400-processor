@@ -7,15 +7,15 @@
   "theme": "Church life > Church, Fellowship",
   "lyrics_author": "Wen-hao Cai 1982\ntr. Wendell P. Karsen 1995\nalt. Ivy Balchin and W.H. Wong 1995",
   "music_author": "Lü-fu Yang 1982",
-  "lyrics": "1.\nI love Christ's Church, God's own house,\nHoly place that He has made.\nHeart and soul I worship there,\nAnd I leave with sin for giv'n.\n\n[Refrain]\nChrist's Church is my rock,\nHow I love His Church,\nPromote \"three-self\"* by God's grace,\nIn God's spirit unity.\n\n2.\nI love Christ's Church, God's own folk,\nHeavenly Father gives them strength.\nBrothers, sisters share your love,\nWork together, serve the Lord.\n\n[Refrain]\nChrist's Church is my rock,\nHow I love His Church,\nPromote \"three-self\"* by God's grace,\nIn God's spirit unity.\n\n3.\nI love Christ's Church, God's own flesh,\nOne Lord, one faith and one birth.\nFlowing through in life of Christ,\nJoined together in Christ's love.\n\n[Refrain]\nChrist's Church is my rock,\nHow I love His Church,\nPromote \"three-self\"* by God's grace,\nIn God's spirit unity.\n\n4.\nI love Christ's Church, God's own bride,\nDressed as waiting for her Lord.\nWait for Him with joy and hope,\nWelcome and abide in Him.\n\n[Refrain]\nChrist's Church is my rock,\nHow I love His Church,\nPromote \"three-self\"* by God's grace,\nIn God's spirit unity.\n\n5.\nI love Christ's Church, God's own lamp,\nCast in pure gold strong and firm.\nEveryone shines bright for Him,\nSends the light that hearts may beam.\n\n[Refrain]\nChrist's Church is my rock,\nHow I love His Church,\nPromote \"three-self\"* by God's grace,\nIn God's spirit unity.\n\n(Amen)",
+  "lyrics": "1.\nI love Christ's Church, God's own house,\nHoly place that He has made.\nHeart and soul I worship there,\nAnd I leave with sin forgiv'n.\n\n[Refrain]\nChrist's Church is my rock,\nHow I love His Church,\nPromote \"three-self\"* by God's grace,\nIn God's spirit unity.\n\n2.\nI love Christ's Church, God's own folk,\nHeav'nly Father gives them strength.\nBrothers, sisters share your love,\nWork together, serve the Lord.\n\n[Refrain]\nChrist's Church is my rock,\nHow I love His Church,\nPromote \"three-self\"* by God's grace,\nIn God's spirit unity.\n\n3.\nI love Christ's Church, God's own flesh,\nOne Lord, one faith and one birth.\nFlowing through in life of Christ,\nJoined together in Christ's love.\n\n[Refrain]\nChrist's Church is my rock,\nHow I love His Church,\nPromote \"three-self\"* by God's grace,\nIn God's spirit unity.\n\n4.\nI love Christ's Church, God's own bride,\nDressed as waiting for her Lord.\nWait for Him with joy and hope,\nWelcome and abide in Him.\n\n[Refrain]\nChrist's Church is my rock,\nHow I love His Church,\nPromote \"three-self\"* by God's grace,\nIn God's spirit unity.\n\n5.\nI love Christ's Church, God's own lamp,\nCast in pure gold strong and firm.\nEv'ryone shines bright for Him,\nSends the light that hearts may beam.\n\n[Refrain]\nChrist's Church is my rock,\nHow I love His Church,\nPromote \"three-self\"* by God's grace,\nIn God's spirit unity.\n\n(Amen)\n\n* Three-self means self-governing, support and propagation.",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 8.226662635803223,
-    "timestamp": "2025-10-30T17:13:54.881710",
+    "filename": "125.png",
     "image_path": "merge/125.png",
-    "filename": "125.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 8.226662635803223,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:13:54.881710"
   }
 }
