@@ -7,15 +7,15 @@
   "theme": "Church life > Church, Fellowship",
   "lyrics_author": "Yu-ming Jia 1879-1964\ntr. Feng Guo and Ida Bennett Lusk 1995 (alt.)",
   "music_author": "Anonymous",
-  "lyrics": "1.\nBrothers, sisters we are called by God To\nlive in love each day; In Him we walk, in\nare God's own people; Live in the vine, all\nfound friendship in peace; When hardships come, we\nregardless time or space; We're bless'd on earth just\n\n[Refrain]\nIn Him we talk, In Him one body we,\nhearts are one, In God's own family.\nJoy flows from heart to heart, God's\nwind does blow, God's rain does\nflow, With all things in His control, His\ngrace shall ever show.\n\n2.\nOne God, one faith, one baptism, We\nare God's own people; Live in the vine, all\n\n[Refrain]\nIn Him we talk, In Him one body we,\nhearts are one, In God's own family.\nJoy flows from heart to heart, God's\nwind does blow, God's rain does\nflow, With all things in His control, His\ngrace shall ever show.\n\n3.\nHow good to dwell in unity, Pro-\nfound friendship in peace; When hardships come, we\n\n[Refrain]\nIn Him we talk, In Him one body we,\nhearts are one, In God's own family.\nJoy flows from heart to heart, God's\nwind does blow, God's rain does\nflow, With all things in His control, His\ngrace shall ever show.\n\n4.\nWe come to meet in Christ, the Lord, Our\nregardless time or space; We're bless'd on earth just\n\n[Refrain]\nIn Him we talk, In Him one body we,\nhearts are one, In God's own family.\nJoy flows from heart to heart, God's\nwind does blow, God's rain does\nflow, With all things in His control, His\ngrace shall ever show.\n\n5.\nIn Him we meet, ne'er will we part, Re-\nas in heav'n, Thank God for His boundless grace.\n\n[Refrain]\nIn Him we talk, In Him one body we,\nhearts are one, In God's own family.\nJoy flows from heart to heart, God's\nwind does blow, God's rain does\nflow, With all things in His control, His\ngrace shall ever show.\n\n(Amen)",
+  "lyrics": "1.\nBrothers, sisters we are called by God \nTo live in love each day; \nIn Him we walk, in Him we talk,\nIn Him one body we.\n\n[Refrain]\nGod's wind does blow, \nGod's rain does flow, \nWith all things in His control, \nHis grace shall ever show.\n\n2.\nOne God, one faith, one baptism, \nWe are God's own people; \nLive in the vine, all hearts are one,\nIn God's own family.\n\n[Refrain]\nGod's wind does blow, \nGod's rain does flow, \nWith all things in His control, \nHis grace shall ever show.\n\n3.\nHow good to dwell in unity, \nProfound friendship in peace; \nWhen hardships come, we share as one,\nJoy flows from heart to heart.\n\n[Refrain]\nGod's wind does blow, \nGod's rain does flow, \nWith all things in His control, \nHis grace shall ever show.\n\n4.\nWe come to meet in Christ, the Lord, \nOur Father blesses all;\nSpirits are fed, all are replete,\nIts taste beyound compare.\n\n[Refrain]\nGod's wind does blow, \nGod's rain does flow, \nWith all things in His control, \nHis grace shall ever show.\n\n5.\nIn Him we meet, ne'er will we part, \nRegardless time or space;\nWe're bless'd on earth just as in heav'n, \nThank God for His boundless grace.\n\n[Refrain]\nGod's wind does blow, \nGod's rain does flow, \nWith all things in His control, \nHis grace shall ever show.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 8.972095727920532,
-    "timestamp": "2025-10-30T17:14:24.890966",
+    "filename": "129.png",
     "image_path": "merge/129.png",
-    "filename": "129.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 8.972095727920532,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:14:24.890966"
   }
 }

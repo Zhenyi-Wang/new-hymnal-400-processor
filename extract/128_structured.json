@@ -7,15 +7,15 @@
   "theme": "Church life > Church, Fellowship",
   "lyrics_author": "Pao-yuan Chu 1933\ntr. Ivy Balchin vv.1, 2, 4 1976, v.3 1995",
   "music_author": "K.C. Wong 1934\nharm. Bliss Wiant 1934",
-  "lyrics": "1.\nOur church now is self-reliant,\nChristian must their strength exert:\nQuickly sound the gospel trumpet,\nCalling men to be alert.\nLet us join hands,\nWill a forceful church become.\nFree from ritual,\nNative church has newer sway.\nCulture rising,\nbe united,\nOur thoughts shall be in accord,\nOne in heart, in strength advancing,\nChristians joined in deed and word.\n\n2.\nSpirit-filled, our church united\nBearing burdens, all as one,\nOvercoming every hindrance,\nWill a forceful church become.\nFree from ritual,\nNative church has newer sway.\nCulture rising,\nbe united,\nOur thoughts shall be in accord,\nOne in heart, in strength advancing,\nChristians joined in deed and word.\n\n3.\nGrandest China with her culture,\nAs the sages, to God pray:\nCountry stable, people's blessing,\nNative church has newer sway.\nCulture rising,\nbe united,\nOur thoughts shall be in accord,\nOne in heart, in strength advancing,\nChristians joined in deed and word.\n\n4.\nMay Christ come to guide His chosen,\nTo achieve we must unite,\nWith one heart cooperating,\nSwiftly act like birds in flight.\nWhen God's own Church\nis established,\nAlleluia shall resound,\nSelf-supporting, propagating,\nAll to Christ for ever bound.\n\n(Amen)",
+  "lyrics": "1.\nOur church now is self-reliant,\nChristian must their strength exert:\nQuickly sound the gospel trumpet,\nCalling men to be alert.\nLet us join hands, be united,\nOur thoughts shall be in accord,\nOne in heart, in strength advancing,\nChristians joined in deed and word.\n\n2.\nSpirit-filled, our church united\nBearing burdens, all as one,\nOvercoming ev'ry hindrance,\nWill a forceful church become.\nFree from ritual, warm in spirit,\nWhere prayer rises, Christ is there,\nFree and equal, peaceful, loving,\nAll earth shall His glory share.\n\n3.\nGrandest China with her culture,\nAs the sages, to God pray:\nCountry stable, people's blessing,\nNative church has newer sway.\nCulture rising, piety reighs,\nStrong faith to the Gospel heeds:\nHelping people, keeping their health\nSo they slight hardships and needs.\n\n4.\nMay Christ come to guide His chosen,\nTo achieve we must unite,\nWith one heart cooperating,\nSwiftly act like birds in flight.\nWhen God's own Church is established,\nAlleluia shall resound,\nSelf-supporting, propagating,\nAll to Christ for ever bound.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.340387344360352,
-    "timestamp": "2025-10-30T17:14:15.918304",
+    "filename": "128.png",
     "image_path": "merge/128.png",
-    "filename": "128.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.340387344360352,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:14:15.918304"
   }
 }

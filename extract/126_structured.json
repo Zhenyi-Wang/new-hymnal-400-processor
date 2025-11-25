@@ -7,15 +7,15 @@
   "theme": "Church life > Church, Fellowship",
   "lyrics_author": "Philip Y. Lee 1955",
   "music_author": "Philip Y. Lee 1955",
-  "lyrics": "1.\nChurches of Christ, unite to face thy challenge,\nFrom several streams, one mighty river flows.\nOne faith one hope, one ever true devotion;\nTo follow Christ where'er His banner goes!\n\n2.\nWe meet today, In fellowship enriching,\nTo share our thoughts, to plan for future days.\nO Christ our Head, we humbly seek Thy guidance,\nThat we may know Thy Truth, Thy Will, Thy Ways.\n\n3.\nO send us forth, In greater sense of mission,\nWith hearts aflamed, by Thy compassioned love.\nTo win the lost, to build Thy church, Thy Kingdom.\nVouchsafe that we may join Thy Church above.\n\n(Amen)",
+  "lyrics": "1.\nChurches of Christ, unite to face thy challenge,\nFrom sev'ral streams, one mighty river flows.\nOne faith one hope, one ever true devotion;\nTo follow Christ where'er His banner goes!\n\n2.\nWe meet today, In fellowship enriching,\nTo share our thoughts, to plan for future days.\nO Christ our Head, we humbly seek Thy guidance,\nThat we may know Thy Truth, Thy Will, Thy Ways.\n\n3.\nO send us forth, In greater sense of mission,\nWith hearts aflamed, by Thy compassioned love.\nTo win the lost, to build Thy church, Thy Kingdom.\nVouchsafe that we may join Thy Church above.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.601877212524414,
-    "timestamp": "2025-10-30T17:14:01.484134",
+    "filename": "126.png",
     "image_path": "merge/126.png",
-    "filename": "126.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.601877212524414,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:14:01.484134"
   }
 }
