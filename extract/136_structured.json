@@ -7,15 +7,15 @@
   "theme": "Church life > Public worship, Meetings",
   "lyrics_author": "Shou-lin Tang 1981\ntr. Ida Bennett Lusk 1994",
   "music_author": "Shou-lin Tang 1936\nharm. Kang-yao Zhou 1981",
-  "lyrics": "1.\nGracious Lord, we meet here, one in Jesus' name:\nWe need grace and mercy, every day the same.\nJust as You have promised to be with us alway.\nThro' Your Spirit's power, we hear what You say.\n\n2.\nLord, we come to worship; yielded may our lives be,\nSo there's no division, we are one in Thee.\nTeach us how to pray, Lord; in Your will become one.\nLord, we pray before You; may Your will be done.\n\n3.\nAs we spread Your good news, bless us, Lord, we now cry.\nFeed us heavenly manna that can satisfy.\nLost sheep still are wandering, groping in their dark plight.\nMay Your Spirit guide them, bring them to Your light.\n\n4.\nChrist, You are Creator, Righteous Lord Who leads us.\nLife and light and courage, You give all who trust.\nLord, Your Word please teach us, lead us to obey You.\nMake each life a blessing, Your will we may do.\n\n(Amen)",
+  "lyrics": "1.\nGracious Lord, we meet here, \none in Jesus' name:\nWe need grace and mercy, \nev‘ry day the same.\nJust as You have promised \nto be with us alway.\nThro' Your Spirit's power, \nwe hear what You say.\nJust as You have promised \nto be with us alway.\nThro' Your Spirit's power, \nwe hear what You say.\n\n2.\nLord, we come to worship; \nyielded may our lives be,\nSo there's no division, \nwe are one in Thee.\nTeach us how to pray, Lord; \nin Your will become one.\nLord, we pray before You; \nmay Your will be done.\nTeach us how to pray, Lord; \nin Your will become one.\nLord, we pray before You; \nmay Your will be done.\n\n3.\nAs we spread Your good news, \nbless us, Lord, we now cry.\nFeed us heav'nly manna \nthat can satisfy.\nLost sheep still are wand'ring, \ngroping in their dark plight.\nMay Your Spirit guide them, \nbring them to Your light.\nLost sheep still are wand'ring, \ngroping in their dark plight.\nMay Your Spirit guide them, \nbring them to Your light.\n\n4.\nChrist, You are Creator, \nRighteous Lord Who leads us.\nLife and light and courage, \nYou give all who trust.\nLord, Your Word please teach us, \nlead us to obey You.\nMake each life a blessing, \nYour will we may do.\nLord, Your Word please teach us, \nlead us to obey You.\nMake each life a blessing, \nYour will we may do.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 8.08238697052002,
-    "timestamp": "2025-10-30T17:15:09.559389",
+    "filename": "136.png",
     "image_path": "merge/136.png",
-    "filename": "136.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 8.08238697052002,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:15:09.559389"
   }
 }

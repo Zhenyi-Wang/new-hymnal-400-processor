@@ -7,15 +7,15 @@
   "theme": "Church life > Public worship, Meetings",
   "lyrics_author": "Isaac Watts 1719",
   "music_author": "John Hatton 1793",
-  "lyrics": "1.\nJesus shall reign where'er the sun\nDoes his successive journeys run;\nHis kingdom spread from shore to shore,\nTill moons shall wax and wane no more.\n\n2.\nTo Him shall endless prayer be made,\nAnd endless praises crown His head;\nHis name like sweet perfume shall rise\nWith every morning sacrifice.\n\n3.\nPeople and realms of every tongue\nDwell on His love with sweetest song,\nAnd infant voices shall proclaim\nTheir early blessings on His name.\n\n4.\nBlessings abound where'er He reigns;\nThe prisoner leaps to loose his chain;\nThe weary find eternal rest,\nAnd all the sons of want are blest.\n\n5.\nLet every creature rise and bring\nHis grateful honours to our King;\nAngels descend with songs again,\nAnd earth repeat the loud amen!\n\n(Amen)",
+  "lyrics": "1.\nJesus shall reign where'er the sun\nDoes his successive journeys run;\nHis kingdom spread from shore to shore,\nTill moons shall wax and wane no more.\n\n2.\nTo Him shall endless prayer be made,\nAnd endless praises crown His head;\nHis name like sweet perfume shall rise\nWith ev'ry morning sacrifice.\n\n3.\nPeople and realms of ev'ry tongue\nDwell on His love with sweetest song,\nAnd infant voices shall proclaim\nTheir early blessings on His name.\n\n4.\nBlessings abound where'er He reigns;\nThe pris'ner leaps to loose his chain;\nThe weary find eternal rest,\nAnd all the sons of want are blest.\n\n5.\nLet every creature rise and bring\nHis grateful honours to our King;\nAngels descend with songs again,\nAnd earth repeat the loud amen!\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.765143632888794,
-    "timestamp": "2025-10-30T17:15:45.479680",
+    "filename": "142.png",
     "image_path": "merge/142.png",
-    "filename": "142.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.765143632888794,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:15:45.479680"
   }
 }

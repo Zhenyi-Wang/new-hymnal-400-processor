@@ -10,12 +10,12 @@
   "lyrics": "1.\nRooster's crow like silver flute,\nStirs us from our dreams awake.\nClouds are dispersed, sun mounts the sky,\nFlooding all the earth with light.\nMountains and streams, flowers delight,\nBirds sweet voices trill their song.\nWaking we rise at dawn to pray,\nTurning pure hearts to God.\n\n2.\nMelodies sweet waft from afar,\nSing the Sabbath Day.\nCalling us all with one accord\nTo the temple of the Lord.\nWorship our God in silent awe,\nBathed in the Spirit's grace.\nOur voices raise, Trinity great,\nSinging Your highest praise.\n\n3.\nOur worship done, hearts and minds blessed,\nHome ward in joy we go.\nOne in the word telling God's grace,\nSetting hearts alight with joy.\nSix days we work giving our all,\nLearning to know and to love.\nBe salt and light where'er we are,\nGive all glory to God's name.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 4.952117919921875,
-    "timestamp": "2025-10-30T17:15:14.511985",
+    "filename": "137.png",
     "image_path": "merge/137.png",
-    "filename": "137.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 4.952117919921875,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:15:14.511985"
   }
 }
