@@ -10,12 +10,12 @@
   "lyrics": "1.\nLord, dismiss us with Thy blessing;\nFill our hearts with joy and peace;\nLet us each, Thy love possessing,\nTriumph in redeeming grace:\nOh, refresh us, oh, refresh us,\nTrav'ling through this wilderness;\nOh, refresh us, oh, refresh us,\nTrav'ling through this wilderness.\n\n2.\nThanks we give and adoration\nFor Thy Gospel's joyful sound;\nMay the fruits of Thy salvation\nIn our hearts and lives abound:\nEver faithful, ever faithful\nTo the truth may we be found;\nEver faithful, ever faithful\nTo the truth may we be found.\n\n3.\nSo that when Thy love shall call us,\nSaviour, from the world away,\nLet no fear of death appall us,\nGlad Thy summons to obey:\nMay we ever, may we ever\nReign with Thee in endless day;\nMay we ever, may we ever\nReign with Thee in endless day.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 5.401865243911743,
-    "timestamp": "2025-10-30T17:16:09.194688",
+    "filename": "146.png",
     "image_path": "merge/146.png",
-    "filename": "146.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 5.401865243911743,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:16:09.194688"
   }
 }

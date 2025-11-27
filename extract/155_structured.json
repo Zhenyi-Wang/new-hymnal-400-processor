@@ -10,12 +10,12 @@
   "lyrics": "1.\nThe day Thou gavest, Lord, is ended,\nThe darkness falls at Thy behest;\nTo Thee our morning hymns ascended,\nThy praise shall hallow now our rest.\n\n2.\nAs o'er each continent and island\nThe dawn leads on an-other day,\nThe voice of prayer is never silent,\nNor dies the strain of praise away.\n\n3.\nThe sun that bids us rest is waking\nOur brethren 'neath the western sky,\nAnd hour by hour fresh lips are making\nThy wondrous doings heard on high.\n\n4.\nWe thank Thee that Thy Church unsleeping,\nWhile earth rolls onward into light,\nThrough all the world her watch is keeping,\nAnd rests not now by day or night.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 3.577165126800537,
-    "timestamp": "2025-10-30T17:17:05.137783",
+    "filename": "155.png",
     "image_path": "merge/155.png",
-    "filename": "155.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 3.577165126800537,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:17:05.137783"
   }
 }
