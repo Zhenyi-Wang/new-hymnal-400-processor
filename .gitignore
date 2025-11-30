@@ -60,4 +60,9 @@ logs/
 .env.local
 .env.production
 
-# Project directoriesd
+# Project directories
+progress/
+
+# User-specific progress data
+*.progress.json
+current_progress.json
