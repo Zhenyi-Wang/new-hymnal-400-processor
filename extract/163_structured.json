@@ -10,12 +10,12 @@
   "lyrics": "1.\nPraise God's great love for all humankind,\nSending His Son to save us:\nTo God's flock I come to be baptised,\nThanks be to God for His grace.\n\n[Refrain]\nWash clean my sins, fill me with joy.\nLet me join the church's family.\n\n2.\nOur Lord gave His life on the cruel cross,\nFor us He shed water and blood:\nWith Christ we die, with Him we live,\nAs God's children, we return home.\n\n[Refrain]\nWash clean my sins, fill me with joy.\nLet me join the church's family.\n\n3.\nNow today I gain full salvation,\nThrough faith my heart is content:\nWater and the spirit bearing witness now,\nIn Christ I enjoy eternal life.\n\n[Refrain]\nWash clean my sins, fill me with joy.\nLet me join the church's family.\n\n4.\nMy body and mind I offer to Him,\nGladly I present my sacrifice:\nPut off what is old, take on what is new,\nLove God, love people, witness new birth.\n\n[Refrain]\nWash clean my sins, fill me with joy.\nLet me join the church's family.\n\n5.\nPut away the past, strive for what's ahead,\nWith a pious heart serve our Lord:\nE'er toward the mark run the good race,\nLet not Christ's yoke, from your shoulder fall.\n\n[Refrain]\nWash clean my sins, fill me with joy.\nLet me join the church's family.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 7.225244760513306,
-    "timestamp": "2025-10-30T17:17:59.980284",
+    "filename": "163.png",
     "image_path": "merge/163.png",
-    "filename": "163.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 7.225244760513306,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:17:59.980284"
   }
 }

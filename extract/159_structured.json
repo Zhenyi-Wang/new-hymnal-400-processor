@@ -7,15 +7,15 @@
   "theme": "Church life > Baptism Sprinkling, Immersion",
   "lyrics_author": "Philip Doddridge 1735",
   "music_author": "Edward F. Rimbault 1867",
-  "lyrics": "1.\nO happy day that fixed my choice\nOn Thee, my Saviour and my God!\nWell may this glowing heart rejoice,\nAnd tell its raptures all abroad.\n\n[Refrain]\nHappy day, happy day! When Jesus washed my sins away!\nHe taught me how to watch and pray,\nAnd live rejoicing every day;\nHappy day, happy day! When Jesus washed my sins away!\n\n2.\nO happy bond that seals my vows\nTo Him who merits all my love!\nLet cheerful anthems fill His house,\nWhile to that sacred shrine I move.\n\n[Refrain]\nHappy day, happy day! When Jesus washed my sins away!\nHe taught me how to watch and pray,\nAnd live rejoicing every day;\nHappy day, happy day! When Jesus washed my sins away!\n\n3.\n'Tis done, the great transaction's done-\nI am my Lord's, and He is mine;\nHe drew me, and I followed on,\nThrilled to confess the voice divine.\n\n[Refrain]\nHappy day, happy day! When Jesus washed my sins away!\nHe taught me how to watch and pray,\nAnd live rejoicing every day;\nHappy day, happy day! When Jesus washed my sins away!\n\n4.\nHigh heaven that heard the solemn vow,\nThat vow renewed shall daily hear;\nTill in life's latest hour I bow,\nAnd bless in death a bond so dear.\n\n[Refrain]\nHappy day, happy day! When Jesus washed my sins away!\nHe taught me how to watch and pray,\nAnd live rejoicing every day;\nHappy day, happy day! When Jesus washed my sins away!\n\n(Amen)",
+  "lyrics": "1.\nO happy day that fixed my choice\nOn Thee, my Saviour and my God!\nWell may this glowing heart rejoice,\nAnd tell its raptures all abroad.\n\n[Refrain]\nHappy day, happy day! \nWhen Jesus washed my sins away!\nHe taught me how to watch and pray,\nAnd live rejoicing ev'ry day;\nHappy day, happy day! \nWhen Jesus washed my sins away!\n\n2.\nO happy bond that seals my vows\nTo Him who merits all my love!\nLet cheerful anthems fill His house,\nWhile to that sacred shrine I move.\n\n[Refrain]\nHappy day, happy day! \nWhen Jesus washed my sins away!\nHe taught me how to watch and pray,\nAnd live rejoicing ev'ry day;\nHappy day, happy day! \nWhen Jesus washed my sins away!\n\n3.\nIt's done, the great transaction's done\nI am my Lord's, and He is mine;\nHe drew me, and I followed on,\nThrilled to confess the voice divine.\n\n[Refrain]\nHappy day, happy day! \nWhen Jesus washed my sins away!\nHe taught me how to watch and pray,\nAnd live rejoicing ev'ry day;\nHappy day, happy day! \nWhen Jesus washed my sins away!\n\n4.\nHigh heav'n that heard the solemn vow,\nThat vow renewed shall daily hear;\nTill in life's latest hour I bow,\nAnd bless in death a bond so dear.\n\n[Refrain]\nHappy day, happy day! \nWhen Jesus washed my sins away!\nHe taught me how to watch and pray,\nAnd live rejoicing ev'ry day;\nHappy day, happy day! \nWhen Jesus washed my sins away!\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 7.935927152633667,
-    "timestamp": "2025-10-30T17:17:33.863111",
+    "filename": "159.png",
     "image_path": "merge/159.png",
-    "filename": "159.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 7.935927152633667,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:17:33.863111"
   }
 }

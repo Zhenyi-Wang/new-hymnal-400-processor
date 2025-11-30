@@ -7,15 +7,15 @@
   "theme": "Church life > Baptism Sprinkling, Immersion",
   "lyrics_author": "William O. Cushing 1823-1902",
   "music_author": "George F. Root 1820-1895",
-  "lyrics": "1.\nRing the bells of heaven! there is joy today,\nFor a soul returning from the wild!\nSee! the Father meets him out upon the way,\nWelcoming the weary wandering child.\n\n[Refrain]\nGlory, Glory! how the angels sing;\nGlory, Glory! how the loud harps ring!\n'Tis the ransomed army, like a mighty sea,\nPealing forth the anthem of the free!\n\n2.\nRing the bells of heaven! there is joy today,\nFor the wanderer now is reconciled;\nYes, a soul is rescued from his sinful way,\nAnd is born a new a ransomed child.\n\n[Refrain]\nGlory, Glory! how the angels sing;\nGlory, Glory! how the loud harps ring!\n'Tis the ransomed army, like a mighty sea,\nPealing forth the anthem of the free!\n\n3.\nRing the bells of heaven! spread the feast today!\nAngels, swell the glad triumphant strain!\nTell the joyful tidings, bear it far away!\nFor a precious soul is born again.\n\n[Refrain]\nGlory, Glory! how the angels sing;\nGlory, Glory! how the loud harps ring!\n'Tis the ransomed army, like a mighty sea,\nPealing forth the anthem of the free!\n\n(Amen)",
+  "lyrics": "1.\nRing the bells of heaven! there is joy today,\nFor a soul returning from the wild!\nSee! the Father meets him out upon the way,\nWelcoming the weary wand'ring child.\n\n[Refrain]\nGlory, Glory! how the angels sing;\nGlory, Glory! how the loud harps ring!\n'Tis the ransomed army, like a mighty sea,\nPealing forth the anthem of the free!\n\n2.\nRing the bells of heaven! there is joy today,\nFor the wand'rer now is reconciled;\nYes, a soul is rescued from his sinful way,\nAnd is born a new a ransomed child.\n\n[Refrain]\nGlory, Glory! how the angels sing;\nGlory, Glory! how the loud harps ring!\n'Tis the ransomed army, like a mighty sea,\nPealing forth the anthem of the free!\n\n3.\nRing the bells of heaven! spread the feast today!\nAngels, swell the glad triumphant strain!\nTell the joyful tidings, bear it far away!\nFor a precious soul is born again.\n\n[Refrain]\nGlory, Glory! how the angels sing;\nGlory, Glory! how the loud harps ring!\n'Tis the ransomed army, like a mighty sea,\nPealing forth the anthem of the free!\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 9.299901247024536,
-    "timestamp": "2025-10-30T17:17:46.828441",
+    "filename": "161.png",
     "image_path": "merge/161.png",
-    "filename": "161.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 9.299901247024536,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:17:46.828441"
   }
 }

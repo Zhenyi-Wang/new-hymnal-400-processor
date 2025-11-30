@@ -10,12 +10,12 @@
   "lyrics": "1.\nStars twinkle bright, moon sheds its light,\nAt evening all the earth is still.\nWe bow in awe before our Lord,\nPray God our hearts with light to fill.\n\n2.\nMy darkness lift to me reveal,\nHow pride and self-will burden me.\nStubborn and headstrong though I am,\nThis night I pray, God have mercy.\n\n3.\nSoft breeze and moonlight all around,\nMy heart awaits my God's command.\nMy sins are deep yet all for-giv'n,\nIn your sweet voice my comfort found.\n\n4.\nAs prayers resound at close of day,\nWith dedication to Your will, Lord,\nstrengthen me and lead my way,\nTo serve others, firm in Your will.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 5.354846000671387,
-    "timestamp": "2025-10-30T17:17:17.555582",
+    "filename": "157.png",
     "image_path": "merge/157.png",
-    "filename": "157.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 5.354846000671387,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:17:17.555582"
   }
 }

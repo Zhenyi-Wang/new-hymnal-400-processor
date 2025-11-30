@@ -6,16 +6,16 @@
   "meter_name": "10. 10. 10. 10.",
   "theme": "Church life > Holy Communion, Breaking the bread",
   "lyrics_author": "St. Thomas Aquinas c. 1260\ntr. James Russell Woodford 1850",
-  "music_author": "Peocessionale, Paris 1697\nUnison",
+  "music_author": "Peocessionale, Paris 1697",
   "lyrics": "1.\nThee we adore, O hidden Saviour, Thee,\nWho in Thy Sacrament art pleased to be;\nBoth flesh and spirit in Thy presence fail,\nYet here Thy presence we devoutly hail.\n\n2.\nO blest memorial of our dying Lord,\nWho living bread to men doth here afford!\nO may our souls for ever feed on Thee;\nAnd Thou, O Christ, for ever precious be.\n\n3.\nFountain of goodness, Jesus, Lord, and God,\nCleanse us, unclean, with Thy most cleansing blood;\nIncrease our faith and love, that we may know\nThe hope and peace which from Thy presence flow.\n\n4.\nO Christ, whom now beneath a veil we see,\nMay what we thirst for soon our portion be,\nTo gaze on Thee unveiled, and see Thy face,\nThe vision of Thy glory and Thy grace.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 3.7830448150634766,
-    "timestamp": "2025-10-30T17:18:03.763847",
+    "filename": "164.png",
     "image_path": "merge/164.png",
-    "filename": "164.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 3.7830448150634766,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:18:03.763847"
   }
 }
