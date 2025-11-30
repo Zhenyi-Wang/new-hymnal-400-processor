@@ -30,12 +30,14 @@ import sys
 import json
 import re
 import argparse
+from datetime import datetime
 from pathlib import Path
-from flask import Flask, request, jsonify, send_from_directory, send_file
+from flask import Flask, request, jsonify, send_from_directory, send_file, session
 from config import DIRECTORIES
 
 # 创建Flask应用
 app = Flask(__name__)
+app.secret_key = 'hymnal-processor-secret-key'  # 用于session安全
 
 def load_html_template():
     """加载HTML模板文件"""
@@ -115,6 +117,35 @@ def get_image_path(filename):
             image_path = None
 
     return image_path
+
+def get_progress_file():
+    """获取进度文件路径"""
+    progress_dir = os.path.join(os.path.dirname(__file__), 'progress')
+    os.makedirs(progress_dir, exist_ok=True)
+    return os.path.join(progress_dir, 'current_progress.json')
+
+def load_progress():
+    """加载当前进度"""
+    try:
+        progress_file = get_progress_file()
+        if os.path.exists(progress_file):
+            with open(progress_file, 'r', encoding='utf-8') as f:
+                progress = json.load(f)
+                return progress.get('current_index', 1)
+        return 1
+    except Exception:
+        return 1
+
+def save_progress(index):
+    """保存当前进度"""
+    try:
+        progress_file = get_progress_file()
+        progress = {'current_index': index, 'timestamp': str(datetime.now())}
+        with open(progress_file, 'w', encoding='utf-8') as f:
+            json.dump(progress, f, ensure_ascii=False, indent=2)
+        return True
+    except Exception:
+        return False
 
 # Flask路由
 @app.route('/')
@@ -257,6 +288,51 @@ def get_stats():
             'invalid_files': total - valid_count,
             'completion_rate': (valid_count / total * 100) if total > 0 else 0
         })
+    except Exception as e:
+        return jsonify({
+            'success': False,
+            'error': str(e)
+        }), 500
+
+@app.route('/api/progress', methods=['GET'])
+def get_progress():
+    """获取当前进度"""
+    try:
+        current_index = load_progress()
+        return jsonify({
+            'success': True,
+            'current_index': current_index
+        })
+    except Exception as e:
+        return jsonify({
+            'success': False,
+            'error': str(e)
+        }), 500
+
+@app.route('/api/progress', methods=['POST'])
+def set_progress():
+    """设置当前进度"""
+    try:
+        data = request.get_json()
+        if not data or 'current_index' not in data:
+            return jsonify({
+                'success': False,
+                'error': '缺少current_index参数'
+            }), 400
+
+        current_index = int(data['current_index'])
+        success = save_progress(current_index)
+
+        if success:
+            return jsonify({
+                'success': True,
+                'message': '进度保存成功'
+            })
+        else:
+            return jsonify({
+                'success': False,
+                'error': '进度保存失败'
+            }), 500
     except Exception as e:
         return jsonify({
             'success': False,

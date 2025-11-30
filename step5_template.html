@@ -605,9 +605,9 @@
                 totalFiles = allFiles.length;
                 document.getElementById('totalCount').textContent = totalFiles;
 
-                // 加载第一篇
+                // 加载上次保存的进度
                 if (totalFiles > 0) {
-                    await loadData(1);
+                    await loadProgressAndData();
                 }
 
                 showLoading(false);
@@ -615,6 +615,25 @@
                 console.error('加载文件列表失败:', error);
                 showStatus('加载文件列表失败', 'error');
                 showLoading(false);
+            }
+        }
+
+        // 加载进度并载入对应数据
+        async function loadProgressAndData() {
+            try {
+                const response = await fetch('/api/progress');
+                const progressData = await response.json();
+
+                let startIndex = 1;
+                if (progressData.success) {
+                    startIndex = Math.min(Math.max(1, progressData.current_index), totalFiles);
+                }
+
+                await loadData(startIndex);
+            } catch (error) {
+                console.error('加载进度失败:', error);
+                // 如果加载进度失败，默认加载第一篇
+                await loadData(1);
             }
         }
 
@@ -640,11 +659,34 @@
                 loadImage(filename);
 
                 document.getElementById('currentIndex').textContent = index;
+
+                // 保存当前进度
+                await saveProgress(index);
+
                 showLoading(false);
             } catch (error) {
                 console.error('加载数据失败:', error);
                 showStatus('加载数据失败', 'error');
                 showLoading(false);
+            }
+        }
+
+        // 保存进度
+        async function saveProgress(index) {
+            try {
+                const response = await fetch('/api/progress', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({ current_index: index })
+                });
+
+                if (!response.ok) {
+                    console.warn('保存进度失败');
+                }
+            } catch (error) {
+                console.warn('保存进度异常:', error);
             }
         }
 
