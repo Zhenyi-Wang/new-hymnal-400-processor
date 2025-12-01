@@ -7,15 +7,15 @@
   "theme": "Church life > Holy Communion, Breaking the bread",
   "lyrics_author": "Robert Hall Baynes 1864",
   "music_author": "Arthur Seymour Sullivan 1872",
-  "lyrics": "1.\nJesus, to Thy table led,\nNow let every heart be fed\nWith the true and living Bread.\n\n2.\nWhile in open penitence\nThy sweet presence let us feel,\nAll Thy wondrous love reveal.\n\n3.\nWhile on Thy dear cross we gaze,\nMourning o'er our sinful ways,\nTurn our sadness into praise.\n\n4.\nWhen we taste the mystic wine,\nOf Thine outpoured blood the sign,\nFill our hearts with love divine.\n\n5.\nFrom the bonds of sin release,\nCold and wavering faith increase,\nLamb of God, grant us Thy peace!\n\n(Amen)",
+  "lyrics": "1.\nJesus, to Thy table led,\nNow let ev'ry heart be fed\nWith the true and living Bread.\n\n2.\nWhile in penitence we kneel,\nThy sweet presence let us feel,\nAll Thy wondrous love reveal.\n\n3.\nWhile on Thy dear cross we gaze,\nMourning o'er our sinful ways,\nTurn our sadness into praise.\n\n4.\nWhen we taste the mystic wine,\nOf Thine outpoured blood the sign,\nFill our hearts with love divine.\n\n5.\nFrom the bonds of sin release,\nCold and wavering faith increase,\nLamb of God, grant us Thy peace!\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 5.612400770187378,
-    "timestamp": "2025-10-30T17:18:28.343539",
+    "filename": "168.png",
     "image_path": "merge/168.png",
-    "filename": "168.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 5.612400770187378,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:18:28.343539"
   }
 }

@@ -7,15 +7,15 @@
   "theme": "Church life > Ordination, Church Dedication",
   "lyrics_author": "att. to Rhabanus Maurus c. 776-856\ntr. John Cosin 1627",
   "music_author": "plainsong\nVesperale Romanum (Mechelin)",
-  "lyrics": "1.\nCome, Holy Ghost, our souls inspire\nAnd lighten with celestial fire;\nWho dost Thy sev'nfold gifts impart.\n\n2.\nThou the anointing Spirit art,\nThe dullness of our blinded sight.\n\n3.\nThy blessed unction from above\nIs comfort, life, and fire of love;\nWhere Thou art guide no ill can come.\n\n4.\nEnable with perpetual light\nThe abundance of Thy grace;\n\n5.\nAnoint and cheer our soiled face\nWith the abundance of Thy grace;\nKeep far our foes, give peace at home;\n\n6.\nKeep far our foes, give peace at home;\nWhere Thou art guide no ill can come.\n\n7.\nTeach us to know the Father, Son,\nAnd Thee, of both, to be but one;\nThis may be our endless song:\n\n8.\nThat through the ages all along\nPraise to Thy eternal merit,\n\n9.\nPraise to Thy eternal merit,\nFather, Son, and Holy Spirit.\n\n(Amen)",
+  "lyrics": "1.\nCome, Holy Ghost, our souls inspire\nAnd lighten with celestial fire;\n\n2.\nThou the anointing Spirit art,\nWho dost Thy sev'nfold gifts impart.\n\n3.\nThy blessed unction from above\nIs comfort, life, and fire of love;.\n\n4.\nEnable with perpetual light\nThe dullness of our blinded sight.\n\n5.\nAnoint and cheer our soiled face\nWith the abundance of Thy grace;\n\n6.\nKeep far our foes, give peace at home;\nWhere Thou art guide no ill can come.\n\n7.\nTeach us to know the Father, Son,\nAnd Thee, of both, to be but one;\n\n8.\nThat through the ages all along\nThis may be our endless song;\n\n9.\nPraise to Thy eternal merit,\nFather, Son, and Holy Spirit.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 5.488475561141968,
-    "timestamp": "2025-10-30T17:18:53.843543",
+    "filename": "172.png",
     "image_path": "merge/172.png",
-    "filename": "172.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 5.488475561141968,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:18:53.843543"
   }
 }
