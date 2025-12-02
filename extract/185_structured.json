@@ -7,15 +7,15 @@
   "theme": "Church life > Marriage",
   "lyrics_author": "Original Philip Doddridge 1702-1751\ntr. from Chinese Bettie A. Ricketson,\nWarren Yang 1976",
   "music_author": "Paul A. I. D. Bost 1790-1874",
-  "lyrics": "1.\nWith happy hearts we gather here\nBy will of God to join this pair,\nThe bride and groom becoming\none, One heart, one will, one life, one home.\n\n2.\nTogether may they walk one road\nWith faith and love to share life's load,\nDear Father, bless and give them\npeace. From hurt and want, Lord, grant release.\n\n3.\nPreserve this home we humbly plead,\nGrant these Thy mercy, meet each need.\nHelp them to love the Saviour\ntrue And serve our God their whole life through.\n\n4.\nOur Lord in heav'n O hear our prayer.\nMay these long life together share,\nIn sun or shadow loyal\nbe Till both are safe in heav'n with Thee.\n\n(Amen)",
+  "lyrics": "1.\nWith happy hearts we gather here\nBy will of God to join this pair,\nThe bride and groom becoming one, \nOne heart, one will, one life, one home.\n\n2.\nTogether may they walk one road\nWith faith and love to share life's load,\nDear Father, bless and give thempeace. \nFrom hurt and want, Lord, grant release.\n\n3.\nPreserve this home we humbly plead,\nGrant these Thy mercy, meet each need.\nHelp them to love the Saviour true \nAnd serve our God their whole life through.\n\n4.\nOur Lord in heav'n O hear our prayer.\nMay these long life together share,\nIn sun or shadow loyal be \nTill both are safe in heav'n with Thee.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 4.7102062702178955,
-    "timestamp": "2025-10-30T17:20:15.932030",
+    "filename": "185.png",
     "image_path": "merge/185.png",
-    "filename": "185.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 4.7102062702178955,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:20:15.932030"
   }
 }

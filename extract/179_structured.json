@@ -7,15 +7,15 @@
   "theme": "Church life > New Year and Spring Festival",
   "lyrics_author": "Newton Y. T. Tsiang 1931\ntr. Frank W. Price 1953",
   "music_author": "Ernest Y. L. Yang 1931",
-  "lyrics": "1.\nThe grace of God unbounded is,\nAll space He made, all time is His,\nThe years roll by, His love remains,\nSo thank we God, with glad refrains.\n\n2.\nThe birds they sing their Maker's praise,\nThe stars of heaven obey His ways,\nThen why should we forget His care?\nAnd why should we not trust in prayer?\n\n3.\nGod's holy light sets hearts aglow,\nIt makes more clear the way to go,\nRejoice, my soul, and do not fear,\nFollow His light, thro' this New Year.\n\n4.\nThe old year goes, the new arrives,\nBut Thou art still Lord of our lives:\nSend us true joy, drive gloom away,\nLive in and thro' us every day.\n\n(Amen)",
+  "lyrics": "1.\nThe grace of God unbounded is,\nAll space He made, all time is His,\nThe years roll by, His love remains,\nSo thank we God, with glad refrains.\n\n2.\nThe birds they sing their Maker's praise,\nThe stars of heav‘n obey His ways,\nThen why should we forget His care?\nAnd why should we not trust in prayer?\n\n3.\nGod's holy light sets hearts aglow,\nIt makes more clear the way to go,\nRejoice, my soul, and do not fear,\nFollow His light, thro' this New Year.\n\n4.\nThe old year goes, the new arrives,\nBut Thou art still Lord of our lives:\nSend us true joy, drive gloom away,\nLive in and thro' us every day.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 9.260660886764526,
-    "timestamp": "2025-10-30T17:19:41.744686",
+    "filename": "179.png",
     "image_path": "merge/179.png",
-    "filename": "179.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 9.260660886764526,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:19:41.744686"
   }
 }

@@ -7,15 +7,15 @@
   "theme": "Church life > New Year and Spring Festival",
   "lyrics_author": "Luther You 1929\ntr. Ivy Balchin 1977",
   "music_author": "Fu-sheng Zheng 1934",
-  "lyrics": "1.\nDies now the old, the year is new:\nSeasons revolve, old to renew:\nGod's bounteous grace so deep and wide\nFollows me too.\n\n2.\nPast years reveal in difference sore.\nThis year must glow with zeal and awe:\nWorking for God, my strength in Him\nWalking before.\n\n3.\nGrace fills my heart with life a new:\nGod's will be done. His reign come true—\nNew heav'n and earth I long to see\nHope ever new.\n\n(Amen)",
+  "lyrics": "1.\nDies now the old, the year is new:\nSeasons revolve, old to renew:\nGod's bounteous grace so deep and wide\nFollows me too.\n\n2.\nPast years reveal in diff‘rence sore.\nThis year must glow with zeal and awe:\nWorking for God, my strength in Him\nWalking before.\n\n3.\nGrace fills my heart with life a new:\nGod's will be done. His reign come true—\nNew heav'n and earth I long to see\nHope ever new.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 5.851871013641357,
-    "timestamp": "2025-10-30T17:19:51.122571",
+    "filename": "181.png",
     "image_path": "merge/181.png",
-    "filename": "181.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 5.851871013641357,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:19:51.122571"
   }
 }
