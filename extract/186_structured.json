@@ -7,15 +7,15 @@
   "theme": "Church life > Marriage",
   "lyrics_author": "Song-yun Feng 1929\ntr. Mildred A. Wiant c. 1966",
   "music_author": "S. A. Zhou 1934",
-  "lyrics": "1.\nOn this happy day of wedding,\nSolemn vows and pledge were given.\nAll hearts join in joyful singing,\nTrusting they be blest in heaven.\n\n2.\nGod commands two in this union,\nNever parting, ever caring;\nHelp each other in affliction,\nJoy or grief together sharing.\n\n3.\nGod makes holy every marriage\nThat upon His grace relieth.\nMakes of home a sacred refuge,\nWhere His presence joy supplieth.\n\n(Amen)",
+  "lyrics": "1.\nOn this happy day of wedding,\nSolemn vows and pledge were given.\nAll hearts join in joyful singing,\nTrusting they be blest in heaven.\n\n2.\nGod commands two in this union,\nNever parting, ever caring;\nHelp each other in affliction,\nJoy or grief together sharing.\n\n3.\nGod makes holy ev‘ry marriage\nThat upon His grace relieth.\nMakes of home a sacred refuge,\nWhere His presence joy supplieth.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 9.108672618865967,
-    "timestamp": "2025-10-30T17:20:25.041078",
+    "filename": "186.png",
     "image_path": "merge/186.png",
-    "filename": "186.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 9.108672618865967,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:20:25.041078"
   }
 }

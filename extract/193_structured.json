@@ -7,15 +7,15 @@
   "theme": "Church life > Funeral and Memorial",
   "lyrics_author": "Zhi-kan Zhou 1977\ntr. Wenh-in Ng 1994",
   "music_author": "Qi-gui Shi 1982",
-  "lyrics": "1.\nWaxing, waning, dim, bright, the lunar path;\nBirth and death have their timing, Under God's sway;\nLet nothing prick your loss, Lean close to God;\nChrist will come at trumpet sound, O then what joy!\n\nAbsence, death in every age the human fate;\nLife completed, its exit none can delay.\nNor past scenes will bring remorse, True bliss awaits.\nGladly rising from the earth to greet on high.\n\nAll things may change or ebb, God's love e'er abides;\nSouls rest in paradise, Flesh still sleeps in peace;\nTorn though the earthly tent, citadel is strong;\nSuch joy no tongue can tell in that home above.\n\n2.\nBirth and death have their timing, Under God's sway;\nLet nothing prick your loss, Lean close to God;\nChrist will come at trumpet sound, O then what joy!\n\nAbsence, death in every age the human fate;\nLife completed, its exit none can delay.\nNor past scenes will bring remorse, True bliss awaits.\nGladly rising from the earth to greet on high.\n\nAll things may change or ebb, God's love e'er abides;\nSouls rest in paradise, Flesh still sleeps in peace;\nTorn though the earthly tent, citadel is strong;\nSuch joy no tongue can tell in that home above.\n\n3.\nLet nothing prick your loss, Lean close to God;\nChrist will come at trumpet sound, O then what joy!\n\nAbsence, death in every age the human fate;\nLife completed, its exit none can delay.\nNor past scenes will bring remorse, True bliss awaits.\nGladly rising from the earth to greet on high.\n\nAll things may change or ebb, God's love e'er abides;\nSouls rest in paradise, Flesh still sleeps in peace;\nTorn though the earthly tent, citadel is strong;\nSuch joy no tongue can tell in that home above.\n\n4.\nChrist will come at trumpet sound, O then what joy!\n\nAbsence, death in every age the human fate;\nLife completed, its exit none can delay.\nNor past scenes will bring remorse, True bliss awaits.\nGladly rising from the earth to greet on high.\n\nAll things may change or ebb, God's love e'er abides;\nSouls rest in paradise, Flesh still sleeps in peace;\nTorn though the earthly tent, citadel is strong;\nSuch joy no tongue can tell in that home above.\n\n(Amen)",
+  "lyrics": "1.\nWaxing, waning, dim, bright, the lunar path;\nAbsence, death in ev'ry age the human fate;\nAll things may change or ebb, God's love e'er abides;\nAll things may change or ebb, God's love e'er abides;\n\n2.\nBirth and death have their timing, Under God's sway;\nLife completed, its exit none can delay.\nSouls rest in paradise, Flesh still sleeps in peace;\nSouls rest in paradise, Flesh still sleeps in peace;\n\n3.\nLet nothing prick your loss, Lean close to God;\nNor past scenes will bring remorse, True bliss awaits.\nTorn though the earthly tent, citadel is strong;\nTorn though the earthly tent, citadel is strong;\n\n4.\nChrist will come at trumpet sound, O then what joy!\nGladly rising from the earth to greet on high.\nSuch joy no tongue can tell in that home above.\nSuch joy no tongue can tell in that home above.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.664562463760376,
-    "timestamp": "2025-10-30T17:21:10.462115",
+    "filename": "193.png",
     "image_path": "merge/193.png",
-    "filename": "193.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.664562463760376,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:21:10.462115"
   }
 }

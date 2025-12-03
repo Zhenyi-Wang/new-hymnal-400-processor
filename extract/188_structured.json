@@ -7,15 +7,15 @@
   "theme": "Church life > Respect for the Aged",
   "lyrics_author": "Anonymous fr. Nevius-Mateer Hymnal\ntr. Mildred A. Wiant",
   "music_author": "Ruth L. Stahl 1934\nharm. Bliss Wiant 1934",
-  "lyrics": "1.\nWho's been born without two parents?\nBlest is he who still has both!\nHardships they endured to rear us,\nto the Lord.\nPray the Holy Spirit move them;\ndid impart.\nHonour our God with heart and spirit,\n\n[Refrain]\nHow dare we forget their worth?\nHappy families serve one God.\nHonour our parents,\nTill we're joined, no more to part.\nfilial be; God's command we must obey.\nFollowing His divine decree,\nHomes will all much happier be.\n\n2.\nIf our parents know not Jesus,\nwe should lead them to the Lord.\nPray the Holy Spirit move them;\nHonour our God with heart and spirit,\n\n[Refrain]\nHow dare we forget their worth?\nHappy families serve one God.\nHonour our parents,\nTill we're joined, no more to part.\nfilial be; God's command we must obey.\nFollowing His divine decree,\nHomes will all much happier be.\n\n3.\nThough our parents have passed over,\nCherish good they still has both!\nHardships they endured to rear us,\nto the Lord.\nPray the Holy Spirit move them;\ndid impart.\nHonour our God with heart and spirit,\n\n[Refrain]\nHow dare we forget their worth?\nHappy families serve one God.\nHonour our parents,\nTill we're joined, no more to part.\nfilial be; God's command we must obey.\nFollowing His divine decree,\nHomes will all much happier be.\n\n(Amen)",
+  "lyrics": "1.\nWho's been born without two parents?\nBlest is he who still has both!\nHardships they endured to rear us,\nHow dare we forget their worth?\n\n[Refrain]\nHonour parents, filial be; \nGod's command we must obey.\nFoll’wing His divine decree,\nHomes will all much happier be.\n\n2.\nIf our parents know not Jesus,\nwe should lead them to the Lord.\nPray the Holy Spirit move them;\nHappy fam'lies serve one God.\n\n[Refrain]\nHonour parents, filial be; \nGod's command we must obey.\nFoll’wing His divine decree,\nHomes will all much happier be.\n\n3.\nThough our parents have passed over,\nCherish good they did impart.\nHonour our God with heart and spirit,\nTill we're joined, no more to part.\n\n[Refrain]\nHonour parents, filial be; \nGod's command we must obey.\nFoll’wing His divine decree,\nHomes will all much happier be.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.179641008377075,
-    "timestamp": "2025-10-30T17:20:35.447345",
+    "filename": "188.png",
     "image_path": "merge/188.png",
-    "filename": "188.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.179641008377075,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:20:35.447345"
   }
 }
