@@ -7,15 +7,15 @@
   "theme": "Devotional > Repentance and Rebirth",
   "lyrics_author": "Elizabeth C. Clephane 1830-1869",
   "music_author": "Ira D. Sankey 1840-1908",
-  "lyrics": "1.\nThere were ninety and nine that did not stray\nBeyond the Shepherd's call,\nBut one there was on the hills away\nWho paid no heed at all,\nAway on the mountains wild and bare,\nAway from the tender Shepherd's care,\nAway from the tender Shepherd's care.\n\n2.\n\"Lord, Thou hast here Thy ninety and nine;\nAre they not enough for Thee?\"\nBut the Shepherd made answer:\n\"This of mine has wandered away from me;\nAnd although the road be rough and steep,\nI go to the desert to find my sheep,\nI go to the desert to find my sheep.\"\n\n3.\nBut none of the ransomed ever knew\nHow deep were the waters crossed,\nNor how dark the night that the Lord passed through\nEre He found His sheep that was lost.\nOut in the desert He heard its cry—\nSick and hopeless, and ready to die,\nSick and hopeless, and ready to die.\n\n4.\n\"Lord, whence are those blood-drops all the way\nThat mark out the mountain's track?\"\n\"They were shed for one who had gone astray\nEre the Shepherd could bring him back.\"\n\"Lord, whence are Thy hands so rent and torn?\"\n\"They are pierced tonight by many a thorn,\nThey are pierced tonight by many a thorn.\"\n\n5.\nBut all through the mountains, thunder-riven,\nAnd up from the rocky steep,\nThere arose a glad cry to the gate of heaven,\n\"Rejoice! I have found my sheep!\"\nAnd the angels echoed around the throne,\n\"Rejoice, for the Lord brings back His own,\nRejoice, for the Lord brings back His own!\"\n\n(Amen)",
+  "lyrics": "1.\nThere were ninety and nine that did not stray\nBeyond the Shepherd's call,\nBut one there was on the hills away\nWho paid no heed at all,\nAway on the mountains wild and bare,\nAway from the tender Shepherd's care,\nAway from the tender Shepherd's care.\n\n2.\n\"Lord, Thou hast here Thy ninety and nine;\nAre they not enough for Thee?\"\nBut the Shepherd made answer:\n\"This of mine has wandered away from me;\nAnd although the road be rough and steep,\nI go to the desert to find my sheep,\nI go to the desert to find my sheep.\"\n\n3.\nBut none of the ransomed ever knew\nHow deep were the waters crossed,\nNor how dark the night that the Lord passed thro'\nEre He found His sheep that was lost.\nOut in the desert He heard its cry—\nSick and hopeless, and ready to die,\nSick and hopeless, and ready to die.\n\n4.\n\"Lord, whence are those blood-drops all the way\nThat mark out the mountain's track?\"\n\"They were shed for one who had gone astray\nEre the Shepherd could bring him back.\"\n\"Lord, whence are Thy hands so rent and torn?\"\n\"They are pierced tonight by many a thorn,\nThey are pierced tonight by many a thorn.\"\n\n5.\nBut all through the mountains, thunder-riv'n,\nAnd up from the rocky steep,\nThere arose a glad cry to the gate of heav'n,\n\"Rejoice! I have found my sheep!\"\nAnd the angels echoed around the throne,\n\"Rejoice, for the Lord brings back His own,\nRejoice, for the Lord brings back His own!\"\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 7.388396978378296,
-    "timestamp": "2025-10-30T17:23:45.880313",
+    "filename": "217.png",
     "image_path": "merge/217.png",
-    "filename": "217.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 7.388396978378296,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:23:45.880313"
   }
 }

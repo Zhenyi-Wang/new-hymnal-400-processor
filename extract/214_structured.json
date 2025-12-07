@@ -7,15 +7,15 @@
   "theme": "Devotional > Repentance and Rebirth",
   "lyrics_author": "William McDonald 1820-1901",
   "music_author": "William G. Fischer 1835-1912",
-  "lyrics": "1.\nI am coming to the cross;\nI am poor and weak and blind;\nI am counting all but dross;\nI shall full salvation find.\n\n[Refrain]\nI am trusting, Lord, in Thee,\nDear Lamb of Calvary,\nHumbly at the cross I bow;\nSave me, Jesus, save me now.\n\n2.\nLong my heart has sigh'd for Thee;\nLong has evil dwelt within;\nJesus sweetly speaks to me,\n\"I will cleanse you from all sin.\"\n\n[Refrain]\nI am trusting, Lord, in Thee,\nDear Lamb of Calvary,\nHumbly at the cross I bow;\nSave me, Jesus, save me now.\n\n3.\nHere I give my all to Thee;\nFriends and time and earthly store,\nSoul and body Thine to be,\nWholely Thine for evermore.\n\n[Refrain]\nI am trusting, Lord, in Thee,\nDear Lamb of Calvary,\nHumbly at the cross I bow;\nSave me, Jesus, save me now.\n\n4.\nIn the promises I trust;\nNow I feel the blood applied;\nI am prostrate in the dust;\nI with Christ am crucified.\n\n[Refrain]\nI am trusting, Lord, in Thee,\nDear Lamb of Calvary,\nHumbly at the cross I bow;\nSave me, Jesus, save me now.\n\n(Amen)",
+  "lyrics": "1.\nI am coming to the cross;\nI am poor and weak and blind;\nI am counting all but dross;\nI shall full salvation find.\n\n[Refrain]\nI am trusting, Lord, in Thee,\nDear Lamb of Calvary,\nHumbly at the cross I bow;\nSave me, Jesus, save me now.\n\n2.\nLong my heart has sigh'd for Thee;\nLong has evil dwelt within;\nJesus sweetly speaks to me,\n\"I will cleanse you from all sin.\"\n\n[Refrain]\nI am trusting, Lord, in Thee,\nDear Lamb of Calvary,\nHumbly at the cross I bow;\nSave me, Jesus, save me now.\n\n3.\nHere I give my all to Thee;\nFriends and time and earthly store,\nSoul and body Thine to be,\nWholely Thine forevermore.\n\n[Refrain]\nI am trusting, Lord, in Thee,\nDear Lamb of Calvary,\nHumbly at the cross I bow;\nSave me, Jesus, save me now.\n\n4.\nIn the promises I trust;\nNow I feel the blood applied;\nI am prostrate in the dust;\nI with Christ am crucified.\n\n[Refrain]\nI am trusting, Lord, in Thee,\nDear Lamb of Calvary,\nHumbly at the cross I bow;\nSave me, Jesus, save me now.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.8911192417144775,
-    "timestamp": "2025-10-30T17:23:27.954593",
+    "filename": "214.png",
     "image_path": "merge/214.png",
-    "filename": "214.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.8911192417144775,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:23:27.954593"
   }
 }

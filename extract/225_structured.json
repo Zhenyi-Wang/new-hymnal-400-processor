@@ -7,15 +7,15 @@
   "theme": "Devotional > Repentance and Rebirth",
   "lyrics_author": "Charlotte Elliott 1840",
   "music_author": "William B. Bradbury 1849",
-  "lyrics": "1.\nJust as I am, without one plea\nBut that Thy blood was shed for me,\nAnd that Thou bidd'st me come to Thee,\nO Lamb of God, I come, I come!\n\n2.\nJust as I am, and waiting not\nTo rid my soul of one dark blot,\nTo Thee, whose blood can cleanse each spot,\nO Lamb of God, I come, I come!\n\n3.\nJust as I am, though tossed about\nWith many a conflict, many a doubt,\nFightings and fears within, without,\nO Lamb of God, I come, I come!\n\n4.\nJust as I am, Thou wilt receive,\nWilt welcome, pardon, cleanse, relieve;\nBecause Thy promise I believe,\nO Lamb of God, I come, I come!\n\n5.\nJust as I am, Thy love unknown\nHath broken every barrier down;\nNow, to be Thine, yea, Thine alone,\nO Lamb of God, I come, I come!\n\n(Amen)",
+  "lyrics": "1.\nJust as I am, without one plea\nBut that Thy blood was shed for me,\nAnd that Thou bidd'st me come to Thee,\nO Lamb of God, I come, I come!\n\n2.\nJust as I am, and waiting not\nTo rid my soul of one dark blot,\nTo Thee, whose blood can cleanse each spot,\nO Lamb of God, I come, I come!\n\n3.\nJust as I am, though tossed about\nWith many a conflict, many a doubt,\nFightings and fears within, without,\nO Lamb of God, I come, I come!\n\n4.\nJust as I am, Thou wilt receive,\nWilt welcome, pardon, cleanse, relieve;\nBecause Thy promise I believe,\nO Lamb of God, I come, I come!\n\n5.\nJust as I am, Thy love unknown\nHath broken ev'ry barrier down;\nNow, to be Thine, yea, Thine alone,\nO Lamb of God, I come, I come!\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.0910303592681885,
-    "timestamp": "2025-10-30T17:24:35.565189",
+    "filename": "225.png",
     "image_path": "merge/225.png",
-    "filename": "225.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.0910303592681885,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:24:35.565189"
   }
 }

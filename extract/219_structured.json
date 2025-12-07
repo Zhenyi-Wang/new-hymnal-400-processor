@@ -7,15 +7,15 @@
   "theme": "Devotional > Repentance and Rebirth",
   "lyrics_author": "Will L. Thompson 1882",
   "music_author": "Will L. Thompson 1882",
-  "lyrics": "1.\nSoftly and tenderly Jesus is calling,\nCalling for you and for me;\nSee, on the portals He's waiting and watching,\nWatching for you and for me!\n\n[Refrain]\n\"Come home! come home!\nYe who are weary, come home!\"\nEarnestly, tenderly, Jesus is calling,\nCalling, O sinner, \"come home!\"\n\n2.\nWhy should we tarry when Jesus is pleading,\nPleading for you and for me?\nWhy should we linger and heed not His mercies,\nMercies for you and for me?\n\n[Refrain]\n\"Come home! come home!\nYe who are weary, come home!\"\nEarnestly, tenderly, Jesus is calling,\nCalling, O sinner, \"come home!\"\n\n3.\nOh! for the wonderful love He has promised,\nPromised for you and for me!\nThough we have sinned, He has mercy and pardon,\nPardon for you and for me!\n\n[Refrain]\n\"Come home! come home!\nYe who are weary, come home!\"\nEarnestly, tenderly, Jesus is calling,\nCalling, O sinner, \"come home!\"\n\n(Amen)",
+  "lyrics": "1.\nSoftly and tenderly Jesus is calling,\nCalling for you and for me;\nSee, on the portals He's waiting and watching,\nWatching for you and for me!\n\n[Refrain]\n\"Come home! come home!\nYe who are weary, come home!\"\nEarnestly, tenderly, Jesus is calling,\nCalling, O sinner, \"come home!\"\n\n2.\nWhy should we tarry when Jesus is pleading,\nPleading for you and for me?\nWhy should we linger and heed not His mercies,\nMercies for you and for me?\n\n[Refrain]\n\"Come home! come home!\nYe who are weary, come home!\"\nEarnestly, tenderly, Jesus is calling,\nCalling, O sinner, \"come home!\"\n\n3.\nOh! for the wonderful love He has promised,\nPromised for you and for me!\nTho' we have sinned, He has mercy and pardon,\nPardon for you and for me!\n\n[Refrain]\n\"Come home! come home!\nYe who are weary, come home!\"\nEarnestly, tenderly, Jesus is calling,\nCalling, O sinner, \"come home!\"\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 9.279885053634644,
-    "timestamp": "2025-10-30T17:23:59.240630",
+    "filename": "219.png",
     "image_path": "merge/219.png",
-    "filename": "219.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 9.279885053634644,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:23:59.240630"
   }
 }

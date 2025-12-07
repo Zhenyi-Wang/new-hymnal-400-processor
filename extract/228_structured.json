@@ -7,15 +7,15 @@
   "theme": "Devotional > Repentance and Rebirth",
   "lyrics_author": "Ke-wei Chen 1981\ntr. Xian-ying Shen 1990",
   "music_author": "Ke-wei Chen 1981\nharm. Yi-lin Sun 1981",
-  "lyrics": "1.\nCleanse Thou this heart of mine,\nCast all my sins away,\nWashed in Thy precious blood,\nBe pardoned then I may.\nJesus gives me new birth,\nHow peaceful and how gay!\nSure, God will keep and guide,\nTill seeing Him that day.\n\n2.\nCleanse Thou this heart of mine,\nAs lamp up on my way,\nThy Word I'll meditate,\nBy manna giv'n each day.\nTo live as salt, as light,\nI therefore watch and pray.\nSure, God will keep and guide,\nTill seeing Him that day.\n\n3.\nCleanse Thou this heart of mine,\nWherein do come and stay,\nLet it Thy temple be,\nThat thro' this life I may\nGlorify God, loving all,\nTill seeing Him that day.\nSure, God will keep and guide,\nTill seeing Him that day.\n\n(Amen)",
+  "lyrics": "1.\nCleanse Thou this heart of mine,\nCast all my sins away,\nWashed in Thy precious blood,\nBe pardon'd then I may.\nJesus gives me new birth,\nHow peaceful and how gay!\nSure, God will keep and guide,\nTill seeing Him that day.\n\n2.\nCleanse Thou this heart of mine,\nAs lamp up on my way,\nThy Word I'll meditate,\nBy manna giv'n each day.\nTo live as salt, as light,\nI therefore watch and pray.\nSure, God will keep and guide,\nTill seeing Him that day.\n\n3.\nCleanse Thou this heart of mine,\nWherein do come and stay,\nLet it Thy temple be,\nThat thro' this life I may\nGlorify God, loving all,\nTill seeing Him that day.\nSure, God will keep and guide,\nTill seeing Him that day.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 5.511274099349976,
-    "timestamp": "2025-10-30T17:24:53.580251",
+    "filename": "228.png",
     "image_path": "merge/228.png",
-    "filename": "228.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 5.511274099349976,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:24:53.580251"
   }
 }

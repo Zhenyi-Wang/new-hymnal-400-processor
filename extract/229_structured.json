@@ -7,15 +7,15 @@
   "theme": "Devotional > Repentance and Rebirth",
   "lyrics_author": "James Nicholson 1872",
   "music_author": "William G. Fischer 1872",
-  "lyrics": "1.\nLord Jesus, I long to be perfectly whole;\nI want Thee for ever to live in my soul;\nBreak down every idol, cast out every foe;\nNow wash me, and I shall be whiter than snow.\n\n[Refrain]\nWhiter than snow, yes, whiter than snow;\nNow wash me, and I shall be whiter than snow.\n\n2.\nLord Jesus, look down from Thy throne in the skies,\nAnd help me to make a complete sacrifice;\nI give up myself, and whatever I know:\nNow wash me, and I shall be whiter than snow.\n\n[Refrain]\nWhiter than snow, yes, whiter than snow;\nNow wash me, and I shall be whiter than snow.\n\n3.\nLord Jesus, for this I most humbly entreat;\nI wait, blessed Lord, at Thy crucified feet,\nBy faith, for my cleansing I see Thy blood flow:\nNow wash me, and I shall be whiter than snow.\n\n[Refrain]\nWhiter than snow, yes, whiter than snow;\nNow wash me, and I shall be whiter than snow.\n\n4.\nLord Jesus, Thou knowest I patiently wait;\nCome now, and within me a new heart create;\nTo those who have sought Thee, Thou never saidst No:\nNow wash me, and I shall be whiter than snow.\n\n[Refrain]\nWhiter than snow, yes, whiter than snow;\nNow wash me, and I shall be whiter than snow.\n\n(Amen)",
+  "lyrics": "1.\nLord Jesus, I long to be perfectly whole;\nI want Thee forever to live in my soul;\nBreak down ev'ry idol, cast out ev'ry foe;\nNow wash me, and I shall be whiter than snow.\n\n[Refrain]\nWhiter than snow, yes, whiter than snow;\nNow wash me, and I shall be whiter than snow.\n\n2.\nLord Jesus, look down from Thy throne in the skies,\nAnd help me to make a complete sacrifice;\nI give up myself, and whatever I know:\nNow wash me, and I shall be whiter than snow.\n\n[Refrain]\nWhiter than snow, yes, whiter than snow;\nNow wash me, and I shall be whiter than snow.\n\n3.\nLord Jesus, for this I most humbly entreat;\nI wait, blessed Lord, at Thy crucified feet,\nBy faith, for my cleansing I see Thy blood flow:\nNow wash me, and I shall be whiter than snow.\n\n[Refrain]\nWhiter than snow, yes, whiter than snow;\nNow wash me, and I shall be whiter than snow.\n\n4.\nLord Jesus, Thou knowest I patiently wait;\nCome now, and within me a new heart create;\nTo those who have sought Thee, Thou never saidst No:\nNow wash me, and I shall be whiter than snow.\n\n[Refrain]\nWhiter than snow, yes, whiter than snow;\nNow wash me, and I shall be whiter than snow.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 8.345683813095093,
-    "timestamp": "2025-10-30T17:25:01.926333",
+    "filename": "229.png",
     "image_path": "merge/229.png",
-    "filename": "229.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 8.345683813095093,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:25:01.926333"
   }
 }

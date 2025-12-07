@@ -10,12 +10,12 @@
   "lyrics": "1.\nAh, what shame I have to bear,\nFor I left my home,\nTo pursue an empty dream,\nSpent my life in vain!\n\n2.\nIn this hut I sleep and wake,\nTaking care of swine;\nNo one has pity on me:\nLoud blows the chilly wind.\n\n3.\nTattered sleeves are wet with dew\nWhen I think of home.\nWaking from my foolish dreams,\nTo my home I'll go.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 4.079622507095337,
-    "timestamp": "2025-10-30T17:23:49.960341",
+    "filename": "218.png",
     "image_path": "merge/218.png",
-    "filename": "218.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 4.079622507095337,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:23:49.960341"
   }
 }

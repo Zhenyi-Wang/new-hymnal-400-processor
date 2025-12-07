@@ -10,12 +10,12 @@
   "lyrics": "1.\nPass me not, O gentle Saviour,\nHear my humble cry;\nWhile on others Thou art calling,\nDo not pass me by.\n\n[Refrain]\nSaviour, Saviour, Hear my humble cry;\nWhile on others Thou art calling,\nDo not pass me by.\n\n2.\nLet me at Thy throne of mercy\nFind a sweet relief;\nKneeling there in deep contrition,\nHelp my unbelief.\n\n[Refrain]\nSaviour, Saviour, Hear my humble cry;\nWhile on others Thou art calling,\nDo not pass me by.\n\n3.\nTrusting only in Thy merit,\nWould I seek Thy face;\nHeal my wounded broken spirit,\nSave me by Thy grace.\n\n[Refrain]\nSaviour, Saviour, Hear my humble cry;\nWhile on others Thou art calling,\nDo not pass me by.\n\n4.\nThou the spring of all my comfort,\nMore than life to me;\nWhom have I on earth beside Thee?\nWhom in heav'n but Thee?\n\n[Refrain]\nSaviour, Saviour, Hear my humble cry;\nWhile on others Thou art calling,\nDo not pass me by.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 5.747326374053955,
-    "timestamp": "2025-10-30T17:24:48.068581",
+    "filename": "227.png",
     "image_path": "merge/227.png",
-    "filename": "227.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 5.747326374053955,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:24:48.068581"
   }
 }
