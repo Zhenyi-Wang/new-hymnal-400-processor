@@ -10,12 +10,12 @@
   "lyrics": "1.\nI hear Thy welcome voice\nThat calls me, Lord, to Thee,\nFor cleansing in Thy precious blood\nThat flowed on Calvary.\n\n[Refrain]\nI am coming, Lord!\nComing now to Thee!\nWash me, cleanse me, in the blood\nThat flowed on Calvary!\n\n2.\nTho' coming weak and vile,\nThou dost my strength assure:\nThou dost my vileness fully cleanse,\nTill spotless all, and pure.\n\n[Refrain]\nI am coming, Lord!\nComing now to Thee!\nWash me, cleanse me, in the blood\nThat flowed on Calvary!\n\n3.\n'Tis Jesus calls me on\nTo perfect faith and love,\nTo perfect hope, and peace, and trust,\nFor earth and heav'n above.\n\n[Refrain]\nI am coming, Lord!\nComing now to Thee!\nWash me, cleanse me, in the blood\nThat flowed on Calvary!\n\n4.\n'Tis Jesus who confirms\nThe blessed work within,\nBy adding grace to welcome grace,\nWhere reign'd the pow'r of sin.\n\n[Refrain]\nI am coming, Lord!\nComing now to Thee!\nWash me, cleanse me, in the blood\nThat flowed on Calvary!\n\n5.\nAnd He assurance gives\nTo loyal hearts and true,\nThat ev'ry promise is fulfilled\nTo those who hear and do.\n\n[Refrain]\nI am coming, Lord!\nComing now to Thee!\nWash me, cleanse me, in the blood\nThat flowed on Calvary!\n\n6.\nAll hail! atoning blood!\nAll hail! redeeming grace!\nAll hail! the gift of Christ our Lord,\nOur strength and righteousness.\n\n[Refrain]\nI am coming, Lord!\nComing now to Thee!\nWash me, cleanse me, in the blood\nThat flowed on Calvary!\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 5.245891094207764,
-    "timestamp": "2025-10-30T17:23:00.630052",
+    "filename": "210.png",
     "image_path": "merge/210.png",
-    "filename": "210.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 5.245891094207764,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:23:00.630052"
   }
 }

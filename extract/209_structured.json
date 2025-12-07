@@ -10,12 +10,12 @@
   "lyrics": "1.\nI come to the garden alone,\nWhile the dew is still on the roses;\nAnd the voice I hear, falling on my ear,\nThe Son of God discloses.\n\n[Refrain]\nAnd He walks with me, and He talks with me,\nAnd He tells me I am His own;\nAnd the joy we share as we tarry there,\nNone other has ever known.\n\n2.\nHe speaks, and the sound of His voice\nIs so sweet the birds hush their singing,\nAnd the melody that He gave to me,\nWithin my heart is ringing.\n\n[Refrain]\nAnd He walks with me, and He talks with me,\nAnd He tells me I am His own;\nAnd the joy we share as we tarry there,\nNone other has ever known.\n\n3.\nI'd stay in the garden with Him\nThough the night around me be falling,\nBut He bids me go; thro' the voice of woe,\nHis voice to me is calling.\n\n[Refrain]\nAnd He walks with me, and He talks with me,\nAnd He tells me I am His own;\nAnd the joy we share as we tarry there,\nNone other has ever known.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 9.931488752365112,
-    "timestamp": "2025-10-30T17:22:55.383515",
+    "filename": "209.png",
     "image_path": "merge/209.png",
-    "filename": "209.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 9.931488752365112,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:22:55.383515"
   }
 }

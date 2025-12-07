@@ -7,15 +7,15 @@
   "theme": "Devotional > Holy Scripture and Prayer",
   "lyrics_author": "Original Philip P. Bliss 1838-1876\ntr. from Chinese Bettie A. Ricketson\nand Warren Yang 1976",
   "music_author": "Philip P. Bliss 1838-1876",
-  "lyrics": "1.\nIn the Bible we all can see,\nGod's love for man made plain.\nJesus' blood shed on Calvary,\nCleanses from every stain.\nAll by the Father given,\nIn heaven planted deep,\nNow in faith believing,\nWords of life receiving,\nBeautiful words, wonderful words,\nWonderful words of life;\nBeautiful words, wonderful words,\nWonderful words of life.\n\n[Refrain]\nBeautiful words, wonderful words,\nWonderful words of life;\nBeautiful words, wonderful words,\nWonderful words of life.\n\n2.\nGod's great promises in His Word,\nWill lead me into heav'n.\nThis my song, and my light, my life,\nAll by the Father given,\nIn heaven planted deep,\nNow in faith believing,\nWords of life receiving,\nBeautiful words, wonderful words,\nWonderful words of life;\nBeautiful words, wonderful words,\nWonderful words of life.\n\n[Refrain]\nBeautiful words, wonderful words,\nWonderful words of life;\nBeautiful words, wonderful words,\nWonderful words of life.\n\n3.\nGod the Lord's word is full of power,\nHis promises He'll keep;\nFiner than gold or honey sweet,\nAll by the Father given,\nIn heaven planted deep,\nNow in faith believing,\nWords of life receiving,\nBeautiful words, wonderful words,\nWonderful words of life;\nBeautiful words, wonderful words,\nWonderful words of life.\n\n[Refrain]\nBeautiful words, wonderful words,\nWonderful words of life;\nBeautiful words, wonderful words,\nWonderful words of life.\n\n4.\nLead me, daily, to search the word,\nI would God's will obey;\nGuide, O Spirit, into the truth,\nThat I may know the way.\nAll by the Father given,\nIn heaven planted deep,\nNow in faith believing,\nWords of life receiving,\nBeautiful words, wonderful words,\nWonderful words of life;\nBeautiful words, wonderful words,\nWonderful words of life.\n\n[Refrain]\nBeautiful words, wonderful words,\nWonderful words of life;\nBeautiful words, wonderful words,\nWonderful words of life.\n\n(Amen)",
+  "lyrics": "1.\nIn the Bible we all can see,\nGod's love for man made plain.\nJesus' blood shed on Calvary,\nCleanses from every stain.\n\n[Refrain]\nNow in faith believing,\nWords of life receiving,\nBeautiful words, wonderful words,\nWonderful words of life;\nBeautiful words, wonderful words,\nWonderful words of life.\n\n2.\nGod's great promises in His Word,\nWill lead me into heav'n.\nThis my song, and my light, my life,\nAll by the Father giv'n,\n\n[Refrain]\nNow in faith believing,\nWords of life receiving,\nBeautiful words, wonderful words,\nWonderful words of life;\nBeautiful words, wonderful words,\nWonderful words of life.\n\n3.\nGod the Lord's word is full of power,\nHis promises He'll keep;\nFiner than gold or honey sweet,\nIn heaven planted deep,\n\n[Refrain]\nNow in faith believing,\nWords of life receiving,\nBeautiful words, wonderful words,\nWonderful words of life;\nBeautiful words, wonderful words,\nWonderful words of life.\n\n4.\nLead me, daily, to search the word,\nI would God's will obey;\nGuide, O Spirit, into the truth,\nThat I may know the way.\n\n[Refrain]\nNow in faith believing,\nWords of life receiving,\nBeautiful words, wonderful words,\nWonderful words of life;\nBeautiful words, wonderful words,\nWonderful words of life.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.036700487136841,
-    "timestamp": "2025-10-30T17:21:36.114112",
+    "filename": "197.png",
     "image_path": "merge/197.png",
-    "filename": "197.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.036700487136841,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:21:36.114112"
   }
 }

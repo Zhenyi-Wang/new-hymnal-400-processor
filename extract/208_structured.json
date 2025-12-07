@@ -7,15 +7,15 @@
   "theme": "Devotional > Holy Scripture and Prayer",
   "lyrics_author": "Yi-fan Shen 1982\ntr. Xian-ying Shen 1987\nalt. Ivy Balchin 1996",
   "music_author": "Lü-ming Hong 1982",
-  "lyrics": "1.\nHelp me to pray, O Lord,\nCalm Thou my fret and fear;\nFervently wait before my Lord,\nFor Thou art ever near.\nPray and give thanks for all the world,\nIn boundless happiness.\nTo be humble as Spirit guides,\nStep by step truth to find.\nNevertheless, let not my will,\nBut Thine be done, I pray.\nRun, not be weary; walk, not faint,\nTestify far and nigh.\n\n2.\nFill my heart with Thy love,\nO'ercome my selfishness;\nFervently wait before my Lord,\nFor Thou art ever near.\nPray and give thanks for all the world,\nIn boundless happiness.\nTo be humble as Spirit guides,\nStep by step truth to find.\nNevertheless, let not my will,\nBut Thine be done, I pray.\nRun, not be weary; walk, not faint,\nTestify far and nigh.\n\n3.\nSend out Thy light, O Lord,\nOpen my heart and mind\nFervently wait before my Lord,\nFor Thou art ever near.\nPray and give thanks for all the world,\nIn boundless happiness.\nTo be humble as Spirit guides,\nStep by step truth to find.\nNevertheless, let not my will,\nBut Thine be done, I pray.\nRun, not be weary; walk, not faint,\nTestify far and nigh.\n\n4.\nFollow Jesus' footsteps,\nLike Him God's will obey;\nFervently wait before my Lord,\nFor Thou art ever near.\nPray and give thanks for all the world,\nIn boundless happiness.\nTo be humble as Spirit guides,\nStep by step truth to find.\nNevertheless, let not my will,\nBut Thine be done, I pray.\nRun, not be weary; walk, not faint,\nTestify far and nigh.\n\n5.\nHelp me to pray, O Lord,\nAs eagles mount up high;\nFervently wait before my Lord,\nFor Thou art ever near.\nPray and give thanks for all the world,\nIn boundless happiness.\nTo be humble as Spirit guides,\nStep by step truth to find.\nNevertheless, let not my will,\nBut Thine be done, I pray.\nRun, not be weary; walk, not faint,\nTestify far and nigh.\n\n(Amen)",
+  "lyrics": "1.\nHelp me to pray, O Lord,\nCalm Thou my fret and fear;\nFervently wait before my Lord,\nFor Thou art ever near.\nFervently wait before my Lord,\nFor Thou art ever near.\n\n2.\nFill my heart with Thy love,\nO'ercome my selfishness;\nPray and give thanks for all the world,\nIn boundless happiness.\nPray and give thanks for all the world,\nIn boundless happiness.\n\n3.\nSend out Thy light, O Lord,\nOpen my heart and mind\nTo be humble as Spirit guides,\nStep by step truth to find.\nTo be humble as Spirit guides,\nStep by step truth to find.\n\n4.\nFollow Jesus' footsteps,\nLike Him God's will obey;\nNevertheless, let not my will,\nBut Thine be done, I pray.\nNevertheless, let not my will,\nBut Thine be done, I pray.\n\n5.\nHelp me to pray, O Lord,\nAs eagles mount up high;\nRun, not be weary; walk, not faint,\nTestify far and nigh.\nRun, not be weary; walk, not faint,\nTestify far and nigh.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 5.465227127075195,
-    "timestamp": "2025-10-30T17:22:45.451634",
+    "filename": "208.png",
     "image_path": "merge/208.png",
-    "filename": "208.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 5.465227127075195,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:22:45.451634"
   }
 }
