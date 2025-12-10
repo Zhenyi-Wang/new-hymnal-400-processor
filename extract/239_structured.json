@@ -10,12 +10,12 @@
   "lyrics": "1.\nJesus loves me! this I know,\nFor the Bible tells me so;\nLittle ones to Him belong;\nThey are weak, but He is strong.\n\n[Refrain]\nYes, Jesus loves me,\nYes, Jesus loves me,\nYes, Jesus loves me,\nThe Bible tells me so.\n\n2.\nJesus loves me! He who died\nHeaven's gate to open wide;\nHe will wash away my sin,\nLet His little child come in.\n\n[Refrain]\nYes, Jesus loves me,\nYes, Jesus loves me,\nYes, Jesus loves me,\nThe Bible tells me so.\n\n3.\nJesus loves me still,\nThough I'm very weak and ill;\nFrom His shining throne on high,\nComes to watch me where I lie.\n\n[Refrain]\nYes, Jesus loves me,\nYes, Jesus loves me,\nYes, Jesus loves me,\nThe Bible tells me so.\n\n4.\nJesus loves me! He will stay\nClose beside me all the way;\nIf I love Him, when I die\nHe will take me home on high.\n\n[Refrain]\nYes, Jesus loves me,\nYes, Jesus loves me,\nYes, Jesus loves me,\nThe Bible tells me so.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 5.121821165084839,
-    "timestamp": "2025-10-30T17:26:06.294132",
+    "filename": "239.png",
     "image_path": "merge/239.png",
-    "filename": "239.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 5.121821165084839,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:26:06.294132"
   }
 }

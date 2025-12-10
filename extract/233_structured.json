@@ -7,15 +7,15 @@
   "theme": "Devotional > Gracious Love of our Lord",
   "lyrics_author": "Christopher Wordsworth 1863",
   "music_author": "John Bacchus Dykes 1875",
-  "lyrics": "1.\nO Lord of heaven and earth and sea,\nTo Thee all praise and glory be!\nHow shall we show our love to Thee,\nWho givest all?\n\n2.\nThe golden sunshine, vernal air,\nSweet flow'rs, and fruit Thy love declare;\nWhen harvests ripen, Thou art there,\nWho givest all!\n\n3.\nFor peaceful homes and healthful days,\nFor all the blessings earth display;\nWe owe Thee thankful praise,\nWho givest all!\n\n4.\nFor souls redeemed, for sins forgiven,\nFor means of grace and hopes of heav'n;\nWhat can to Thee, O Lord, be giv'n,\nWho givest all?\n\n5.\nWe lose what on ourselves we spend,\nWe have as treasure without end,\nWhat ever, Lord, to Thee we lend,\nWho givest all!\n\n6.\nTo Thee, from whom we all derive\nOur life, our gifts, our power to give:\nO may we ever with Thee live,\nWho givest all!\n\n(Amen)",
+  "lyrics": "1.\nO Lord of heav'n and earth and sea,\nTo Thee all praise and glory be!\nHow shall we show our love to Thee,\nWho givest all?\n\n2.\nThe golden sunshine, vernal air,\nSweet flow'rs, and fruit Thy love declare;\nWhen harvests ripen, Thou art there,\nWho givest all!\n\n3.\nFor peaceful homes and healthful days,\nFor all the blessings earth display;\nWe owe Thee thankfulness and praise,\nWho givest all!\n\n4.\nFor souls redeemed, for sins forgiv'n,\nFor means of grace and hopes of heav'n;\nWhat can to Thee, O Lord, be giv'n,\nWho givest all?\n\n5.\nWe lose what on ourselves we spend,\nWe have as treasure without end,\nWhat ever, Lord, to Thee we lend,\nWho givest all!\n\n6.\nTo Thee, from whom we all derive\nOur life, our gifts, our power to give:\nO may we ever with Thee live,\nWho givest all!\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 4.787459135055542,
-    "timestamp": "2025-10-30T17:25:27.618008",
+    "filename": "233.png",
     "image_path": "merge/233.png",
-    "filename": "233.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 4.787459135055542,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:25:27.618008"
   }
 }
