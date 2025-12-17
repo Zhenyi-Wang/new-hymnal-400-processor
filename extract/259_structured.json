@@ -7,15 +7,15 @@
   "theme": "Devotional > Following Divine Guidance",
   "lyrics_author": "Fanny J. Crosby 1875",
   "music_author": "Robert Lowry 1875",
-  "lyrics": "1.\nAll the way my Saviour leads me;\nWhat have I to ask beside?\nCan I doubt His tender mercy,\nWho thro' life has been my guide?\nHeavenly peace, divinest comfort,\nHere by faith in Him to dwell!\nFor I know what-e'er befall me,\nJesus doeth all things well;\nFor I know what-e'er befall me,\nJesus doeth all things well.\n\n2.\nAll the way my Saviour leads me,\nCheers each winding path I tread,\nGives me grace for ev'ry trial,\nFeeds me with the living bread:\nTho' my weary steps may falter,\nAnd my soul a-thirst may be,\nGushing from the Rock before me,\nLo! a spring of joy I see;\nGushing from the Rock before me,\nLo! a spring of joy I see.\n\n3.\nAll the way my Saviour leads me,\nOh, the fullness of His love!\nPerfect rest to me is promised\nIn my Father's house above:\nWhen my spirit, cloth'd immortal,\nWings its flight to realms of day,\nThis my song thro' endless ages:\nJesus led me all the way;\nThis my song thro' endless ages:\nJesus led me all the way.\n\n(Amen)",
+  "lyrics": "1.\nAll the way my Saviour leads me;\nWhat have I to ask beside?\nCan I doubt His tender mercy,\nWho thro' life has been my guide?\nHeav'nly peace, divinest comfort,\nHere by faith in Him to dwell!\nFor I know whate'er befall me,\nJesus doeth all things well;\nFor I know whate'er befall me,\nJesus doeth all things well.\n\n2.\nAll the way my Saviour leads me,\nCheers each winding path I tread,\nGives me grace for ev'ry trial,\nFeeds me with the living bread:\nTho' my weary steps may falter,\nAnd my soul a-thirst may be,\nGushing from the Rock before me,\nLo! a spring of joy I see;\nGushing from the Rock before me,\nLo! a spring of joy I see.\n\n3.\nAll the way my Saviour leads me,\nOh, the fullness of His love!\nPerfect rest to me is promis'd\nIn my Father's house above:\nWhen my spirit, cloth'd immortal,\nWings its flight to realms of day,\nThis my song thro' endless ages:\nJesus led me all the way;\nThis my song thro' endless ages:\nJesus led me all the way.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 5.924702405929565,
-    "timestamp": "2025-10-30T17:28:20.758883",
+    "filename": "259.png",
     "image_path": "merge/259.png",
-    "filename": "259.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 5.924702405929565,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:28:20.758883"
   }
 }

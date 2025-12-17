@@ -7,15 +7,15 @@
   "theme": "Devotional > Gracious Love of our Lord",
   "lyrics_author": "George O. Webster 1866-1942",
   "music_author": "Charles H. Gabriel 1856-1932",
-  "lyrics": "1.\nI need Jesus: my need I now confess,\nNo Friend like Him in times of deep distress;\nFriend to guide when paths of life are dim;\nI need Jesus: the need I gladly own,\nThough some may bear their load alone, Yet I need\nJesus:\n\n[Refrain]\nJesus, I need Jesus, I need Jesus,\nI need Jesus every day.\nNeed Him in the sunshine hour,\nNeed Him when the storm clouds lower,\nEvery day along my way,\nYes, I need Jesus.\n\n2.\nI need Jesus: I need a Friend like Him.\nA Friend like Him—He is the sinners' Friend.\nI need Jesus: when foes my soul assail,\nAlone, I know I can but fail. So I need\nJesus:\n\n[Refrain]\nJesus, I need Jesus, I need Jesus,\nI need Jesus every day.\nNeed Him in the sunshine hour,\nNeed Him when the storm clouds lower,\nEvery day along my way,\nYes, I need Jesus.\n\n3.\nI need Jesus: I need Him to the end.\nNo one like Him is the sinners' Friend.\nI need Jesus: no other Friend will do,\nSo constant, kind, so strong and true—Yes, I need\nJesus:\n\n[Refrain]\nJesus, I need Jesus, I need Jesus,\nI need Jesus every day.\nNeed Him in the sunshine hour,\nNeed Him when the storm clouds lower,\nEvery day along my way,\nYes, I need Jesus.\n\n(Amen)",
+  "lyrics": "1.\nI need Jesus: my need I now confess,\nNo Friend like Him in times of deep distress;\nI need Jesus: the need I gladly own,\nThough some may bear their load alone, Yet I need Jesus.\n\n[Refrain]\nI need Jesus, I need Jesus,\nI need Jesus ev'ry day.\nNeed Him in the sunshine hour,\nNeed Him when the storm clouds lower,\nEv'ry day along my way,\nYes, I need Jesus.\n\n2.\nI need Jesus: I need a Friend like Him.\nFriend to guide when paths of life are dim;\nI need Jesus: when foes my soul assail,\nAlone, I know I can but fail. So I need Jesus.\n\n[Refrain]\nI need Jesus, I need Jesus,\nI need Jesus ev'ry day.\nNeed Him in the sunshine hour,\nNeed Him when the storm clouds lower,\nEv'ry day along my way,\nYes, I need Jesus.\n\n3.\nI need Jesus: I need Him to the end.\nNo one like Him - He is the sinners' Friend.\nI need Jesus: no other Friend will do,\nSo constant, kind, so strong and true - Yes, I need Jesus.\n\n[Refrain]\nI need Jesus, I need Jesus,\nI need Jesus ev'ry day.\nNeed Him in the sunshine hour,\nNeed Him when the storm clouds lower,\nEv'ry day along my way,\nYes, I need Jesus.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 7.406093120574951,
-    "timestamp": "2025-10-30T17:26:41.720332",
+    "filename": "244.png",
     "image_path": "merge/244.png",
-    "filename": "244.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 7.406093120574951,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:26:41.720332"
   }
 }

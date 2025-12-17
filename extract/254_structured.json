@@ -7,15 +7,15 @@
   "theme": "Devotional > Gracious Love of our Lord",
   "lyrics_author": "William R. Featherstone 1846-1873",
   "music_author": "Adoniram J. Gordon 1876",
-  "lyrics": "1.\nMy Jesus, I love Thee, I know Thou art mine;\nFor Thee, all the follies of sin I resign;\nMy gracious Redeemer, my Saviour art Thou;\nIf ever I loved Thee, my Jesus, 'tis now.\n\n2.\nI love Thee, because Thou hast first loved me,\nAnd purchased my pardon on Calvary's tree;\nI love Thee for wearing the thorns on Thy brow;\nIf ever I loved Thee, my Jesus, 'tis now.\n\n3.\nI'll love Thee in life, I will love Thee in death,\nAnd praise Thee as long as Thou lendest me breath;\nAnd say when the death-dew lies cold on my brow;\nIf ever I loved Thee, my Jesus, 'tis now.\n\n4.\nIn mansions of glory and endless delight,\nI'll ever adore Thee in heaven so bright;\nI'll sing with the glittering crown on my brow;\nIf ever I loved Thee, my Jesus, 'tis now.\n\n(Amen)",
+  "lyrics": "1.\nMy Jesus, I love Thee, \nI know Thou art mine;\nFor Thee, all the follies \nof sin I resign;\nMy gracious Redeemer, \nmy Saviour art Thou;\nIf ever I loved Thee, \nmy Jesus, 'tis now.\n\n2.\nI love Thee, because Thou \nhast first loved me,\nAnd purchased my pardon \non Calvary's tree;\nI love Thee for wearing \nthe thorns on Thy brow;\nIf ever I loved Thee, \nmy Jesus, 'tis now.\n\n3.\nI'll love Thee in life, I \nwill love Thee in death,\nAnd praise Thee as long as \nThou lendest me breath;\nAnd say when the death-dew \nlies cold on my brow;\nIf ever I loved Thee, \nmy Jesus, 'tis now.\n\n4.\nIn mansions of glory \nand endless delight,\nI'll ever adore Thee \nin heaven so bright;\nI'll sing with the glitter-\ning crown on my brow;\nIf ever I loved Thee, \nmy Jesus, 'tis now.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 8.530700922012329,
-    "timestamp": "2025-10-30T17:27:49.373587",
+    "filename": "254.png",
     "image_path": "merge/254.png",
-    "filename": "254.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 8.530700922012329,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:27:49.373587"
   }
 }

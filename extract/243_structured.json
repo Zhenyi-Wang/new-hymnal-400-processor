@@ -7,15 +7,15 @@
   "theme": "Devotional > Gracious Love of our Lord",
   "lyrics_author": "Albert B. Simpson 1843-1919",
   "music_author": "Anonymous, alt.",
-  "lyrics": "1.\nJesus only is our message,\nJesus all our theme shall be;\nJesus only is our Saviour,\nAll our guilt He bore away,\nWe will lift up Jesus ever,\nJesus only will we see.\nAll our righteousness He gives us,\nAll our strength from day to day.\n\n[Refrain]\nJesus only, Jesus ever,\nJesus all in all we sing,\nSaviour, Healer and Sanctifier,\nGlorious Lord and coming King.\n\n2.\nJesus only is our Saviour,\nAll our guilt He bore away,\nJesus only is our Sanctifier,\nCleansing us from self and sin,\nAnd with all His Spirit's fullness,\nFilling all our hearts within.\n\n[Refrain]\nJesus only, Jesus ever,\nJesus all in all we sing,\nSaviour, Healer and Sanctifier,\nGlorious Lord and coming King.\n\n3.\nJesus is our Sanctifier,\nCleansing us from self and sin,\nBut 'twill still be Jesus only,\nJesus ever all in all.\n\n[Refrain]\nJesus only, Jesus ever,\nJesus all in all we sing,\nSaviour, Healer and Sanctifier,\nGlorious Lord and coming King.\n\n4.\nAnd for Jesus we are waiting,\nListening for the advent call;\nBut 'twill still be Jesus only,\nJesus ever all in all.\n\n[Refrain]\nJesus only, Jesus ever,\nJesus all in all we sing,\nSaviour, Healer and Sanctifier,\nGlorious Lord and coming King.\n\n(Amen)",
+  "lyrics": "1.\nJesus only is our message,\nJesus all our theme shall be;\nWe will lift up Jesus ever,\nJesus only will we see.\n\n[Refrain]\nJesus only, Jesus ever,\nJesus all in all we sing,\nSaviour, Healer and Sanctifier,\nGlorious Lord and coming King.\n\n2.\nJesus only is our Saviour,\nAll our guilt He bore away,\nAll our righeousness He gives us,\nAll our strength from day to day.\n\n[Refrain]\nJesus only, Jesus ever,\nJesus all in all we sing,\nSaviour, Healer and Sanctifier,\nGlorious Lord and coming King.\n\n3.\nJesus is our Sanctifier,\nCleansing us from self and sin,\nAnd with all His Spirit's fullness,\nFilling all our hearts within.\n\n[Refrain]\nJesus only, Jesus ever,\nJesus all in all we sing,\nSaviour, Healer and Sanctifier,\nGlorious Lord and coming King.\n\n4.\nAnd for Jesus we are waiting,\nList'ning for the advent call;\nBut 'twill still be Jesus only,\nJesus ever all in all.\n\n[Refrain]\nJesus only, Jesus ever,\nJesus all in all we sing,\nSaviour, Healer and Sanctifier,\nGlorious Lord and coming King.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.1404900550842285,
-    "timestamp": "2025-10-30T17:26:34.313890",
+    "filename": "243.png",
     "image_path": "merge/243.png",
-    "filename": "243.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.1404900550842285,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:26:34.313890"
   }
 }

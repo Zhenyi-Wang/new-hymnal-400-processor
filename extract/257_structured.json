@@ -7,15 +7,15 @@
   "theme": "Devotional > Gracious Love of our Lord",
   "lyrics_author": "Ming-sui Shen 1981\ntr. Ida Bennett Luck 1994 (alt.)",
   "music_author": "Sheng-ben Lin 1982",
-  "lyrics": "1.\nGod's lasting love,\nMeasureless and great,\nGiving us His only Son,\nSaving people in this world below,\nDied for us His love to show.\n\n2.\nGod's lasting love,\nI'll never forget.\nI was lost, could not find my way.\nGod, Himself, around me in my night,\nLeads me out into His light.\n\n3.\nGod's lasting love,\nLong, wide, high and deep,\nSuch a love none on earth can compare.\nHe redeem'd us,\ntook away our sin,\nConquer'd death, lives now within.\n\n4.\nGod's lasting love,\nSent Christ to the world,\nWhere He taught us His precious Word.\nThro' waters deep,\no'er mountain steep,\nSuffering Lord seeks His own sheep.\n\n5.\nGod's lasting love,\nGrace we can't repay.\nHe bids us follow His way,\nHoly Spirit to obey,\nIn the Lord, rejoice alway.\n\n(Amen)",
+  "lyrics": "1.\nGod's lasting love,\nMeasureless and great,\nGiving us His only Son,\nSaving people in this world below,\nDied for us His love to show.\n\n2.\nGod's lasting love,\nI'll never forget.\nI was lost, could not find my way.\nGod, Himself, around me in my night,\nLeads me out into His light.\n\n3.\nGod's lasting love,\nLong, wide, high and deep,\nSuch a love none on earth can compare.\nHe redeem'd us, took away our sin,\nConquer'd death, lives now within.\n\n4.\nGod's lasting love,\nSent Christ to the world,\nWhere He taught us His precious Word.\nThro' waters deep, o'er mountain steep,\nSuffering Lord seeks His own sheep.\n\n5.\nGod's lasting love,\nGrace we can't repay.\nHe bids us follow His way,\nHoly Spirit to obey,\nIn the Lord, rejoice alway.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 4.393864870071411,
-    "timestamp": "2025-10-30T17:28:06.457224",
+    "filename": "257.png",
     "image_path": "merge/257.png",
-    "filename": "257.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 4.393864870071411,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:28:06.457224"
   }
 }

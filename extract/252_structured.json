@@ -5,17 +5,17 @@
   "subtitle": "MORE THAN TONGUE CAN TELL",
   "meter_name": "8. 8. 8. 6. Ref.",
   "theme": "Devotional > Gracious Love of our Lord",
-  "lyrics_author": "",
+  "lyrics_author": "Jane E. Hall arr.",
   "music_author": "Jane E. Hall arr.",
-  "lyrics": "1. The love that Jesus had for me,\nTo suffer on the cruel tree,\nThat I a ransomed soul might be,\nIs more than tongue can tell.\n\n[Refrain]\nHis love is more than tongue can tell;\nHis love is more than tongue can tell;\nThe love that Jesus had for me\nIs more than tongue can tell.\n\n2. The many sorrows that He bore,\noh, that crown of thorns He wore,\nThat I might live for evermore,\nIs more than tongue can tell.\n\n[Refrain]\nHis love is more than tongue can tell;\nHis love is more than tongue can tell;\nThe love that Jesus had for me\nIs more than tongue can tell.\n\n3. The peace I have in Him, my Lord,\nWho pleads before the throne of God\nThe merit of His precious blood,\nIs more than tongue can tell.\n\n[Refrain]\nHis love is more than tongue can tell;\nHis love is more than tongue can tell;\nThe love that Jesus had for me\nIs more than tongue can tell.\n\n4. The joy that comes when He is near,\nThe rest He gives, so free from fear,\nThe hope in Him so bright and clear,\nIs more than tongue can tell.\n\n[Refrain]\nHis love is more than tongue can tell;\nHis love is more than tongue can tell;\nThe love that Jesus had for me\nIs more than tongue can tell.\n\n(Amen)",
+  "lyrics": "1. \nThe love that Jesus had for me,\nTo suffer on the cruel tree,\nThat I a ransomed soul might be,\nIs more than tongue can tell.\n\n[Refrain]\nHis love is more than tongue can tell;\nHis love is more than tongue can tell;\nThe love that Jesus had for me\nIs more than tongue can tell.\n\n2. \nThe many sorrows that He bore,\noh, that crown of thorns He wore,\nThat I might live for evermore,\nIs more than tongue can tell.\n\n[Refrain]\nHis love is more than tongue can tell;\nHis love is more than tongue can tell;\nThe love that Jesus had for me\nIs more than tongue can tell.\n\n3. The peace I have in Him, my Lord,\nWho pleads before the throne of God\nThe merit of His precious blood,\nIs more than tongue can tell.\n\n[Refrain]\nHis love is more than tongue can tell;\nHis love is more than tongue can tell;\nThe love that Jesus had for me\nIs more than tongue can tell.\n\n4. The joy that comes when He is near,\nThe rest He gives, so free from fear,\nThe hope in Him so bright and clear,\nIs more than tongue can tell.\n\n[Refrain]\nHis love is more than tongue can tell;\nHis love is more than tongue can tell;\nThe love that Jesus had for me\nIs more than tongue can tell.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.348184585571289,
-    "timestamp": "2025-10-30T17:27:36.819680",
+    "filename": "252.png",
     "image_path": "merge/252.png",
-    "filename": "252.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.348184585571289,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:27:36.819680"
   }
 }

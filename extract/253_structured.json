@@ -7,15 +7,15 @@
   "theme": "Devotional > Gracious Love of our Lord",
   "lyrics_author": "George Matheson 1882",
   "music_author": "Albert L. Peace 1885",
-  "lyrics": "1.\nO Love that wilt not let me go,\nI rest my weary soul in Thee;\nI give Thee back the life I owe,\nThat in Thine ocean depths its flow\nMay richer, fuller be.\n\n2.\nO Light that followest all my way,\nI yield my flick'ring torch to Thee;\nMy heart restores its borrowed ray,\nThat in Thy sunshine's blaze its day\nMay brighter, fairer be.\n\n3.\nO Joy that seekest me thro' pain,\nI cannot close my heart to Thee;\nI trace the rainbow thro' the rain,\nAnd feel the promise is not vain\nThat morn shall tearless be.\n\n4.\nO Cross that liftest up my head,\nI dare not ask to fly from Thee;\nI lay in dust life's glory dead,\nAnd from the ground there blossoms red\nLife that shall endless be.\n\n(Amen)",
+  "lyrics": "1.\nO Love that wilt not let me go,\nI rest my weary soul in Thee;\nI give Thee back the life I owe,\nThat in Thine ocean depths its flow\nMay richer, fuller be.\n\n2.\nO Light that followest all my way,\nI yield my flick'ring torch to Thee;\nMy heart restores its borrow'd ray,\nThat in Thy sunshine's blaze its day\nMay brighter, fairer be.\n\n3.\nO Joy that seekest me thro' pain,\nI cannot close my heart to Thee;\nI trace the rainbow thro' the rain,\nAnd feel the promise is not vain\nThat morn shall tearless be.\n\n4.\nO Cross that liftest up my head,\nI dare not ask to fly from Thee;\nI lay in dust life's glory dead,\nAnd from the ground there blossoms red\nLife that shall endless be.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 4.022249460220337,
-    "timestamp": "2025-10-30T17:27:40.842497",
+    "filename": "253.png",
     "image_path": "merge/253.png",
-    "filename": "253.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 4.022249460220337,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:27:40.842497"
   }
 }
