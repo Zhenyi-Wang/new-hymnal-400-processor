@@ -7,15 +7,15 @@
   "theme": "Devotional > Trust and Obedience",
   "lyrics_author": "Fanny J. Crosby 1820-1915",
   "music_author": "Phoebe Palmer Knapp 1873",
-  "lyrics": "1.\nBlessed assurance, Jesus is mine!\nOh, what a foretaste of glory divine!\nHeir of salvation, purchase of God,\nBorn of His Spirit, washed in His blood.\n\n[Refrain]\nThis is my story, this is my song,\nPraising my Saviour all the day long;\nThis is my story, this is my song,\nPraising my Saviour all the day long.\n\n2.\nPerfect submission, perfect delight,\nVisions of rapture now burst on my sight:\nAngels descending bring from above\nEchoes of mercy, whispers of love.\n\n[Refrain]\nThis is my story, this is my song,\nPraising my Saviour all the day long;\nThis is my story, this is my song,\nPraising my Saviour all the day long.\n\n3.\nPerfect submission, all is at rest,\nI in my Saviour am happy and blest:\nWatching and waiting, looking above,\nFill'd with His goodness, lost in His love.\n\n[Refrain]\nThis is my story, this is my song,\nPraising my Saviour all the day long;\nThis is my story, this is my song,\nPraising my Saviour all the day long.\n\n(Amen)",
+  "lyrics": "1.\nBlessed assurance, Jesus is mine!\nOh, what a foretaste of glory divine!\nHeir of salvation, purchase of God,\nBorn of His Spirit, wash'd in His blood.\n\n[Refrain]\nThis is my story, this is my song,\nPraising my Saviour all the day long;\nThis is my story, this is my song,\nPraising my Saviour all the day long.\n\n2.\nPerfect submission, perfect delight,\nVisions of rapture now burst on my sight:\nAngels descending bring from above\nEchoes of mercy, whispers of love.\n\n[Refrain]\nThis is my story, this is my song,\nPraising my Saviour all the day long;\nThis is my story, this is my song,\nPraising my Saviour all the day long.\n\n3.\nPerfect submission, all is at rest,\nI in my Saviour am happy and blest:\nWatching and waiting, looking above,\nFill'd with His goodness, lost in His love.\n\n[Refrain]\nThis is my story, this is my song,\nPraising my Saviour all the day long;\nThis is my story, this is my song,\nPraising my Saviour all the day long.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 4.958631277084351,
-    "timestamp": "2025-10-30T17:30:48.256319",
+    "filename": "280.png",
     "image_path": "merge/280.png",
-    "filename": "280.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 4.958631277084351,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:30:48.256319"
   }
 }

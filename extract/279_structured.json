@@ -7,15 +7,15 @@
   "theme": "Devotional > Trust and Obedience",
   "lyrics_author": "Albert B. Simpson 1843-1919",
   "music_author": "James H. Burke 1890",
-  "lyrics": "1.\nO how sweet the glorious message\nSimple faith may claim,\nHe, who was the friend of sinners,\nSeeks thee, lost one, now;\nAs of old He walked to Emmaus,\nWith them to abide;\nStill He loves to save the sinful,\nHeal the sick and lame.\nHe who said, \"I'll not condemn thee;\nGo and sin no more,\"\nSoon again we shall behold Him\nHasten, Lord, the day!\nCheer the mourner, still the tempest—\nGlory to His name!\nSpeaks to thee that word of pardon\nAs in days of yore.\nBut 'twill still be \"this same Jesus,\"\nAs He went away.\n\n[Refrain]\nYesterday, today, forever,\nJesus is the same;\nAll may change, but Jesus never!\nGlory to His name!\nGlory to His name; Glory to His name;\nAll may change, but Jesus never!\nGlory to His name.\n\n2.\nO how sweet the glorious message\nSimple faith may claim,\nHe, who was the friend of sinners,\nSeeks thee, lost one, now;\nAs of old He walked to Emmaus,\nWith them to abide;\nStill He loves to save the sinful,\nHeal the sick and lame.\nHe who said, \"I'll not condemn thee;\nGo and sin no more,\"\nSoon again we shall behold Him\nHasten, Lord, the day!\nCheer the mourner, still the tempest—\nGlory to His name!\nSpeaks to thee that word of pardon\nAs in days of yore.\nBut 'twill still be \"this same Jesus,\"\nAs He went away.\n\n[Refrain]\nYesterday, today, forever,\nJesus is the same;\nAll may change, but Jesus never!\nGlory to His name!\nGlory to His name; Glory to His name;\nAll may change, but Jesus never!\nGlory to His name.\n\n3.\nO how sweet the glorious message\nSimple faith may claim,\nHe, who was the friend of sinners,\nSeeks thee, lost one, now;\nAs of old He walked to Emmaus,\nWith them to abide;\nStill He loves to save the sinful,\nHeal the sick and lame.\nHe who said, \"I'll not condemn thee;\nGo and sin no more,\"\nSoon again we shall behold Him\nHasten, Lord, the day!\nCheer the mourner, still the tempest—\nGlory to His name!\nSpeaks to thee that word of pardon\nAs in days of yore.\nBut 'twill still be \"this same Jesus,\"\nAs He went away.\n\n[Refrain]\nYesterday, today, forever,\nJesus is the same;\nAll may change, but Jesus never!\nGlory to His name!\nGlory to His name; Glory to His name;\nAll may change, but Jesus never!\nGlory to His name.\n\n(Amen)",
+  "lyrics": "1.\nO how sweet the glorious message\nSimple faith may claim,\nYesterday, today, forever,\nJesus is the same;\nStill He loves to save the sinful,\nHeal the sick and lame.\nCheer the mourner, still the tempest\nGlory to His name!\n\n[Refrain]\nYesterday, today, forever,\nJesus is the same;\nAll may change, but Jesus never!\nGlory to His name!\nGlory to His name; Glory to His name;\nAll may change, but Jesus never!\nGlory to His name.\n\n2.\nHe, who was the friend of sinners,\nSeeks thee, lost one, now;\nSinner, come and at His footstool\nPenitently bow.\nHe who said, \"I'll not condemn thee;\nGo and sin no more,\"\nSpeaks to thee that word of pardon\nAs in days of yore.\n\n[Refrain]\nYesterday, today, forever,\nJesus is the same;\nAll may change, but Jesus never!\nGlory to His name!\nGlory to His name; Glory to His name;\nAll may change, but Jesus never!\nGlory to His name.\n\n3.\nAs of old He walked to Emmaus,\nWith them to abide;\nSo, thro' all life's way He walketh,\nEver near our side.\nSoon again we shall behold Him\nHasten, Lord, the day!\nBut 'twiill still be \"this same Jesus,\"\nAs He went away.\n\n[Refrain]\nYesterday, today, forever,\nJesus is the same;\nAll may change, but Jesus never!\nGlory to His name!\nGlory to His name; Glory to His name;\nAll may change, but Jesus never!\nGlory to His name.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 15.73352575302124,
-    "timestamp": "2025-10-30T17:30:43.297289",
+    "filename": "279.png",
     "image_path": "merge/279.png",
-    "filename": "279.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 15.73352575302124,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:30:43.297289"
   }
 }

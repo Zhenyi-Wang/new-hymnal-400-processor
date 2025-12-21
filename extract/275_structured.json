@@ -7,15 +7,15 @@
   "theme": "Devotional > Following Divine Guidance",
   "lyrics_author": "Horatio R. Palmer 1868",
   "music_author": "Horatio R. Palmer 1868",
-  "lyrics": "1.\nYield not to temptation, for yielding is sin;\nEach victory will help you some other to win;\nFight manfully onward, dark passions subdue,\nLook ever to Jesus, He'll carry you through.\n\n[Refrain]\nAsk the Saviour to help you,\nComfort, strengthen, and keep you;\nHe is willing to aid you,\nHe will carry you through.\n\n2.\nShun evil companions, bad language disdain,\nGod's Name hold in reverence, nor take it in vain;\nBe thoughtful and earnest, kind-hearted and true,\nLook ever to Jesus, He'll carry you through.\n\n[Refrain]\nAsk the Saviour to help you,\nComfort, strengthen, and keep you;\nHe is willing to aid you,\nHe will carry you through.\n\n3.\nTo him that o'ercometh God giveth a crown;\nThrough faith we shall conquer, though often cast down;\nHe who is our Saviour, our strength will renew;\nLook ever to Jesus, He'll carry you through.\n\n[Refrain]\nAsk the Saviour to help you,\nComfort, strengthen, and keep you;\nHe is willing to aid you,\nHe will carry you through.\n\n(Amen)",
+  "lyrics": "1.\nYield not to temptation, for yielding is sin;\nEach vict'ry will help you some other to win;\nFight manfully onward, dark passions subdue,\nLook ever to Jesus, He'll carry you through.\n\n[Refrain]\nAsk the Saviour to help you,\nComfort, strengthen, and keep you;\nHe is willing to aid you,\nHe will carry you through.\n\n2.\nShun evil companions, bad language disdain,\nGod's Name hold in rev'rence, nor take it in vain;\nBe thoughtful and earnest, kind-hearted and true,\nLook ever to Jesus, He'll carry you through.\n\n[Refrain]\nAsk the Saviour to help you,\nComfort, strengthen, and keep you;\nHe is willing to aid you,\nHe will carry you through.\n\n3.\nTo him that o'ercometh God giveth a crown;\nThrough faith we shall conquer, though often cast down;\nHe who is our Saviour, our strength will renew;\nLook ever to Jesus, He'll carry you through.\n\n[Refrain]\nAsk the Saviour to help you,\nComfort, strengthen, and keep you;\nHe is willing to aid you,\nHe will carry you through.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 9.110421895980835,
-    "timestamp": "2025-10-30T17:30:07.505462",
+    "filename": "275.png",
     "image_path": "merge/275.png",
-    "filename": "275.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 9.110421895980835,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:30:07.505462"
   }
 }

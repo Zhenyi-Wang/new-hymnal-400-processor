@@ -7,15 +7,15 @@
   "theme": "Devotional > Following Divine Guidance",
   "lyrics_author": "Anon., in Dorothy Ann Thrupp's\nHymns for the Young 1836",
   "music_author": "William Batchelder Bradbury 1859",
-  "lyrics": "1.\nSaviour, like a shepherd lead us,\nMuch we need Thy tender care;\nIn Thy pleasant pastures feed us,\nFor our use Thy folds prepare:\nBlessed Jesus, Blessed Jesus!\nThou hast bought us, Thine we are,\nBlessed Jesus, Blessed Jesus!\nThou hast bought us, Thine we are.\n\n2.\nThou hast promised to receive us,\nPoor and sinful though we be;\nThou hast mercy to relieve us,\nGrace to cleanse, and power to free:\nBlessed Jesus, Blessed Jesus!\nWe will early turn to Thee,\nBlessed Jesus, Blessed Jesus!\nWe will early turn to Thee.\n\n3.\nEarly let us seek Thy favour,\nEarly let us do Thy will;\nBlessed Lord and only Saviour,\nWith Thy love our bosoms fill:\nBlessed Jesus, Blessed Jesus!\nThou hast loved us, love us still,\nBlessed Jesus, Blessed Jesus!\nThou hast loved us, love us still.\n\n(Amen)",
+  "lyrics": "1.\nSaviour, like a shepherd lead us,\nMuch we need Thy tender care;\nIn Thy pleasant pastures feed us,\nFor our use Thy folds prepare:\nBlessed Jesus, Blessed Jesus!\nThou hast bought us, Thine we are,\nBlessed Jesus, Blessed Jesus!\nThou hast bought us, Thine we are.\n\n2.\nThou hast promised to receive us,\nPoor and sinful tho' we be;\nThou hast mercy to relieve us,\nGrace to cleanse, and power to free:\nBlessed Jesus, Blessed Jesus!\nWe will early turn to Thee,\nBlessed Jesus, Blessed Jesus!\nWe will early turn to Thee.\n\n3.\nEarly let us seek Thy favour,\nEarly let us do Thy will;\nBlessed Lord and only Saviour,\nWith Thy love our bosoms fill:\nBlessed Jesus, Blessed Jesus!\nThou hast loved us, love us still,\nBlessed Jesus, Blessed Jesus!\nThou hast loved us, love us still.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 3.6684842109680176,
-    "timestamp": "2025-10-30T17:29:37.656478",
+    "filename": "271.png",
     "image_path": "merge/271.png",
-    "filename": "271.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 3.6684842109680176,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:29:37.656478"
   }
 }

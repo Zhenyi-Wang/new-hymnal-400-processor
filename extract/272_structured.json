@@ -10,12 +10,12 @@
   "lyrics": "1.\nTho' the stormy clouds may hover o'er me,\nAnd life is burdened with sorrow's pain,\nChrist my Pilot ever goes before me,\nHe sends the rainbow with the rain.\n\n[Refrain]\nHe sends the rainbow, a lovely rainbow,\nHe sends the rainbow with the rain;\nHe sends the sunshine upon the shadow,\nHe sends the rainbow with the rain.\n\n2.\nOn each cloud there is a silver lining,\nThe golden sunlight will come again;\nI will trust and cease my sad repining,\nHe sends the rainbow with the rain.\n\n[Refrain]\nHe sends the rainbow, a lovely rainbow,\nHe sends the rainbow with the rain;\nHe sends the sunshine upon the shadow,\nHe sends the rainbow with the rain.\n\n3.\nAt the dawning of that golden morrow,\nWhen Christ my Saviour shall come for me,\nFree from earth and all its bitter sorrow,\nI'll dwell with Him eternally.\n\n[Refrain]\nHe sends the rainbow, a lovely rainbow,\nHe sends the rainbow with the rain;\nHe sends the sunshine upon the shadow,\nHe sends the rainbow with the rain.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.975618600845337,
-    "timestamp": "2025-10-30T17:29:44.632468",
+    "filename": "272.png",
     "image_path": "merge/272.png",
-    "filename": "272.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.975618600845337,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:29:44.632468"
   }
 }

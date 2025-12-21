@@ -7,15 +7,15 @@
   "theme": "Devotional > Following Divine Guidance",
   "lyrics_author": "Frederick W. Faber 1854",
   "music_author": "Henry Thomas Smart 1868",
-  "lyrics": "1.\nHark! hark, my soul! angelic songs are swelling\nO'er earth's green fields, and ocean's wave-beat shore;\nHow sweet the truth those blessed strains are telling\nOf that new life when sin shall be no more!\n\n[Refrain]\nAngels of Jesus, Angels of light,\nSinging to welcome the pilgrims of the night!\n\n2.\nFar, far away, like bells at evening pealing,\nThe voice of Jesus sounds o'er land and sea;\nAnd laden souls, by thousands meekly stealing,\nKind Shepherd, turn their weary steps to Thee.\n\n[Refrain]\nAngels of Jesus, Angels of light,\nSinging to welcome the pilgrims of the night!\n\n3.\nRest comes at length: though life be long and dreary,\nThe day must dawn, and dark some night be past;\nFaith's journeys end in welcomes to the weary,\nAnd heaven, the heart's true home, will come at last.\n\n[Refrain]\nAngels of Jesus, Angels of light,\nSinging to welcome the pilgrims of the night!\n\n(Amen)",
+  "lyrics": "1.\nHark! hark, my soul! angelic songs are swelling\nO'er earth's green fields, and ocean's wave-beat shore;\nHow sweet the truth those blessed strains are telling\nOf that new life when sin shall be no more!\n\n[Refrain]\nAngels of Jesus, Angels of light,\nSinging to welcome the pilgrims of the night!\n\n2.\nFar, far away, like bells at evening pealing,\nThe voice of Jesus sounds o'er land and sea;\nAnd laden souls, by thousands meekly stealing,\nKind Shepherd, turn their weary steps to Thee.\n\n[Refrain]\nAngels of Jesus, Angels of light,\nSinging to welcome the pilgrims of the night!\n\n3.\nRest comes at length: though life be long and dreary,\nThe day must dawn, and darksome night be past;\nFaith's journeys end in welcomes to the weary,\nAnd heav'en, the heart's true home, will come at last.\n\n[Refrain]\nAngels of Jesus, Angels of light,\nSinging to welcome the pilgrims of the night!\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 9.6519136428833,
-    "timestamp": "2025-10-30T17:28:34.838368",
+    "filename": "261.png",
     "image_path": "merge/261.png",
-    "filename": "261.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 9.6519136428833,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:28:34.838368"
   }
 }

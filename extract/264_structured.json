@@ -7,15 +7,15 @@
   "theme": "Devotional > Following Divine Guidance",
   "lyrics_author": "George D. Watson",
   "music_author": "arr. George W. Cooke",
-  "lyrics": "1.\nI hear my risen Saviour say:\n\"Follow me, follow me,\"\nHis voice is calling all the day,\n\"Follow me, follow me, follow me, follow me.\"\n\n[Refrain]\n\"For thee I trod the bitter way,\nthe bitter way,\nFor thee I gave my life away,\nAnd drank the gall thy debt to pay,\nFollow me, follow me, follow me.\"\n\n2.\n\"Tho' thou hast sinned I'll pardon thee,\nFollow me, follow me,\nFrom ev'ry sin I'll pardon thee,\nFollow me, follow me, follow me, follow me.\"\n\n[Refrain]\n\"For thee I trod the bitter way,\nthe bitter way,\nFor thee I gave my life away,\nAnd drank the gall thy debt to pay,\nFollow me, follow me, follow me.\"\n\n3.\n\"Come, cast on me thy many cares,\nFollow me, follow me,\nThy heavy load my arm upbears,\nFollow me, follow me, follow me, follow me.\"\n\n[Refrain]\n\"For thee I trod the bitter way,\nthe bitter way,\nFor thee I gave my life away,\nAnd drank the gall thy debt to pay,\nFollow me, follow me, follow me.\"\n\n(Amen)",
+  "lyrics": "1.\nI hear my risen Saviour say:\n\"Follow me, follow me, follow me,\"\nHis voice is calling all the day,\n\"Follow me, follow me, follow me,\"\n\n[Refrain]\n\"For thee I trod the bitter way,\nFor thee I gave my life away,\nAnd drank the gall thy debt to pay,\nFollow me, follow me, follow me.\"\n\n2.\n\"Tho' thou hast sinned I'll pardon thee,\nFollow me, follow me, follow me,\nFrom ev'ry sin I'll pardon thee,\nFollow me, follow me, follow me, follow me.\"\n\n[Refrain]\n\"For thee I trod the bitter way,\nFor thee I gave my life away,\nAnd drank the gall thy debt to pay,\nFollow me, follow me, follow me.\"\n\n3.\n\"Come, cast on me thy many cares,\nFollow me, follow me, follow me,\nThy heavy load my arm upbears,\nFollow me, follow me, follow me,\"\n\n[Refrain]\n\"For thee I trod the bitter way,\nFor thee I gave my life away,\nAnd drank the gall thy debt to pay,\nFollow me, follow me, follow me.\"\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 5.9138524532318115,
-    "timestamp": "2025-10-30T17:28:53.963729",
+    "filename": "264.png",
     "image_path": "merge/264.png",
-    "filename": "264.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 5.9138524532318115,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:28:53.963729"
   }
 }

@@ -7,15 +7,15 @@
   "theme": "Devotional > Following Divine Guidance",
   "lyrics_author": "Ji-en Xie 1982\ntr. Bruce Chan 1994",
   "music_author": "Ji-en Xie 1982\nharm. Yi-lin Sun 1982",
-  "lyrics": "1.\nWith Jesus in my heart,\nI clearly see and hear.\nDiscern what's true and right,\nMy heavenly path is clear.\n\n[Refrain]\nLord, come to dwell in my heart,\nMay I obey always.\nDevoted to Your cause,\nMay I offer my days.\n\n2.\nWith Jesus in my heart,\nThe living waters roll.\nGod's Word in me is strong,\nCorrects and keeps me whole.\n\n[Refrain]\nLord, come to dwell in my heart,\nMay I obey always.\nDevoted to Your cause,\nMay I offer my days.\n\n3.\nWith Jesus in my heart,\nNo fear can hold me back.\nI feel a boundless strength\nFrom walking in His track.\n\n[Refrain]\nLord, come to dwell in my heart,\nMay I obey always.\nDevoted to Your cause,\nMay I offer my days.\n\n(Amen)",
+  "lyrics": "1.\nWith Jesus in my heart,\nI clearly see and hear.\nDiscern what's true and right,\nMy heav'nly path is clear.\n\n[Refrain]\nLord, come to dwell in my heart,\nMay I obey always.\nDevoted to Your cause,\nMay I offer my days.\n\n2.\nWith Jesus in my heart,\nThe living waters roll.\nGod's Word in me is strong,\nCorrects and keeps me whole.\n\n[Refrain]\nLord, come to dwell in my heart,\nMay I obey always.\nDevoted to Your cause,\nMay I offer my days.\n\n3.\nWith Jesus in my heart,\nNo fear can hold me back.\nI feel a boundless strength\nFrom walking in His track.\n\n[Refrain]\nLord, come to dwell in my heart,\nMay I obey always.\nDevoted to Your cause,\nMay I offer my days.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.9489905834198,
-    "timestamp": "2025-10-30T17:29:06.781918",
+    "filename": "266.png",
     "image_path": "merge/266.png",
-    "filename": "266.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.9489905834198,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:29:06.781918"
   }
 }

@@ -7,15 +7,15 @@
   "theme": "Devotional > Following Divine Guidance",
   "lyrics_author": "Civilla D. Martin 1869-1948",
   "music_author": "W. Stillman Martin 1862-1935",
-  "lyrics": "1.\nBe not dismayed what e'er betide,\nGod will take care of you;\nThro' days of toil when heart doth fail,\nGod will take care of you.\nBeneath His wings of love abide,\nGod will take care of you.\n\n[Refrain]\nGod will take care of you,\nThro' every day, o'er all the way;\nHe will take care of you,\nGod will take care of you.\n\n2.\nThro' days of toil when heart doth fail,\nGod will take care of you;\nWhen dangers fierce your path assail,\nGod will take care of you.\n\n[Refrain]\nGod will take care of you,\nThro' every day, o'er all the way;\nHe will take care of you,\nGod will take care of you.\n\n3.\nAll you may need He will provide,\nGod will take care of you;\nNothing you ask will be denied,\nGod will take care of you.\n\n[Refrain]\nGod will take care of you,\nThro' every day, o'er all the way;\nHe will take care of you,\nGod will take care of you.\n\n4.\nNo matter what may be the test,\nGod will take care of you;\nLean, weary one, upon His breast,\nGod will take care of you.\n\n[Refrain]\nGod will take care of you,\nThro' every day, o'er all the way;\nHe will take care of you,\nGod will take care of you.\n\n(Amen)",
+  "lyrics": "1.\nBe not dismayed whate'er betide,\nGod will take care of you;\nBeneath His wings of love abide,\nGod will take care of you.\n\n[Refrain]\nGod will take care of you,\nThro' ev'ry day, o'er all the way;\nHe will take care of you,\nGod will take care of you.\n\n2.\nThro' days of toil when heart doth fail,\nGod will take care of you;\nWhen dangers fierce your path assail,\nGod will take care of you.\n\n[Refrain]\nGod will take care of you,\nThro' ev'ry day, o'er all the way;\nHe will take care of you,\nGod will take care of you.\n\n3.\nAll you may need He will provide,\nGod will take care of you;\nNothing you ask will be denied,\nGod will take care of you.\n\n[Refrain]\nGod will take care of you,\nThro' ev'ry day, o'er all the way;\nHe will take care of you,\nGod will take care of you.\n\n4.\nNo matter what may be the test,\nGod will take care of you;\nLean, weary one, upon His breast,\nGod will take care of you.\n\n[Refrain]\nGod will take care of you,\nThro' ev'ry day, o'er all the way;\nHe will take care of you,\nGod will take care of you.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.684931516647339,
-    "timestamp": "2025-10-30T17:29:33.987648",
+    "filename": "270.png",
     "image_path": "merge/270.png",
-    "filename": "270.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.684931516647339,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:29:33.987648"
   }
 }

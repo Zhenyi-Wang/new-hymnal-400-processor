@@ -7,15 +7,15 @@
   "theme": "Devotional > Following Divine Guidance",
   "lyrics_author": "C.F. Butler, 19th century",
   "music_author": "James M. Black 1856-1938",
-  "lyrics": "1.\nSince Christ my soul from sin set free,\nThis world has been a heaven to me;\nAnd 'mid earth's sorrows and its woe,\n'Tis heaven my Jesus here to know.\n\n[Refrain]\nO hallelujah, yes, 'tis heav'n!\n'Tis heav'n to know my sins forgiv'n;\nOn land or sea, what matter where?\nWhere Jesus is, 'tis heaven there.\n\n2.\nOnce heaven seemed a far-off place,\nTill Jesus showed His smiling face;\nNow it's begun within my soul,\n'Twill last while endless ages roll.\n\n[Refrain]\nO hallelujah, yes, 'tis heav'n!\n'Tis heav'n to know my sins forgiv'n;\nOn land or sea, what matter where?\nWhere Jesus is, 'tis heaven there.\n\n3.\nWhat matters where on earth we dwell?\nOn mountain-top, or in the dell,\nIn cottage, or in mansion fair\nWhere Jesus is, 'tis heaven there.\n\n[Refrain]\nO hallelujah, yes, 'tis heav'n!\n'Tis heav'n to know my sins forgiv'n;\nOn land or sea, what matter where?\nWhere Jesus is, 'tis heaven there.\n\n(Amen)",
+  "lyrics": "1.\nSince Christ my soul from sin set free,\nThis world has been a heav'n to me;\nAnd 'mid earth's sorrows and its woe,\n'Tis heaven my Jesus here to know.\n\n[Refrain]\nO hallelujah, yes, 'tis heav'n!\n'Tis heav'n to know my sins forgiv'n;\nOn land or sea, what matter where?\nWhere Jesus is, 'tis heaven there.\n\n2.\nOnce heaven seemed a far-off place,\nTill Jesus showed His smiling face;\nNow it's begun within my soul,\n'Twill last while endless ages roll.\n\n[Refrain]\nO hallelujah, yes, 'tis heav'n!\n'Tis heav'n to know my sins forgiv'n;\nOn land or sea, what matter where?\nWhere Jesus is, 'tis heaven there.\n\n3.\nWhat matters where on earth we dwell?\nOn mountain-top, or in the dell,\nIn cottage, or in mansion fair\nWhere Jesus is, 'tis heaven there.\n\n[Refrain]\nO hallelujah, yes, 'tis heav'n!\n'Tis heav'n to know my sins forgiv'n;\nOn land or sea, what matter where?\nWhere Jesus is, 'tis heaven there.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 7.229323387145996,
-    "timestamp": "2025-10-30T17:29:58.394575",
+    "filename": "274.png",
     "image_path": "merge/274.png",
-    "filename": "274.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 7.229323387145996,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:29:58.394575"
   }
 }

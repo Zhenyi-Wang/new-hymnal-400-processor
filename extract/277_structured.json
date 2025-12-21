@@ -7,15 +7,15 @@
   "theme": "Devotional > Trust and Obedience",
   "lyrics_author": "Daniel W. Whittle 1840-1901",
   "music_author": "James McGranahan 1840-1907",
-  "lyrics": "1.\nI know not why God's wondrous grace\nTo me He hath made known,\nNor why unworthy me\nHe did impart,\nNor how believing\nChrist in love Redeemed me for His own.\n\n[Refrain]\nBut I know whom I have believed,\nAnd am persuaded that He is able\nTo keep that which I've committed\nUnto Him against that day.\n\n2.\nI know not how this saving faith\nTo me He did impart,\nNor how believing\nIn His Word Wrought peace within my heart.\n\n[Refrain]\nBut I know whom I have believed,\nAnd am persuaded that He is able\nTo keep that which I've committed\nUnto Him against that day.\n\n3.\nI know not how the Spirit moves\nConvincing men of sin,\nRevealing Jesus\nThro' the Word, Creating faith in Him.\n\n[Refrain]\nBut I know whom I have believed,\nAnd am persuaded that He is able\nTo keep that which I've committed\nUnto Him against that day.\n\n4.\nI know not what of good or ill\nMay be reserved for me,\nOf weary ways or\nGolden days, Before His face I see.\n\n[Refrain]\nBut I know whom I have believed,\nAnd am persuaded that He is able\nTo keep that which I've committed\nUnto Him against that day.\n\n(Amen)",
+  "lyrics": "1.\nI know not why God's wondrous grace\nTo me He hath made known,\nNor why unworthy Christ in love\nRedeemed me for His own.\n\n[Refrain]\nBut I know whom I have believed,\nAnd am persuaded that He is able\nTo keep that which I've committed\nUnto Him against that day.\n\n2.\nI know not how this saving faith\nTo me He did impart,\nNor how believing In His Word \nWrought peace within my heart.\n\n[Refrain]\nBut I know whom I have believed,\nAnd am persuaded that He is able\nTo keep that which I've committed\nUnto Him against that day.\n\n3.\nI know not how the Spirit moves\nConvincing men of sin,\nRevealing Jesus Thro' the Word, \nCreating faith in Him.\n\n[Refrain]\nBut I know whom I have believed,\nAnd am persuaded that He is able\nTo keep that which I've committed\nUnto Him against that day.\n\n4.\nI know not what of good or ill\nMay be reserved for me,\nOf weary ways or golden days, \nBefore His face I see.\n\n[Refrain]\nBut I know whom I have believed,\nAnd am persuaded that He is able\nTo keep that which I've committed\nUnto Him against that day.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 9.04410171508789,
-    "timestamp": "2025-10-30T17:30:22.640102",
+    "filename": "277.png",
     "image_path": "merge/277.png",
-    "filename": "277.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 9.04410171508789,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:30:22.640102"
   }
 }

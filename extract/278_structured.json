@@ -10,12 +10,12 @@
   "lyrics": "1.\nMy faith looks up to Thee,\nThou Lamb of Calvary,\nSaviour divine!\nNow hear me while I pray;\nTake all my guilt away;\nOh, let me from this day\nBe wholly Thine.\n\n2.\nMay Thy rich grace impart\nStrength to my fainting heart,\nMy zeal inspire;\nAs Thou hast died for me,\nOh, may my love to Thee\nPure, warm, and changeless be,\nA living fire.\n\n3.\nWhile life's dark maze I tread,\nAnd griefs around me spread,\nBe Thou my guide;\nBid darkness turn to day,\nWipe sorrow's tears away;\nNor let me ever stray\nFrom Thee aside.\n\n4.\nWhen ends life's transient dream,\nWhen death's cold, sullen stream\nShall o'er me roll,\nBlest Saviour, then, in love,\nFear and distrust remove;\nOh, bear me safe above,\nA ransomed soul.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 4.9229371547698975,
-    "timestamp": "2025-10-30T17:30:27.563404",
+    "filename": "278.png",
     "image_path": "merge/278.png",
-    "filename": "278.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 4.9229371547698975,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:30:27.563404"
   }
 }
