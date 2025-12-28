@@ -10,12 +10,12 @@
   "lyrics": "1.\nThe Lord's our Rock, in Him we hide,\nA shelter in the time of storm;\nSecure whatever ill betide,\nA shelter in the time of storm.\n\n[Refrain]\nOh, Jesus is a Rock in a weary land,\nA weary land, a weary land;\nOh, Jesus is a Rock in a weary land,\nA shelter in the time of storm.\n\n2.\nA shade by day, defense by night,\nA shelter in the time of storm;\nNo fears alarm, no foes affright,\nA shelter in the time of storm.\n\n[Refrain]\nOh, Jesus is a Rock in a weary land,\nA weary land, a weary land;\nOh, Jesus is a Rock in a weary land,\nA shelter in the time of storm.\n\n3.\nThe raging storms may round us beat,\nA shelter in the time of storm;\nWe'll never leave our safe retreat,\nA shelter in the time of storm.\n\n[Refrain]\nOh, Jesus is a Rock in a weary land,\nA weary land, a weary land;\nOh, Jesus is a Rock in a weary land,\nA shelter in the time of storm.\n\n4.\nO Rock divine, O Refuge dear,\nA shelter in the time of storm;\nBe Thou our helper ever near,\nA shelter in the time of storm.\n\n[Refrain]\nOh, Jesus is a Rock in a weary land,\nA weary land, a weary land;\nOh, Jesus is a Rock in a weary land,\nA shelter in the time of storm.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.904903173446655,
-    "timestamp": "2025-10-30T17:33:49.511176",
+    "filename": "308.png",
     "image_path": "merge/308.png",
-    "filename": "308.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.904903173446655,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:33:49.511176"
   }
 }

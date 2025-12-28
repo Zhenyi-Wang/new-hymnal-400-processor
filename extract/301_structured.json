@@ -7,15 +7,15 @@
   "theme": "Devotional > Peace and Joy",
   "lyrics_author": "Charles W. Fry 1881",
   "music_author": "William S. Hays 1871\narr. Charles W. Fry 1883",
-  "lyrics": "1.\nI have found a friend in Jesus,\nHe's everything to me,\nHe's the fairest of ten thousand to my soul;\nThe Lily of the Valley, in Him alone I see\nAll I need to cleanse and make me fully whole.\nIn sorrow He's my comfort, in trouble He's my stay,\nHe tells me every care on Him to roll:\nHe's the Lily of the Valley, the Bright and Morning Star,\nHe's the fairest of ten thousand to my soul.\n\n[Refrain]\nLily of the Valley, the Bright and Morning Star,\nHe's the fairest of ten thousand to my soul.\n\n2.\nHe all my griefs has taken,\nAnd all my sorrows borne;\nIn temptation He's my strong and mighty tower;\nI have all for Him forsaken,\nAnd all my idols torn\nFrom my heart, and now He keeps me by His power.\nThough all the world forsake me,\nAnd Satan tempt me sore,\nThrough Jesus I shall safely reach the goal:\nHe's the Lily of the Valley, the Bright and Morning Star,\nHe's the fairest of ten thousand to my soul.\n\n[Refrain]\nLily of the Valley, the Bright and Morning Star,\nHe's the fairest of ten thousand to my soul.\n\n3.\nHe will never, never leave me,\nNor yet forsake me here,\nWhile I live by faith and do His blessed will;\nA wall of fire about me,\nI've nothing now to fear,\nWith His manna He my hungry soul shall fill.\nThen sweeping up to glory\nTo see His blessed face,\nWhere rivers of delight shall ever roll:\nHe's the Lily of the Valley, the Bright and Morning Star,\nHe's the fairest of ten thousand to my soul.\n\n[Refrain]\nLily of the Valley, the Bright and Morning Star,\nHe's the fairest of ten thousand to my soul.\n\n(Amen)",
+  "lyrics": "1.\nI have found a friend in Jesus,\nHe's ev'rything to me,\nHe's the fairest of ten thousand to my soul;\nThe Lily of the Valley, \nin Him alone I see\nAll I need to cleanse and make me fully whole.\nIn sorrow He's my comfort, \nin trouble He's my stay,\nHe tells me every care on Him to roll:\n\n[Refrain]\nHe's the Lily of the Valley, \nthe Bright and Morning Star,\nHe's the fairest of ten thousand to my soul.\n\n2.\nHe all my griefs has taken,\nAnd all my sorrows borne;\nIn temptation He's my strong and mighty tower;\nI have all for Him forsaken,\nAnd all my idols torn\nFrom my heart, and now He keeps me by His power.\nThough all the world forsake me,\nAnd Satan tempt me sore,\nThrough Jesus I shall safely reach the goal:\n\n[Refrain]\nHe's the Lily of the Valley, the Bright and Morning Star,\nHe's the fairest of ten thousand to my soul.\n\n3.\nHe will never, never leave me,\nNor yet forsake me here,\nWhile I live by faith and do His blessed will;\nA wall of fire about me,\nI've nothing now to fear,\nWith His manna He my hungry soul shall fill.\nThen sweeping up to glory\nTo see His blessed face,\nWhere rivers of delight shall ever roll:\n\n[Refrain]\nHe's the Lily of the Valley, the Bright and Morning Star,\nHe's the fairest of ten thousand to my soul.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.189464807510376,
-    "timestamp": "2025-10-30T17:33:07.223443",
+    "filename": "301.png",
     "image_path": "merge/301.png",
-    "filename": "301.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.189464807510376,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:33:07.223443"
   }
 }

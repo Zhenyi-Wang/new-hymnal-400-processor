@@ -7,15 +7,15 @@
   "theme": "Devotional > Forward with Jesus",
   "lyrics_author": "William D. Longstaff 1822-1894",
   "music_author": "George Coles Stebbins 1846-1945",
-  "lyrics": "1.\nTake time to be holy,\nSpeak oft with thy Lord;\nAbide in Him always,\nAnd feed on His Word;\nSpend much time in secret\nWith Jesus alone;\nMake friends of God's children,\nHelp those who are weak,\nForgetting in nothing\nHis blessing to seek.\n\n2.\nTake time to be holy,\nThe world rushes on;\nAnd run not before Him,\nWhat-ever betide;\nBy looking to Jesus,\nLike Him thou shalt be;\nThy friends in thy conduct\nHis likeness shall see.\n\n3.\nTake time to be holy,\nLet Him be thy guide,\nEach thought and each motive\nBeneath His control;\nIn joy or in sorrow,\nStill follow the Lord.\nAnd, looking to Jesus,\nStill trust in His Word.\n\n4.\nTake time to be holy,\nBe calm in thy soul,\nThus led by His Spirit\nTo fountains of love,\nThou soon shalt be fitted\nFor service above.\n\n(Amen)",
+  "lyrics": "1.\nTake time to be holy,\nSpeak oft with thy Lord;\nAbide in Him always,\nAnd feed on His Word;\nMake friends of God's children,\nHelp those who are weak,\nForgetting in nothing\nHis blessing to seek.\n\n2.\nTake time to be holy,\nThe world rushes on;\nSpend much time in secret.\nWith Jesus alone;\nBy looking to Jesus,\nLike Him thou shalt be;\nThy friends in thy conduct\nHis likeness shall see.\n\n3.\nTake time to be holy,\nLet Him be thy guide,\nAnd run not before Him,\nWhatever betide;\nIn joy or in sorrow,\nStill follow the Lord.\nAnd, looking to Jesus,\nStill trust in His Word.\n\n4.\nTake time to be holy,\nBe calm in thy soul,\nEach thought and each motive\nBeneath His control;\nThus led by His Spirit\nTo fountains of love,\nThou soon shalt be fitted\nFor service above.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.270127296447754,
-    "timestamp": "2025-10-30T17:34:28.927620",
+    "filename": "314.png",
     "image_path": "merge/314.png",
-    "filename": "314.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.270127296447754,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:34:28.927620"
   }
 }

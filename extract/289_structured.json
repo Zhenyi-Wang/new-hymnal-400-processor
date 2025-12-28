@@ -10,12 +10,12 @@
   "lyrics": "1.\nWe walk by faith, and not by sight;\nNo gracious words we hear\nFrom Him Who spake as man ne'er spake,\nBut we believe Him near.\n\n2.\nWe may not touch His hands and side,\nNor follow where He trod;\nBut in His promise we rejoice,\nAnd cry, \"My Lord and God!\"\n\n3.\nHelp then, O Lord, our unbelief;\nAnd may our faith abound,\nTo call on Thee when Thou art near,\nAnd seek where Thou art found.\n\n4.\nThat, when our life of faith is done,\nIn realms of clearer light\nWe may behold Thee as Thou art,\nWith full and endless sight.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.4985761642456055,
-    "timestamp": "2025-10-30T17:31:48.825222",
+    "filename": "289.png",
     "image_path": "merge/289.png",
-    "filename": "289.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.4985761642456055,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:31:48.825222"
   }
 }

@@ -10,12 +10,12 @@
   "lyrics": "1.\nIf you would have the dear Saviour from heaven\nWalk by your side from the morn till the even,\nThere is a rule that each day you must follow:\nHumble yourself to walk with God.\n\n[Refrain]\nHumble yourself and the Lord will draw near you;\nHumble yourself and His presence shall cheer you;\nHe will not walk with the proud or the scornful,\nHumble yourself to walk with God.\n\n2.\nJust as the Lord in the world's early ages\nWalked and communed with the prophets and sages,\nHe will come now if you meet the conditions:\nHumble yourself to walk with God.\n\n[Refrain]\nHumble yourself and the Lord will draw near you;\nHumble yourself and His presence shall cheer you;\nHe will not walk with the proud or the scornful,\nHumble yourself to walk with God.\n\n3.\nJust as the stream finds a bed that is lowly,\nSo Jesus walks with the pure and the holy;\nCast out your pride, and in heartfelt contrition,\nHumble yourself to walk with God.\n\n[Refrain]\nHumble yourself and the Lord will draw near you;\nHumble yourself and His presence shall cheer you;\nHe will not walk with the proud or the scornful,\nHumble yourself to walk with God.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 10.286454200744629,
-    "timestamp": "2025-10-30T17:34:49.199849",
+    "filename": "317.png",
     "image_path": "merge/317.png",
-    "filename": "317.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 10.286454200744629,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:34:49.199849"
   }
 }

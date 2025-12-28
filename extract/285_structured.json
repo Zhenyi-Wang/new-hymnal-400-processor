@@ -7,15 +7,15 @@
   "theme": "Devotional > Trust and Obedience",
   "lyrics_author": "J. C. Morgan",
   "music_author": "George C. Stebbins 1846-1945",
-  "lyrics": "1.\nAll my doubts I give to Jesus!\nI've His gracious promise heard\n\"I shall never be confounded\"\nI am trusting in that word.\n\n[Refrain]\nI am trusting, fully trusting,\nSweetly trusting in His word.\n\n2.\nAll my sin I lay on Jesus!\nHe doth wash me in His blood;\nHe will keep me pure and holy,\nHe will bring me home to God!\n\n[Refrain]\nI am trusting, fully trusting,\nSweetly trusting in His word.\n\n3.\nAll my fears I give to Jesus!\nRests my weary soul on Him;\nTho' my way be hid in darkness,\nNever can His light grow dim.\n\n[Refrain]\nI am trusting, fully trusting,\nSweetly trusting in His word.\n\n4.\nAll my joys I give to Jesus!\nHe is all I want of bliss;\nHe of all the worlds is Master,\nHe has all I need in this.\n\n[Refrain]\nI am trusting, fully trusting,\nSweetly trusting in His word.\n\n5.\nAll I am I give to Jesus!\nAll my body, all my soul,\nAll I have, and all I hope for,\nWhile eternal ages roll.\n\n[Refrain]\nI am trusting, fully trusting,\nSweetly trusting in His word.\n\n(Amen)",
+  "lyrics": "1.\nAll my doubts I give to Jesus!\nI've His gracious promise heard\n\"I shall never be confounded\"\nI am trusting in that word.\n\n[Refrain]\nI am trusting, fully trusting,\nSweetly trusting in His word.\nI am trusting, fully trusting,\nSweetly trusting in His word.\n\n2.\nAll my sin I lay on Jesus!\nHe doth wash me in His blood;\nHe will keep me pure and holy,\nHe will bring me home to God!\n\n[Refrain]\nI am trusting, fully trusting,\nSweetly trusting in His word.\nI am trusting, fully trusting,\nSweetly trusting in His word.\n\n3.\nAll my fears I give to Jesus!\nRests my weary soul on Him;\nTho' my way be hid in darkness,\nNever can His light grow dim.\n\n[Refrain]\nI am trusting, fully trusting,\nSweetly trusting in His word.\nI am trusting, fully trusting,\nSweetly trusting in His word.\n\n4.\nAll my joys I give to Jesus!\nHe is all I want of bliss;\nHe of all the worlds is Master,\nHe has all I need in this.\n\n[Refrain]\nI am trusting, fully trusting,\nSweetly trusting in His word.\nI am trusting, fully trusting,\nSweetly trusting in His word.\n\n5.\nAll I am I give to Jesus!\nAll my body, all my soul,\nAll I have, and all I hope for,\nWhile eternal ages roll.\n\n[Refrain]\nI am trusting, fully trusting,\nSweetly trusting in His word.\nI am trusting, fully trusting,\nSweetly trusting in His word.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 9.855843782424927,
-    "timestamp": "2025-10-30T17:31:23.300594",
+    "filename": "285.png",
     "image_path": "merge/285.png",
-    "filename": "285.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 9.855843782424927,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:31:23.300594"
   }
 }

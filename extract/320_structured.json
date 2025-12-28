@@ -5,17 +5,17 @@
   "subtitle": "ONWARD GO",
   "meter_name": "7. 3. 3. 7. 3. 7. 7. 7. 3.",
   "theme": "Devotional > Forward with Jesus",
-  "lyrics_author": "",
-  "music_author": "James McGranahan 1840-1907\narr. E. B.",
-  "lyrics": "1.\nTrusting in the Lord thy God,\nOnward go!\nHas He call'd thee to the plough?\nOnward go!\nIn this little moment then,\nOnward go!\nHolding fast His promised word,\nOnward go!\nNe'er deny His worthy name,\nTho' it bring reproach and shame;\nSpreading still His wondrous fame,\nOnward go!\n\n2.\nHas He call'd thee to the plough?\nOnward go!\nNight is coming, serve Him now;\nOnward go!\nIn this little moment then,\nOnward go!\nHolding fast His promised word,\nOnward go!\nFaith and love in service blend;\nOn His mighty arm depend;\nStanding fast until the end,\nOnward go!\n\n3.\nIn this little moment then,\nOnward go!\nIn thy ways acknowledge Him;\nOnward go!\nLet His mind be found in thee;\nOnward go!\nHolding fast His promised word,\nOnward go!\nLet His will thy pleasure be;\nThus in life and liberty,\nOnward go!\n\n(Amen)",
+  "lyrics_author": "arr. E. B.",
+  "music_author": "James McGranahan 1840-1907\n",
+  "lyrics": "1.\nTrusting in the Lord thy God,\nOnward go! Onward go!\nHolding fast His promised word,\nOnward go!\nNe'er deny His worthy name,\nTho' it bring reproach and shame;\nSpreading still His wondrous fame,\nOnward go!\n\n2.\nHas He call'd thee to the plough?\nOnward go! Onward go!\nNight is coming, serve Him now;\nOnward go!\nFaith and love in service blend;\nOn His mighty arm depend;\nStanding fast until the end,\nOnward go!\n\n3.\nIn this little moment then,\nOnward go! Onward go!\nIn thy ways acknowledge Him;\nOnward go!\nLet His mind be found in thee;\nLet His will thy pleasure be;\nThus in life and liberty,\nOnward go!\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 5.648908376693726,
-    "timestamp": "2025-10-30T17:35:09.752775",
+    "filename": "320.png",
     "image_path": "merge/320.png",
-    "filename": "320.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 5.648908376693726,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:35:09.752775"
   }
 }

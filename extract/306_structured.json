@@ -7,15 +7,15 @@
   "theme": "Devotional > Peace and Joy",
   "lyrics_author": "Luther B. Bridgers 1910",
   "music_author": "Luther B. Bridgers 1910",
-  "lyrics": "1.\nThere's within my heart a melody,\nJesus whispers sweet and low,\n\"Fear not, I am with thee, peace, be still,\"\nIn all of life's ebb and flow.\n\n[Refrain]\nJesus, Jesus, Sweetest name I know,\nFills my ev'ry longing, Keeps me singing as I go.\n\n2.\nAll my life was wreck'd by sin and strife,\nDiscord filled my heart with pain,\nJesus swept across the broken strings,\nStirr'd the slumbering chords again.\n\n[Refrain]\nJesus, Jesus, Sweetest name I know,\nFills my ev'ry longing, Keeps me singing as I go.\n\n3.\nFeasting on the riches of His grace,\nResting 'neath His sheltering wing,\nAlways looking on His smiling face,\nThat is why I shout and sing.\n\n[Refrain]\nJesus, Jesus, Sweetest name I know,\nFills my ev'ry longing, Keeps me singing as I go.\n\n(Amen)",
+  "lyrics": "1.\nThere's within my heart a melody,\nJesus whispers sweet and low,\n\"Fear not, I am with thee, peace, be still,\"\nIn all of life's ebb and flow.\n\n[Refrain]\nJesus, Jesus, Jesus, \nSweetest name I know,\nFills my ev'ry longing, \nKeeps me singing as I go.\n\n2.\nAll my life was wreck'd by sin and strife,\nDiscord filled my heart with pain,\nJesus swept across the broken strings,\nStirr'd the slumb'ring chords again.\n\n[Refrain]\nJesus, Jesus, Jesus, \nSweetest name I know,\nFills my ev'ry longing, \nKeeps me singing as I go.\n\n3.\nFeasting on the riches of His grace,\nResting 'neath His shelt'ring wing,\nAlways looking on His smiling face,\nThat is why I shout and sing.\n\n[Refrain]\nJesus, Jesus, Jesus, \nSweetest name I know,\nFills my ev'ry longing, \nKeeps me singing as I go.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.315521478652954,
-    "timestamp": "2025-10-30T17:33:35.851992",
+    "filename": "306.png",
     "image_path": "merge/306.png",
-    "filename": "306.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.315521478652954,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:33:35.851992"
   }
 }

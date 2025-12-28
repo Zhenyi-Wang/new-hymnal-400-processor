@@ -7,15 +7,15 @@
   "theme": "Devotional > Trust and Obedience",
   "lyrics_author": "Elisha A. Hoffman 1839-1929",
   "music_author": "Anthony J. Showalter 1858-1924",
-  "lyrics": "1.\nWhat a fellowship, what a joy divine,\nleaning on the everlasting arms;\nwhat a blessedness, what a peace is mine,\nleaning on the everlasting arms.\n\n[Refrain]\nLeaning, leaning,\nSafe and secure from all alarms;\nleaning, leaning,\nleaning on the everlasting arms.\n\n2.\nO how sweet to walk in this pilgrim way,\nleaning on the everlasting arms;\nO how bright the path grows from day to day,\nleaning on the everlasting arms.\n\n[Refrain]\nLeaning, leaning,\nSafe and secure from all alarms;\nleaning, leaning,\nleaning on the everlasting arms.\n\n3.\nWhat have I to dread, what have I to fear,\nleaning on the everlasting arms;\nI have blessed peace with my Lord so near,\nleaning on the everlasting arms.\n\n[Refrain]\nLeaning, leaning,\nSafe and secure from all alarms;\nleaning, leaning,\nleaning on the everlasting arms.\n\n(Amen)",
+  "lyrics": "1.\nWhat a fellowship, what a joy divine,\nleaning on the everlasting arms;\nwhat a blessedness, what a peace is mine,\nleaning on the everlasting arms.\n\n[Refrain]\nLeaning, leaning,\nSafe and secure from all alarms;\nLeaning, leaning,\nLeaning on the everlasting arms.\n\n2.\nO how sweet to walk in this pilgrim way,\nleaning on the everlasting arms;\nO how bright the path grows from day to day,\nleaning on the everlasting arms.\n\n[Refrain]\nLeaning, leaning,\nSafe and secure from all alarms;\nLeaning, leaning,\nLeaning on the everlasting arms.\n\n3.\nWhat have I to dread, what have I to fear,\nleaning on the everlasting arms;\nI have blessed peace with my Lord so near,\nleaning on the everlasting arms.\n\n[Refrain]\nLeaning, leaning,\nSafe and secure from all alarms;\nLeaning, leaning,\nLeaning on the everlasting arms.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 5.653362274169922,
-    "timestamp": "2025-10-30T17:31:02.337489",
+    "filename": "282.png",
     "image_path": "merge/282.png",
-    "filename": "282.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 5.653362274169922,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:31:02.337489"
   }
 }

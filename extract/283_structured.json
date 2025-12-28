@@ -7,15 +7,15 @@
   "theme": "Devotional > Trust and Obedience",
   "lyrics_author": "William T. Sleeper 1819-1904",
   "music_author": "George C. Stebbins 1846-1945",
-  "lyrics": "1.\nOut of my bondage, sorrow, and night,\nJesus, I come,\nInto Thy freedom, gladness, and light,\nJesus, I come;\nOut of my sickness into Thy health,\nOut of my want and into Thy wealth,\nOut of my sin and into Thyself,\nJesus, I come to Thee.\n\n2.\nOut of my shameful failure and loss,\nJesus, I come,\nInto the glorious gain of Thy cross,\nJesus, I come;\nOut of earth's sorrows into Thy balm,\nOut of life's storms and into Thy calm,\nOut of distress to jubilant psalm,\nJesus, I come to Thee.\n\n3.\nOut of unrest and arrogant pride,\nJesus, I come,\nInto Thy blessed will to abide,\nJesus, I come;\nOut of myself to dwell in Thy love,\nOut of despair into raptures above,\nUpward for aye on wings like a dove,\nJesus, I come to Thee.\n\n4.\nOut of the fear and dread of the tomb,\nJesus, I come,\nInto the joy and light of Thy home,\nJesus, I come,\nOut of the depths of ruin untold,\nInto the peace of Thy sheltering fold,\nEver Thy glorious face to behold,\nJesus, I come to Thee.\n\n(Amen)",
+  "lyrics": "1.\nOut of my bondage, sorrow, and night,\nJesus, I come, Jesus, I come,\nInto Thy freedom, gladness, and light,\nJesus, I come to Thee;\nOut of my sickness into Thy health,\nOut of my want and into Thy wealth,\nOut of my sin and into Thyself,\nJesus, I come to Thee.\n\n2.\nOut of my shameful failure and loss,\nJesus, I come, Jesus, I come,\nInto the glorious gain of Thy cross,\nJesus, I come to Thee;\nOut of earth's sorrows into Thy balm,\nOut of life's storms and into Thy calm,\nOut of distress to jubilant psalm,\nJesus, I come to Thee.\n\n3.\nOut of unrest and arrogant pride,\nJesus, I come, Jesus, I come,\nInto Thy blessed will to abide,\nJesus, I come to Thee;\nOut of myself to dwell in Thy love,\nOut of despair into raptures above,\nUpward for aye on wings like a dove,\nJesus, I come to Thee.\n\n4.\nOut of the fear and dread of the tomb,\nJesus, I come, Jesus, I come,\nInto the joy and light of Thy home,\nJesus, I come to Thee;\nOut of the depths of ruin untold,\nInto the peace of Thy sheltering fold,\nEver Thy glorious face to behold,\nJesus, I come to Thee.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.129330635070801,
-    "timestamp": "2025-10-30T17:31:08.467334",
+    "filename": "283.png",
     "image_path": "merge/283.png",
-    "filename": "283.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.129330635070801,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:31:08.467334"
   }
 }

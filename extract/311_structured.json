@@ -10,12 +10,12 @@
   "lyrics": "1.\nI want to be like Jesus,\nSo lowly and so meek,\nFor no one mark'd an angry word\nThat ever heard Him speak.\n\n2.\nI want to be like Jesus,\nSo frequently in prayer,\nAlone upon the mountain top;\nHe met His Father there.\n\n3.\nI want to be like Jesus,\nI never, never find,\nThat He, though persecuted, was\nTo anyone unkind!\n\n4.\nI want to be like Jesus,\nWho sweetly said to all,\n\"Let little children come to Me\";\nI would obey the call.\n\n5.\nBut oh, I'm not like Jesus,\nAs anyone may see;\nO gentle Saviour, send Thy grace,\nAnd make me like to Thee.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.704660177230835,
-    "timestamp": "2025-10-30T17:34:08.497839",
+    "filename": "311.png",
     "image_path": "merge/311.png",
-    "filename": "311.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.704660177230835,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:34:08.497839"
   }
 }

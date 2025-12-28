@@ -7,15 +7,15 @@
   "theme": "Devotional > Forward with Jesus",
   "lyrics_author": "C. P. Jones 1900",
   "music_author": "C. P. Jones 1900",
-  "lyrics": "1.\nDeeper, deeper in the love of Jesus\nDaily let me go;\nHigher, higher in the school of wisdom,\nStill my life is wholly lost in Jesus\nGo;\n\n[Refrain]\nMore of grace to know,\nAnd His perfect will.\nO deeper yet, I pray,\nLet me fruitful grow,\nPerfected at last.\nO deeper yet, I pray, and higher every day,\nAnd wiser, blessed Lord,\nIn Thy precious, holy Word.\n\n2.\nDeeper, deeper! blessed Holy Spirit.\nTake me deeper, still.\nTill my life is wholly lost in Jesus\nGo;\n\n[Refrain]\nMore of grace to know,\nAnd His perfect will.\nO deeper yet, I pray,\nLet me fruitful grow,\nPerfected at last.\nO deeper yet, I pray, and higher every day,\nAnd wiser, blessed Lord,\nIn Thy precious, holy Word.\n\n3.\nDeeper, deeper! tho' it cost hard trials,\nDeep-er let me go;\nRooted in the holy love of Jesus,\nPast,\n\n[Refrain]\nMore of grace to know,\nAnd His perfect will.\nO deeper yet, I pray,\nLet me fruitful grow,\nPerfected at last.\nO deeper yet, I pray, and higher every day,\nAnd wiser, blessed Lord,\nIn Thy precious, holy Word.\n\n4.\nDeeper, higher, every day in Jesus,\nTill all conflict past,\nFinds me conq'ror, and in His own image,\nLord,\n\n[Refrain]\nMore of grace to know,\nAnd His perfect will.\nO deeper yet, I pray,\nLet me fruitful grow,\nPerfected at last.\nO deeper yet, I pray, and higher every day,\nAnd wiser, blessed Lord,\nIn Thy precious, holy Word.\n\n(Amen)",
+  "lyrics": "1.\nDeeper, deeper in the love of Jesus\nDaily let me go;\nHigher, higher in the school of wisdom,\nMore of grace to know.\n\n[Refrain]\nO deeper yet, I pray,\nand higher ev'ry day,\nand wiser, blessed Lord,\nIn Thy precious, holy Word.\n\n2.\nDeeper, deeper! blessed Holy Spirit.\nTake me deeper, still.\nTill my life is wholly lost in Jesus\nAnd His perfect will.\n\n[Refrain]\nO deeper yet, I pray,\nand higher ev'ry day,\nand wiser, blessed Lord,\nIn Thy precious, holy Word.\n\n3.\nDeeper, deeper! tho' it cost hard trials,\nDeeper let me go;\nRooted in the holy love of Jesus,\nLet me fruitful grow.\n\n[Refrain]\nO deeper yet, I pray,\nand higher ev'ry day,\nand wiser, blessed Lord,\nIn Thy precious, holy Word.\n\n4.\nDeeper, higher, ev'ry day in Jesus,\nTill all conflict past,\nFinds me conq'ror, and in His own image,\nPerfected at last.\n\n[Refrain]\nO deeper yet, I pray,\nand higher ev'ry day,\nand wiser, blessed Lord,\nIn Thy precious, holy Word.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.137978792190552,
-    "timestamp": "2025-10-30T17:34:35.065991",
+    "filename": "315.png",
     "image_path": "merge/315.png",
-    "filename": "315.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.137978792190552,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:34:35.065991"
   }
 }

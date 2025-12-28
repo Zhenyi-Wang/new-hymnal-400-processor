@@ -7,15 +7,15 @@
   "theme": "Devotional > Peace and Joy",
   "lyrics_author": "Eliza E. Hewitt 1851-1920",
   "music_author": "William J. Kirkpatrick 1838-1921",
-  "lyrics": "1.\nThe trusting heart to Jesus clings,\nNor any ill forbodes,\nThe passing days bring many cares,\n\"Fear not,\" I hear Him say,\nBut at the cross of Calvary sings,\nPraise God for lifted loads!\n\n[Refrain]\nSinging I go along life's road,\nPraising the Lord, Praising the Lord,\nSinging I go along life's road,\nFor Jesus has lifted my load.\n\n2.\nThe passing days bring many cares,\n\"Fear not,\" I hear Him say,\nAnd when my fears are turned to prayer,\nThe burdens slip away.\n\n[Refrain]\nSinging I go along life's road,\nPraising the Lord, Praising the Lord,\nSinging I go along life's road,\nFor Jesus has lifted my load.\n\n3.\nHe tells me of my Father's love,\nAnd never slumbering eye,\nMy everlasting King above,\nWill all my needs supply.\n\n[Refrain]\nSinging I go along life's road,\nPraising the Lord, Praising the Lord,\nSinging I go along life's road,\nFor Jesus has lifted my load.\n\n4.\nWhen to the throne of grace I flee,\nI find the promise true,\nThe mighty arms upholding me,\nWill bear my burdens too.\n\n[Refrain]\nSinging I go along life's road,\nPraising the Lord, Praising the Lord,\nSinging I go along life's road,\nFor Jesus has lifted my load.\n\n(Amen)",
+  "lyrics": "1.\nThe trusting heart to Jesus clings,\nNor any ill forbodes,\nBut at the cross of Calv'ry sings,\nPraise God for lifted loads!\n\n[Refrain]\nSinging I go along life's road,\nPraising the Lord, Praising the Lord,\nSinging I go along life's road,\nFor Jesus has lifted my load.\n\n2.\nThe passing days bring many cares,\n\"Fear not,\" I hear Him say,\nAnd when my fears are turned to prayer,\nThe burdens slip away.\n\n[Refrain]\nSinging I go along life's road,\nPraising the Lord, Praising the Lord,\nSinging I go along life's road,\nFor Jesus has lifted my load.\n\n3.\nHe tells me of my Father's love,\nAnd never slumb'ring eye,\nMy everlasting King above,\nWill all my needs supply.\n\n[Refrain]\nSinging I go along life's road,\nPraising the Lord, Praising the Lord,\nSinging I go along life's road,\nFor Jesus has lifted my load.\n\n4.\nWhen to the throne of grace I flee,\nI find the promise true,\nThe mighty arms upholding me,\nWill bear my burdens too.\n\n[Refrain]\nSinging I go along life's road,\nPraising the Lord, Praising the Lord,\nSinging I go along life's road,\nFor Jesus has lifted my load.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 7.415537118911743,
-    "timestamp": "2025-10-30T17:33:24.574029",
+    "filename": "304.png",
     "image_path": "merge/304.png",
-    "filename": "304.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 7.415537118911743,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:33:24.574029"
   }
 }

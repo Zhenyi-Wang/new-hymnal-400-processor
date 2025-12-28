@@ -7,15 +7,15 @@
   "theme": "Devotional > Trust and Obedience",
   "lyrics_author": "Annie S. Hawks 1872\nrefrain by Robert Lowry 1872",
   "music_author": "Robert Lowry 1872",
-  "lyrics": "1.\nI need Thee every hour, Most gracious Lord;\nNo tender voice like Thine Can peace afford.\n\n[Refrain]\nI need Thee, oh, I need Thee!\nEvery hour I need Thee,\nOh, bless me now, my Saviour! I come to Thee.\n\n2.\nI need Thee every hour; Stay Thou near by;\nTemptations lose their power When Thou art nigh.\n\n[Refrain]\nI need Thee, oh, I need Thee!\nEvery hour I need Thee,\nOh, bless me now, my Saviour! I come to Thee.\n\n3.\nI need Thee every hour, In joy or pain;\nCome quickly and abide, Or life is vain.\n\n[Refrain]\nI need Thee, oh, I need Thee!\nEvery hour I need Thee,\nOh, bless me now, my Saviour! I come to Thee.\n\n4.\nI need Thee every hour; Teach me Thy will;\nAnd Thy rich promises In me fulfil.\n\n[Refrain]\nI need Thee, oh, I need Thee!\nEvery hour I need Thee,\nOh, bless me now, my Saviour! I come to Thee.\n\n5.\nI need Thee every hour, Most Holy One;\nOh, make me Thine indeed, Thou blessed Son!\n\n[Refrain]\nI need Thee, oh, I need Thee!\nEvery hour I need Thee,\nOh, bless me now, my Saviour! I come to Thee.\n\n(Amen)",
+  "lyrics": "1.\nI need Thee ev'ry hour, \nMost gracious Lord;\nNo tender voice like Thine \nCan peace afford.\n\n[Refrain]\nI need Thee, oh, I need Thee!\nEv'ry hour I need Thee,\nOh, bless me now, my Saviour! \nI come to Thee.\n\n2.\nI need Thee ev'ry hour; \nStay Thou near by;\nTemptations lose their power \nWhen Thou art nigh.\n\n[Refrain]\nI need Thee, oh, I need Thee!\nEv'ry hour I need Thee,\nOh, bless me now, my Saviour! \nI come to Thee.\n\n3.\nI need Thee every hour, \nIn joy or pain;\nCome quickly and abide, \nOr life is vain.\n\n[Refrain]\nI need Thee, oh, I need Thee!\nEv'ry hour I need Thee,\nOh, bless me now, my Saviour! \nI come to Thee.\n\n4.\nI need Thee every hour; \nTeach me Thy will;\nAnd Thy rich promises \nIn me fulfil.\n\n[Refrain]\nI need Thee, oh, I need Thee!\nEv'ry hour I need Thee,\nOh, bless me now, my Saviour! \nI come to Thee.\n\n5.\nI need Thee every hour, \nMost Holy One;\nOh, make me Thine indeed, \nThou blessed Son!\n\n[Refrain]\nI need Thee, oh, I need Thee!\nEvery hour I need Thee,\nOh, bless me now, my Saviour! I come to Thee.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 4.9765119552612305,
-    "timestamp": "2025-10-30T17:31:13.444355",
+    "filename": "284.png",
     "image_path": "merge/284.png",
-    "filename": "284.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 4.9765119552612305,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:31:13.444355"
   }
 }

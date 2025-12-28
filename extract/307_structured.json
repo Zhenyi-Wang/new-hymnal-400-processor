@@ -7,15 +7,15 @@
   "theme": "Devotional > Peace and Joy",
   "lyrics_author": "Ji-fa Xu 1980\ntr. Bruce Chan 1994\nalt. Ivy Balchin 1995",
   "music_author": "Ji-fa Xu 1980",
-  "lyrics": "1.\nWe sing His praise, Who made the world:\nFragrant flowers in fields of green.\nStream-leaping fish, birds on the wing,\nBright sky, blue sea His grace is seen.\n\n[Refrain]\nPraise Him our Father!\nThank Him our Father!\nShow'ring countless blessings on the world.\nWith happy voices let us keep singing,\nOffering Him our anthems of praise!\nOffering Him our anthems of praise!\n\n2.\nWe sing His praise, Who made all things:\nGreen hills, wide plains, clear flowing brook.\nLife is His gift, He makes all thrive;\nAnd makes each day in splendour look.\n\n[Refrain]\nPraise Him our Father!\nThank Him our Father!\nShow'ring countless blessings on the world.\nWith happy voices let us keep singing,\nOffering Him our anthems of praise!\nOffering Him our anthems of praise!\n\n3.\nWe sing His praise, our Maker God,\nSpring, summer, fall and winter rage.\nSing of His love unceasingly,\nEngrave His name from age to age.\n\n[Refrain]\nPraise Him our Father!\nThank Him our Father!\nShow'ring countless blessings on the world.\nWith happy voices let us keep singing,\nOffering Him our anthems of praise!\nOffering Him our anthems of praise!\n\n(Amen)",
+  "lyrics": "1.\nWe sing His praise, Who made the world:\nFragrant flowers in fields of green.\nStream-leaping fish, birds on the wing,\nBright sky, blue sea His grace is seen.\n\n[Refrain]\nPraise Him our Father!\nThank Him our Father!\nShow'ring countless blessings on the world.\nWith happy voices let us keep singing,\nOff'ring Him our anthems of praise!\nOff'ring Him our anthems of praise!\n\n2.\nWe sing His praise, Who made all things:\nGreen hills, wide plains, clear flowing brook.\nLife is His gift, He makes all thrive;\nAnd makes each day in splendour look.\n\n[Refrain]\nPraise Him our Father!\nThank Him our Father!\nShow'ring countless blessings on the world.\nWith happy voices let us keep singing,\nOff'ring Him our anthems of praise!\nOff'ring Him our anthems of praise!\n\n3.\nWe sing His praise, our Maker God,\nSpring, summer, fall and winter rage.\nSing of His love unceasingly,\nEngrave His name from age to age.\n\n[Refrain]\nPraise Him our Father!\nThank Him our Father!\nShow'ring countless blessings on the world.\nWith happy voices let us keep singing,\nOff'ring Him our anthems of praise!\nOff'ring Him our anthems of praise!\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.753418684005737,
-    "timestamp": "2025-10-30T17:33:42.605789",
+    "filename": "307.png",
     "image_path": "merge/307.png",
-    "filename": "307.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.753418684005737,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:33:42.605789"
   }
 }

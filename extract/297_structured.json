@@ -10,12 +10,12 @@
   "lyrics": "1.\nThere is sunshine in my soul today,\nMore glorious and bright\nThan glows in any earthly sky,\nFor Jesus is my light.\n\n[Refrain]\nO there's sunshine, blessed sunshine,\nWhile the peaceful, happy moments roll;\nWhen Jesus shows His smiling face,\nThere is sunshine in my soul.\n\n2.\nThere is music in my soul today,\nA carol to my King;\nAnd Jesus, listening, can hear\nThe songs I cannot sing.\n\n[Refrain]\nO there's sunshine, blessed sunshine,\nWhile the peaceful, happy moments roll;\nWhen Jesus shows His smiling face,\nThere is sunshine in my soul.\n\n3.\nThere is spring-time in my soul today,\nFor when the Lord is near,\nThe dove of peace sings in my heart,\nThe flow'rs of grace appear.\n\n[Refrain]\nO there's sunshine, blessed sunshine,\nWhile the peaceful, happy moments roll;\nWhen Jesus shows His smiling face,\nThere is sunshine in my soul.\n\n4.\nThere is gladness in my soul today,\nAnd hope and praise and love,\nFor blessings which He gives me now,\nFor joys laid up above.\n\n[Refrain]\nO there's sunshine, blessed sunshine,\nWhile the peaceful, happy moments roll;\nWhen Jesus shows His smiling face,\nThere is sunshine in my soul.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 7.606169700622559,
-    "timestamp": "2025-10-30T17:32:41.767230",
+    "filename": "297.png",
     "image_path": "merge/297.png",
-    "filename": "297.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 7.606169700622559,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:32:41.767230"
   }
 }

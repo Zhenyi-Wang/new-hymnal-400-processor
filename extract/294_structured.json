@@ -7,15 +7,15 @@
   "theme": "Devotional > Peace and Joy",
   "lyrics_author": "Anne S. Murphy ?-1942",
   "music_author": "Anne S. Murphy ?-1942",
-  "lyrics": "1.\nThere's a peace in my heart\nThat the world never gave,\nA peace it cannot take away;\nTho' the trials of life May surround like a cloud,\nI've a peace that has come there to stay!\nJoyful, all ye nations, rise,\njoin the triumph of the skies;\nwith th'angelic hosts proclaim,\n\"Christ is born in Bethlehem!\"\n\n[Refrain]\nConstantly abiding, Jesus is mine,\nConstantly abiding, Jesus is mine, yes,\nJesus is mine, Constantly abiding,\nrapture divine; He never leaves me lonely,\nwhispers, O so kind:\n\"I will never leave thee.\" Jesus is mine.\n\n2.\nAll the world seemed to sing Of a Saviour and King,\nWhen peace sweetly came to my heart;\nTroubles all fled away And my night turn'd to day,\nBlessed Jesus, how glorious Thou art!\n\n[Refrain]\nConstantly abiding, Jesus is mine,\nConstantly abiding, Jesus is mine, yes,\nJesus is mine, Constantly abiding,\nrapture divine; He never leaves me lonely,\nwhispers, O so kind:\n\"I will never leave thee.\" Jesus is mine.\n\n3.\nThis treasure I have In a temple of clay,\nWhile here on His footstool I roam;\nBut He's coming to take Me some glorious day,\nO'er there to my heavenly home!\n\n[Refrain]\nConstantly abiding, Jesus is mine,\nConstantly abiding, Jesus is mine, yes,\nJesus is mine, Constantly abiding,\nrapture divine; He never leaves me lonely,\nwhispers, O so kind:\n\"I will never leave thee.\" Jesus is mine.\n\n(Amen)",
+  "lyrics": "1.\nThere's a peace in my heart\nThat the world never gave,\nA peace it cannot take away;\nTho' the trials of life \nMay surround like a cloud,\nI've a peace that has come there to stay!\n\n[Refrain]\nConstantly abiding, Jesus is mine,\nConstantly abiding, rapture divine,\nHe never leaves me lonely, whispers, O so kind:\n\"I will never leave thee.\" Jesus is mine.\n\n2.\nAll the world seemed to sing \nOf a Saviour and King,\nWhen peace sweetly came to my heart;\nTroubles all fled away \nAnd my night turn'd to day,\nBlessed Jesus, how glorious Thou art!\n\n[Refrain]\nConstantly abiding, Jesus is mine,\nConstantly abiding, rapture divine,\nHe never leaves me lonely, whispers, O so kind:\n\"I will never leave thee.\" Jesus is mine.\n\n3.\nThis treasure I have \nIn a temple of clay,\nWhile here on His footstool I roam;\nBut He's coming to take \nMe some glorious day,\nO'er there to my heavenly home!\n\n[Refrain]\nConstantly abiding, Jesus is mine,\nConstantly abiding, rapture divine,\nHe never leaves me lonely, whispers, O so kind:\n\"I will never leave thee.\" Jesus is mine.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 7.382008075714111,
-    "timestamp": "2025-10-30T17:32:23.213107",
+    "filename": "294.png",
     "image_path": "merge/294.png",
-    "filename": "294.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 7.382008075714111,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:32:23.213107"
   }
 }

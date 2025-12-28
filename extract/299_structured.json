@@ -10,12 +10,12 @@
   "lyrics": "1.\nJesus, Lover of my soul,\nLet me to Thy bosom fly,\nWhile the nearer waters roll,\nWhile the tempest still is high:\nHide me, O my Saviour, hide,\nTill the storm of life is past;\nSafe into the haven guide,\nO receive my soul at last!\n\n2.\nOther refuge have I none;\nHangs my helpless soul on Thee;\nLeave, ah! leave me not alone,\nStill support and comfort me.\nAll my trust on Thee is stayed,\nAll my help from Thee I bring;\nCover my defenseless head\nWith the shadow of Thy wing.\n\n3.\nThou, O Christ, art all I want;\nMore than all in Thee I find:\nRaise the fallen, cheer the faint,\nHeal the sick, and lead the blind.\nJust and holy is Thy name;\nI am all unrighteousness;\nFalse and full of sin I am,\nThou art full of truth and grace.\n\n4.\nPlenteous grace with Thee is found,\nGrace to cover all my sin;\nLet the healing streams abound;\nMake and keep me pure within.\nThou of life the Fountain art,\nFreely let me take of Thee;\nSpring Thou up within my heart,\nRise to all eternity.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 7.723880767822266,
-    "timestamp": "2025-10-30T17:32:53.631308",
+    "filename": "299.png",
     "image_path": "merge/299.png",
-    "filename": "299.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 7.723880767822266,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:32:53.631308"
   }
 }

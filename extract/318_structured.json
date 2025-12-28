@@ -7,15 +7,15 @@
   "theme": "Devotional > Forward with Jesus",
   "lyrics_author": "Gui-sheng Wu 1982\ntr. Wen-in Ng 1994",
   "music_author": "Xiao-guang Hu 1982",
-  "lyrics": "1.\nJesu once lived in our world,\nGrew in wisdom aye increased,\nIn all things our example.\n\n2.\nJesus's wisdom aye increased,\nListening, asking,\nstatue too; Word made flesh among us dwelt,\nIn all things our example.\n\n3.\nJesus's stature aye increased,\nIn God's business\nseeking truth; From You Jesu we would learn,\nIn all things our example.\n\n4.\nMay God's favour aye increased,\nGod's will on earth\nlaboured long; Like You Jesu we would be,\nIn all things our example.\n\n5.\nHuman favour aye increased,\nTake the lead in\nbeing obeyed; Jesu we would follow You,\nIn all things our example.\n\n6.\nServing all; More like Jesu we would be,\nLowly, humble, teachable.\n\n7.\nBearing burdens, faithful, strong.\n\n8.\nLoving God more day by day.\n\n9.\nLoving others, just like salt.\n\n(Amen)",
+  "lyrics": "1.\nJesus once lived in our world,\nGrew in wisdom stature too;\nWord made flesh among us dwelt,\nIn all things our example.\n\n2.\nJesus' wisdom aye increas'd,\nList'ning, asking, seeking truth;\nFrom You Jesus we would learn,\nLowly, humble, teachable.\n\n3.\nJesus' stature aye increas'd,\nIn God's bus'ness labour'd long;\nLike You Jesus we would be,\nBearing burdens, faithful, strong.\n\n4.\nMay God's favour aye increas'd,\nGod's will on earth be obey'd;\nJesus we would follow You,\nLoving God more day by day.\n\n5.\nHuman favour aye increas'd,\nTake the lead in serving all;\nMore like Jesus we would be,\nLoving others, just like salt.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.053436756134033,
-    "timestamp": "2025-10-30T17:34:55.253859",
+    "filename": "318.png",
     "image_path": "merge/318.png",
-    "filename": "318.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.053436756134033,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:34:55.253859"
   }
 }
