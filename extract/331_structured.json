@@ -7,15 +7,15 @@
   "theme": "Devotional > Forward with Jesus",
   "lyrics_author": "Wen-hao Cai 1982\ntr. T. K. Chiu 1983\nalt. Ivy Balchin 1995",
   "music_author": "Lü-fu Yang 1982",
-  "lyrics": "1.\nAbraham, Father of our faith,\nObeying his God gave his son;\nFaith alone his righteousness,\nI will learn of him.\n\n2.\nGod called Moses, \"go to save Your own people\nfrom being slaves;\"\nTeach them to keep My commandments,\nI will learn of him.\n\n3.\nDavid, is the shepherd king,\nLoved God, people, loved country.\nWith repentance sins confessed,\nI will learn of him.\n\n4.\nPeter, the great apostle,\nFirst knew Jesus as the \"Son of God\",\nFeeding sheep, his love to the Lord,\nI will learn of him.\n\n5.\nPaul is Christ's most faithful servant,\nBuilding the Church to preach the cross,\nShared Christ's suffering with deep joy,\nI will learn of him.\n\n6.\nFor all the saints in ages past,\nWhose lives of faith e'er remain;\nLoved by Father, loved by us.\nWe will learn of them.\n\n(Amen)",
+  "lyrics": "1.\nAbraham, Father of our faith,\nObeying his God gave his son;\nFaith alone his righteousness,\nI will learn of him.\n\n2.\nGod called Moses, \"go to save \nYour own people from being slaves;\nTeach them to keep My commandments.\"\nI will learn of him.\n\n3.\nDavid, is the shepherd king,\nLoved God, people, loved country.\nWith repentance sins confessed,\nI will learn of him.\n\n4.\nPeter, the great apostle,\nFirst knew Jesus as the \"Son of God\",\nFeeding sheep, his love to the Lord,\nI will learn of him.\n\n5.\nPaul is Christ's most faithful servant,\nBuilding the Church to preach the cross,\nShared Christ's suffering with deep joy,\nI will learn of him.\n\n6.\nFor all the saints in ages past,\nWhose lives of faith ever remain;\nLoved by Father, loved by us.\nWe will learn of them.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 7.242370128631592,
-    "timestamp": "2025-10-30T17:36:25.945490",
+    "filename": "331.png",
     "image_path": "merge/331.png",
-    "filename": "331.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 7.242370128631592,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:36:25.945490"
   }
 }

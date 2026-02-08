@@ -7,15 +7,15 @@
   "theme": "Devotional > Consecration",
   "lyrics_author": "Philip P. Bliss 1838-1876 alt. 1995",
   "music_author": "Anonymous",
-  "lyrics": "1.\nHear the words our Saviour hath spoken,\nWords of life faithful and true;\nWho are careless, pray'rless should recall,\nChrist says \"Blest are they that do.\"\nHearing, fearing them can ne'er save us,\nBlest, O blest are they that do.\nSanctified, glorified now and e'er,\nGain access to the tree of life.\n\n(Refrain)\nBlest are they that do His commandments,\nBlest are they, O blest are they;\nBlest are they that do His commandments,\nBlest are they, O blest are they.\n\n2.\nAll in vain we hear His commandments,\nAll in vain His promises too;\nWho are careless, pray'rless should recall,\nChrist says \"Blest are they that do.\"\nHearing, fearing them can ne'er save us,\nBlest, O blest are they that do.\nSanctified, glorified now and e'er,\nGain access to the tree of life.\n\n(Refrain)\nBlest are they that do His commandments,\nBlest are they, O blest are they;\nBlest are they that do His commandments,\nBlest are they, O blest are they.\n\n3.\nThey may enter the city with joy,\nFree from sin, sorrow and strife;\nWho are careless, pray'rless should recall,\nChrist says \"Blest are they that do.\"\nHearing, fearing them can ne'er save us,\nBlest, O blest are they that do.\nSanctified, glorified now and e'er,\nGain access to the tree of life.\n\n(Refrain)\nBlest are they that do His commandments,\nBlest are they, O blest are they;\nBlest are they that do His commandments,\nBlest are they, O blest are they.\n\n(Amen)",
+  "lyrics": "1.\nHear the words our Saviour hath spoken,\nWords of life faithful and true;\nWho are careless, pray'rless should recall,\nChrist says \"Blest are they that do.\"\n\n(Refrain)\nBlest are they that do His commandments,\nBlest are they, O blest are they;\nBlest are they that do His commandments,\nBlest are they, O blest are they.\n\n2.\nAll in vain we hear His commandments,\nAll in vain His promises too;\nHearing, fearing them can ne'er save us,\nBlest, O blest are they that do.\n\n(Refrain)\nBlest are they that do His commandments,\nBlest are they, O blest are they;\nBlest are they that do His commandments,\nBlest are they, O blest are they.\n\n3.\nThey may enter the city with joy,\nFree from sin, sorrow and strife;\nSanctified, glorified now and e'er,\nGain access to the tree of life.\n\n(Refrain)\nBlest are they that do His commandments,\nBlest are they, O blest are they;\nBlest are they that do His commandments,\nBlest are they, O blest are they.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.547514200210571,
-    "timestamp": "2025-10-30T17:38:26.258144",
+    "filename": "349.png",
     "image_path": "merge/349.png",
-    "filename": "349.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.547514200210571,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:38:26.258144"
   }
 }

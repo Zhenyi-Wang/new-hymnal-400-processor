@@ -5,17 +5,17 @@
   "subtitle": "(Chron I 29:14)",
   "meter_name": "",
   "theme": "Special Canticles > Canticles",
-  "lyrics_author": "选自《普天颂赞》",
-  "music_author": "arr. fr. Ludwig van Beethoven 1770-1827\n根据贝多芬曲改编 1770-1827",
-  "lyrics": "1.\nAll things come of Thee, O Lord;\nAnd of Thine own have we given Thee.\nAmen.\n\n万物都是从主而来，\n我们把从主而来的献给主。\n阿们。",
+  "lyrics_author": "",
+  "music_author": "arr. fr. Ludwig van Beethoven 1770-1827",
+  "lyrics": "All things come of Thee, O Lord;\nAnd of Thine own have we given Thee.\nAmen.",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 3.5064592361450195,
-    "timestamp": "2025-10-30T17:43:11.032544",
+    "filename": "393.png",
     "image_path": "merge/393.png",
-    "filename": "393.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 3.5064592361450195,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:43:11.032544"
   }
 }

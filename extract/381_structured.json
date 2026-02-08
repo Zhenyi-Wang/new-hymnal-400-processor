@@ -2,20 +2,20 @@
   "index": "381",
   "hymn_number": "381",
   "title": "PSALM 103**",
-  "subtitle": "PU FAN",
+  "subtitle": "PU AN",
   "meter_name": "Irregular",
   "theme": "Special Canticles > Psalms",
-  "lyrics_author": "",
-  "music_author": "Chinese ancient chin tune\narr. Ze-min Chen 1956\narr. W. H. Wong 1995",
-  "lyrics": "1.\nBless the Lord, O my soul, and\nbless His holy name.\nBless the Lord, O my soul,\nand forget not all His benefits,\nWho gives all your iniquities,\nWho heals all your diseases,\nWho redeems your life from the pit,\nWho crowns you with steadfast love and mercy.\n\n2.\nWho satisfies you with good as\nlong as you live,\nSo that your youth is renew'd\nlike the eagle's.\nThe Lord works vindication,\njust-ice for all who are oppressed.\nHe is gracious and merciful,\nHe will not always chide and slow to anger.\n\n3.\nAs the heaven are high above the earth,\nSo great is His love,\nAs far as the east from the west,\nSo does He remove our transgression\nas a father pities His children.\nSo the Lord pities those who fear Him,\nThe Lord pities those who fear and love Him.\n\n(Amen)",
+  "lyrics_author": "arr. W. H. Wong 1995",
+  "music_author": "Chinese ancient chin tune\narr. Ze-min Chen 1956",
+  "lyrics": "1.\nBless the Lord, O my soul, and bless His holy name.\nBless the Lord, O my soul,\nForget not all His benefits,\nforgives all your iniquities.\nWho heals all your diseases,\nWho redeems your life from the pit,\nWho crowns you with steadfast love and mercy.\n\n2.\nWho satisfies you with good as long as you live,\nSo that your youth is renew'd like the eagle's.\nThe Lord works vindication,\njustice for all who are oppressed.\nThe Lord is gracious and merciful,\nHe will not always chide and slow to anger.\n\n3.\nAs the heaven are high above the earth,\nSo great is His love,\nAs far as the east from the west,\nSo does He remove our transgression\nas a father pities His children.\nSo the Lord pities those who fear Him,\nThe Lord pities those who fear and love Him.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.841606378555298,
-    "timestamp": "2025-10-30T17:41:57.147211",
+    "filename": "381.png",
     "image_path": "merge/381.png",
-    "filename": "381.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.841606378555298,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:41:57.147211"
   }
 }

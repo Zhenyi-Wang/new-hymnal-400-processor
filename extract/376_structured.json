@@ -7,15 +7,15 @@
   "theme": "Devotional > Heaven and Life Everlasting",
   "lyrics_author": "Charles H. Gabriel 1900",
   "music_author": "Charles H. Gabriel 1900",
-  "lyrics": "1.\nWhen all my labors and trials are o'er,\nAnd I am safe on that beautiful shore,\nJust to be near the dear Lord I adore,\nYet, just a smile from my Saviour, I know,\n\n[Refrain]\nO that will be glory for me,\nglory for me, glory for me,\nWhen by His grace I shall look on His face,\nThat will be glory, be glory for me.\n\n2.\nWhen, by the gift of His infinite grace,\nI am accorded in heaven a place,\nJust to be there and to look on His face,\nWill thro' the ages be glory for me.\n\n[Refrain]\nO that will be glory for me,\nglory for me, glory for me,\nWhen by His grace I shall look on His face,\nThat will be glory, be glory for me.\n\n3.\nFriends will be there I have loved long ago;\nJoy like a river around me will flow;\nYet, just a smile from my Saviour, I know,\nWill thro' the ages be glory for me.\n\n[Refrain]\nO that will be glory for me,\nglory for me, glory for me,\nWhen by His grace I shall look on His face,\nThat will be glory, be glory for me.\n\n(Amen)",
+  "lyrics": "1.\nWhen all my labors and trials are o'er,\nAnd I am safe on that beautiful shore,\nJust to be near the dear Lord I adore,\nWill thro' the ages be glory for me.\n\n[Refrain]\nO that will be glory for me,\nglory for me, glory for me,\nWhen by His grace I shall look on His face,\nThat will be glory, be glory for me.\n\n2.\nWhen, by the gift of His infinite grace,\nI am accorded in heaven a place,\nJust to be there and to look on His face,\nWill thro' the ages be glory for me.\n\n[Refrain]\nO that will be glory for me,\nglory for me, glory for me,\nWhen by His grace I shall look on His face,\nThat will be glory, be glory for me.\n\n3.\nFriends will be there I have loved long ago;\nJoy like a river around me will flow;\nYet, just a smile from my Saviour, I know,\nWill thro' the ages be glory for me.\n\n[Refrain]\nO that will be glory for me,\nglory for me, glory for me,\nWhen by His grace I shall look on His face,\nThat will be glory, be glory for me.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 5.8409583568573,
-    "timestamp": "2025-10-30T17:41:24.462885",
+    "filename": "376.png",
     "image_path": "merge/376.png",
-    "filename": "376.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 5.8409583568573,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:41:24.462885"
   }
 }

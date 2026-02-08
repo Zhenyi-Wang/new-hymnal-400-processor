@@ -7,15 +7,15 @@
   "theme": "Special Canticles > Canticles",
   "lyrics_author": "Daniel T. Niles 1908-1970",
   "music_author": "Karen tune\nLeonard Khan Gyi 1962",
-  "lyrics": "1.\nLift your hearts, oh lift:\nLift them to the Lord.\nPraise His name, oh praise:\nGod for aye adored.\nMeet it is and right,\nWith the hosts of heaven,\nSaviour, that to Thee\nPraise and thanks be given,\nHoly be Thy name,\nEvermore the same.\n\n(Amen)",
+  "lyrics": "Lift your hearts, oh lift:\nLift them to the Lord.\nPraise His name, oh praise:\nGod for aye adored.\nMeet it is and right,\nWith the hosts of heaven,\nSaviour, that to Thee\nPraise and thanks be given,\nHoly be Thy name,\nEvermore the same.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.400745630264282,
-    "timestamp": "2025-10-30T17:42:53.462181",
+    "filename": "390.png",
     "image_path": "merge/390.png",
-    "filename": "390.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.400745630264282,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:42:53.462181"
   }
 }

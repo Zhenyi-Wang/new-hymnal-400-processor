@@ -7,15 +7,15 @@
   "theme": "Devotional > Consecration",
   "lyrics_author": "Judson W. Van De Venter 1896",
   "music_author": "Winfield S. Weeden 1896",
-  "lyrics": "1.\nAll to Jesus I surrender;\nAll to Him I freely give;\nI will ever love and trust Him,\nIn His presence daily live.\n\n[Refrain]\nI surrender all,\nI surrender all,\nAll to Thee, my blessèd Saviour,\nI surrender all.\n\n2.\nAll to Jesus I surrender;\nHumbly at His feet I bow;\nWorldly pleasures all forsaken,\nTake me, Jesus, take me now.\n\n[Refrain]\nI surrender all,\nI surrender all,\nAll to Thee, my blessèd Saviour,\nI surrender all.\n\n3.\nAll to Jesus I surrender;\nMake me, Saviour, wholly Thine;\nLet me feel the Holy Spirit,\nTruly know that Thou art mine.\n\n[Refrain]\nI surrender all,\nI surrender all,\nAll to Thee, my blessèd Saviour,\nI surrender all.\n\n4.\nAll to Jesus I surrender;\nNow I feel the sacred flame;\nOh the joy of full salvation!\nGlory, glory to His name!\n\n[Refrain]\nI surrender all,\nI surrender all,\nAll to Thee, my blessèd Saviour,\nI surrender all.\n\n(Amen)",
+  "lyrics": "1.\nAll to Jesus I surrender;\nAll to Him I freely give;\nI will ever love and trust Him,\nIn His presence daily live.\n\n[Refrain]\nI surrender all,\nI surrender all,\nAll to Thee, my blessed Saviour,\nI surrender all.\n\n2.\nAll to Jesus I surrender;\nHumbly at His feet I bow;\nWorldly pleasures all forsaken,\nTake me, Jesus, take me now.\n\n[Refrain]\nI surrender all,\nI surrender all,\nAll to Thee, my blessed Saviour,\nI surrender all.\n\n3.\nAll to Jesus I surrender;\nMake me, Saviour, wholly Thine;\nLet me feel the Holy Spirit,\nTruly know that Thou art mine.\n\n[Refrain]\nI surrender all,\nI surrender all,\nAll to Thee, my blessed Saviour,\nI surrender all.\n\n4.\nAll to Jesus I surrender;\nNow I feel the sacred flame;\nOh the joy of full salvation!\nGlory, glory to His name!\n\n[Refrain]\nI surrender all,\nI surrender all,\nAll to Thee, my blessed Saviour,\nI surrender all.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 4.580662965774536,
-    "timestamp": "2025-10-30T17:37:44.718885",
+    "filename": "343.png",
     "image_path": "merge/343.png",
-    "filename": "343.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 4.580662965774536,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:37:44.718885"
   }
 }

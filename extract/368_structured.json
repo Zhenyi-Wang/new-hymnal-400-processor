@@ -7,15 +7,15 @@
   "theme": "Devotional > Loyalty and Service",
   "lyrics_author": "Jing-fu Tian 1982\ntr. Xian-ying Shen 1987 alt.",
   "music_author": "Qi-gui Shi 1982",
-  "lyrics": "1.\nO Thou Holy of Holies,\nGod of Trinity,\nThou comest not to be served,\nBut to serve all people.\nFollow great Shepherd's footsteps,\nI consecrate my all,\nStrengthen Thou me, O my Lord,\nTo honour God and love people.\n\n2.\nO Thou the Omnipotent,\nGod of peace and love,\nThou hath willed everyone be saved,\nAnd not one should perish;\nGod hast mercy toward sinners,\nBut detest evil and sins,\nStrengthen Thou me, O my Lord,\nTo be Thy soldier I cherish.\n\n3.\nO Thou Almighty, Lord of hosts,\nAuthor of truth Divine,\nThy will be done upon the earth,\nAs it is in heaven.\nMustard seeds turn to big trees,\nDrops of water a fountain,\nStrengthen Thou me, O my Lord,\nTo live as light, salt and leaven.\n\n(Amen)",
+  "lyrics": "1.\nO Thou Holy of Holies,\nGod of Trinity,\nThou comest not to be serv'd,\nBut to serve all people.\nFollow great Shepherd's footsteps,\nI consecrate my all,\nStrengthen Thou me, O my Lord,\nTo honour God and love people.\n\n2.\nO Thou the Omnipotent,\nGod of peace and love,\nThou hath willed ev'ry one be saved,\nAnd not one should perish;\nGod hast mercy t'ward sinners,\nBut detest evil and sins,\nStrengthen Thou me, O my Lord,\nTo be Thy soldier I cherish.\n\n3.\nO Thou Almighty, Lord of hosts,\nAuthor of truth Divine,\nThy will be done upon the earth,\nAs it is in heaven.\nMustard seeds turn to big trees,\nDrops of water a fountain,\nStrengthen Thou me, O my Lord,\nTo live as light, salt and leaven.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 5.74538779258728,
-    "timestamp": "2025-10-30T17:40:27.254972",
+    "filename": "368.png",
     "image_path": "merge/368.png",
-    "filename": "368.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 5.74538779258728,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:40:27.254972"
   }
 }

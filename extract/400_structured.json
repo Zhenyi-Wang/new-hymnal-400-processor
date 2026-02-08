@@ -6,16 +6,16 @@
   "meter_name": "",
   "theme": "Special Canticles > Canticles",
   "lyrics_author": "",
-  "music_author": "C.V. Neukomm 1778-1858 (for 400³)",
-  "lyrics": "1.\nAmen, Amen.\n\n2.\nAmen, Amen, Amen.\n\n3.\nAmen, Amen, Amen.\n\n(Amen)",
+  "music_author": "C.V. Neukomm 1778-1858 (for Fourfold)\nZhu0sheng Guan 1982 (for Twelvefold)",
+  "lyrics": "[Twofold Amen]\nAmen, Amen.\n\n[Threefold Amen]\nAmen, Amen, Amen.\n\n[Fourfold Amen]\nAmen, Amen, Amen, Amen.\n\n[Twelvefold Amen]\nAmen, Amen, Amen.\nAmen, Amen, Amen.\nAmen, Amen, Amen.\nAmen, Amen, Amen.",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 3.8065946102142334,
-    "timestamp": "2025-10-30T17:43:57.156246",
+    "filename": "400.png",
     "image_path": "merge/400.png",
-    "filename": "400.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 3.8065946102142334,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:43:57.156246"
   }
 }

@@ -7,15 +7,15 @@
   "theme": "Devotional > Consecration",
   "lyrics_author": "Frances R. Havergal 1858",
   "music_author": "Philip P. Bliss 1873",
-  "lyrics": "1.\nI gave My life for thee,\nMy precious blood I shed,\nThat thou might'st ransomed be,\nAnd quickened from the dead;\nI gave My life for thee,\nWhat hast thou given for Me?\n\n2.\nI spent long years for thee,\nIn weariness and woe,\nThat one eternity\nOf joy thou mightest know;\nI spent long years for thee,\nHast thou spent one for Me?\n\n3.\nMy Father's house of light,\nMy rainbow-circled throne,\nI left for earthly night,\nFor wanderings sad and lone;\nI left it all for thee,\nHast thou left aught for Me?\n\n4.\nI suffered much for thee,\nMore than thy tongue can tell,\nOf bitterest agony,\nTo rescue thee from hell;\nI suffered much for thee,\nWhat dost thou bear for Me?\n\n5.\nAnd I have brought to thee,\nSalvation full and free,\nFrom My home above,\nMy pardon and My love;\nGreat gifts I brought to thee,\nWhat hast thou brought to Me?\n\n(A-men)",
+  "lyrics": "1.\nI gave My life for thee,\nMy precious blood I shed,\nThat thou mightest ransomed be,\nAnd quickened from the dead;\nI gave My life for thee, for thee,\nWhat hast thou given for Me?\nI gave My life for thee, for thee,\nWhat hast thou given for Me?\n\n2.\nI spent long years for thee,\nIn weariness and woe,\nThat one eternity\nOf joy thou mightest know;\nI spent long years for thee, for thee,\nHast thou spent one for Me?\nI spent long years for thee, for thee,\nHast thou spent one for Me?\n\n3.\nMy Father's house of light,\nMy rainbow-circled throne,\nI left for earthly night,\nFor wanderings sad and lone;\nI left it all for thee, for thee,\nHast thou left aught for Me?\nI left it all for thee, for thee,\nHast thou left aught for Me?\n\n4.\nI suffered much for thee,\nMore than thy tongue can tell,\nOf bitterest agony,\nTo rescue thee from hell;\nI suffered much for thee, for thee,\nWhat dost thou bear for Me?\nI suffered much for thee, for thee,\nWhat dost thou bear for Me?\n\n5.\nAnd I have brought to thee,\nDown from My home above,\nSalvation full and free,\nMy pardon and My love;\nGreat gifts I brought to thee, to thee,\nWhat hast thou brought to Me?\nGreat gifts I brought to thee, to thee,\nWhat hast thou brought to Me?\n\n(A-men)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.000246286392212,
-    "timestamp": "2025-10-30T17:36:58.958711",
+    "filename": "336.png",
     "image_path": "merge/336.png",
-    "filename": "336.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.000246286392212,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:36:58.958711"
   }
 }

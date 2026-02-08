@@ -7,15 +7,15 @@
   "theme": "Devotional > Consecration",
   "lyrics_author": "John Keble vv. 1, 3 1819 alt.\nWilliam John Hall vv. 2, 4 1836 alt.",
   "music_author": "Johann B. König 1738\narr. William H. Havergal 1840",
-  "lyrics": "1.\nBlest are the pure in heart,\nFor they shall see our God;\nThe secret of the life and peace to bring,\nDoth Himself impart,\nAnd for His dwelling\nIn lowly heart,\nA temple meet for Thee.\n\n2.\nThe Lord, who left the heav'ns,\nOur soul He doth Himself impart,\nAnd for His dwelling\nIn lowly heart,\nA temple meet for Thee.\n\n3.\nStill to the lowly soul\nHe doth Himself impart,\nAnd for His dwelling\nIn lowly heart,\nA temple meet for Thee.\n\n4.\nLord, we Thy presence seek;\nMay ours this blessing be:\nGive us a pure and lowly heart,\nA temple meet for Thee.\n\n(Amen)",
+  "lyrics": "1.\nBlest are the pure in heart,\nFor they shall see our God;\nThe secret of the Lord is theirs,\nTheir soul is Christ's abode.\n\n2.\nThe Lord, who left the heavens,\nOur life and peace to bring,\nTo dwell in lowliness with men,\nTheir pattern and their King.\n\n\n3.\nStill to the lowly soul\nHe doth Himself impart,\nAnd for His dwelling and His throne\nChooseth the pure in heart.\n\n4.\nLord, we Thy presence seek;\nMay ours this blessing be:\nGive us a pure and lowly heart,\nA temple meet for Thee.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 3.9225401878356934,
-    "timestamp": "2025-10-30T17:36:44.286311",
+    "filename": "334.png",
     "image_path": "merge/334.png",
-    "filename": "334.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 3.9225401878356934,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:36:44.286311"
   }
 }

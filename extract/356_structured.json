@@ -7,15 +7,15 @@
   "theme": "Devotional > Loyalty and Service",
   "lyrics_author": "Charles Wesley 1762",
   "music_author": "American melody 1816",
-  "lyrics": "1.\nA charge to keep I have,\nA God to glorify,\nA never-dying soul to save,\nAnd fit it for the sky.\n\n2.\nTo serve the present age,\nMy calling to fulfill;\nO may it all my powers engage\nTo do my Master's will!\n\n3.\nArm me with zealous care,\nAs in Thy sight to live;\nAnd O, Thy servant, Lord, prepare\nA strict account to give.\n\n4.\nHelp me to watch and pray,\nAnd on Thy self rely,\nAs sured, if I my trust betray,\nI shall for ever die.\n\n(Amen)",
+  "lyrics": "1.\nA charge to keep I have,\nA God to glorify,\nA never-dying soul to save,\nAnd fit it for the sky.\n\n2.\nTo serve the present age,\nMy calling to fulfill;\nO may it all my powers engage\nTo do my Master's will!\n\n3.\nArm me with zealous care,\nAs in Thy sight to live;\nAnd O, Thy servant, Lord, prepare\nA strict account to give.\n\n4.\nHelp me to watch and pray,\nAnd on Thy self rely,\nAssured, if I my trust betray,\nI shall forever die.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 8.536998510360718,
-    "timestamp": "2025-10-30T17:39:10.190244",
+    "filename": "356.png",
     "image_path": "merge/356.png",
-    "filename": "356.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 8.536998510360718,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:39:10.190244"
   }
 }

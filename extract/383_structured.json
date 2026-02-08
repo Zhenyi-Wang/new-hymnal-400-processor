@@ -5,17 +5,17 @@
   "subtitle": "BA DUAN JIN",
   "meter_name": "Irregular",
   "theme": "Special Canticles > Psalms",
-  "lyrics_author": "",
-  "music_author": "traditional Chinese melody\narr. John E. Su 1937\narr. W. H. Wong 1995",
-  "lyrics": "1.\nBehold, how good, how pleasant it is\nwhen brothers dwell in unity!\nIt's like the precious ointment on the head,\nrunning down upon the beard,\neven Aaron's beard;\nwent down to the skirts of his garments.\n\n2.\nAs the dew of Hermon,\nwhich falls on the mountains of Zi-on;\nfor there the Lord, for there the Lord\nhas commanded the blessing,\neven life for evermore,\neven life for evermore.\n\n(Amen)",
+  "lyrics_author": "arr. W. H. Wong 1995",
+  "music_author": "traditional Chinese melody\narr. John E. Su 1937",
+  "lyrics": "1.\nBehold, how good, how pleasant it is\nwhen brothers dwell in unity!\nIt's like the precious ointment on the head,\nrunning down upon the beard, even Aaron's beard;\nwent down to the skirts of his garments,\nto the skirts of his garments.\n\n2.\nAs the dew of Hermon,\nwhich falls on the mountains of Zion;\nfor there the Lord, for there the Lord\nhas commanded the blessing,\neven life for evermore,\neven life for evermore.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 4.451855659484863,
-    "timestamp": "2025-10-30T17:42:06.854195",
+    "filename": "383.png",
     "image_path": "merge/383.png",
-    "filename": "383.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 4.451855659484863,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:42:06.854195"
   }
 }

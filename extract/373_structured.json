@@ -7,15 +7,15 @@
   "theme": "Devotional > Heaven and Life Everlasting",
   "lyrics_author": "DeWitt C. Huntington 1868",
   "music_author": "Tulius C. O'Kane 1868",
-  "lyrics": "1.\nO think of the home over there,\nBy the side of the river of light,\nWhere the saints, all immortal and fair,\nAre robed in their garments of white.\n\n[Refrain]\nO-ver there, o-ver there,\nO think of the home o-ver there,\nO-ver there, o-ver there,\nO think of the home o-ver there.\n\n2.\nO think of the friends over there,\nWho before us the journey have trod,\nOf the songs that they breathe on the air,\nIn their home in the pal-ace of God.\n\n[Refrain]\nO-ver there, o-ver there,\nO think of the home o-ver there,\nO-ver there, o-ver there,\nO think of the home o-ver there.\n\n3.\nMy Saviour is now over there,\nThere my kindred and friends are at rest;\nThen away from my sor-row and care,\nLet me fly to the land of the blest.\n\n[Refrain]\nO-ver there, o-ver there,\nO think of the home o-ver there,\nO-ver there, o-ver there,\nO think of the home o-ver there.\n\n(A-men)",
+  "lyrics": "1.\nO think of the home over there,\nBy the side of the river of light,\nWhere the saints, all immortal and fair,\nAre robed in their garments of white.\n\n[Refrain]\nOver there, over there,\nO think of the home over there,\nOver there, over there, over there,\nO think of the home over there.\n\n2.\nO think of the friends over there,\nWho before us the journey have trod,\nOf the songs that they breathe on the air,\nIn their home in the palace of God.\n\n[Refrain]\nOver there, over there,\nO think of the home over there,\nOver there, over there, over there,\nO think of the home over there.\n\n3.\nMy Saviour is now over there,\nThere my kindred and friends are at rest;\nThen away from my sorrow and care,\nLet me fly to the land of the blest.\n\n[Refrain]\nOver there, over there,\nO think of the home over there,\nOver there, over there, over there,\nO think of the home over there.\n\n(A-men)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 8.33419418334961,
-    "timestamp": "2025-10-30T17:41:04.359069",
+    "filename": "373.png",
     "image_path": "merge/373.png",
-    "filename": "373.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 8.33419418334961,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:41:04.359069"
   }
 }

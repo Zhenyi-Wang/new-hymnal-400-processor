@@ -7,15 +7,15 @@
   "theme": "Devotional > Consecration",
   "lyrics_author": "Thomas Shepherd v. 1 1692 alt.\nOthers, vv. 2, 3",
   "music_author": "George N. Allen 1812-1877",
-  "lyrics": "1.\nMust Jesus bear the cross alone,\nAnd all the world go free?\nNo, there's a cross for every one,\nAnd there's a cross for me.\n\n2.\nHow happy are the saints above,\nWho once went sorrowing here!\nBut now they taste unmingled love\nAnd joy without a tear.\n\n3.\nThe consecrated cross I'll bear\nTill death shall set me free;\nAnd then go home my crown to wear,\nFor there's a crown for me.\n\n(Amen)",
+  "lyrics": "1.\nMust Jesus bear the cross alone,\nAnd all the world go free?\nNo, there's a cross for everyone,\nAnd there's a cross for me.\n\n2.\nHow happy are the saints above,\nWho once went sorrowing here!\nBut now they taste unmingled love\nAnd joy without a tear.\n\n3.\nThe consecrated cross I'll bear\nTill death shall set me free;\nAnd then go home my crown to wear,\nFor there's a crown for me.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 7.008216857910156,
-    "timestamp": "2025-10-30T17:37:15.232338",
+    "filename": "338.png",
     "image_path": "merge/338.png",
-    "filename": "338.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 7.008216857910156,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:37:15.232338"
   }
 }

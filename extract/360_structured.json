@@ -7,15 +7,15 @@
   "theme": "Devotional > Loyalty and Service",
   "lyrics_author": "Julia A. Carney 1845",
   "music_author": "Sarah Hart c. 1848",
-  "lyrics": "1.\nLittle drops of water,\nLittle grains of sand,\nMake the mighty ocean\nAnd the beauteous land.\n\n2.\nAnd the little moments\nHumble though they be,\nMake the mighty ages\nOf eternity.\n\n3.\nSo our little errors\nLead the soul astray,\nFrom the paths of virtue\nInto sin to stray.\n\n4.\nLittle seeds of mercy\nSown by youthful hands,\nGrow to bless the nations\nFar in heathen lands.\n\n5.\nLittle deeds of kindness,\nLittle words of love,\nMake our earth an Eden,\nLike the heav'n above.\n\n(Amen)",
+  "lyrics": "1.\nLittle drops of water,\nLittle grains of sand,\nMake the mighty ocean\nAnd the beauteous land.\n\n2.\nAnd the little moments\nHumble though they be,\nMake the mighty ages\nOf eternity.\n\n3.\nSo our little errors\nLead the soul away,\nFrom the paths of virtue\nInto sin to stray.\n\n4.\nLittle seeds of mercy\nSown by youthful hands,\nGrow to bless the nations\nFar in heathen lands.\n\n5.\nLittle deeds of kindness,\nLittle words of love,\nMake our earth an Eden,\nLike the heav'n above.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 5.907814264297485,
-    "timestamp": "2025-10-30T17:39:32.301180",
+    "filename": "360.png",
     "image_path": "merge/360.png",
-    "filename": "360.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 5.907814264297485,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:39:32.301180"
   }
 }

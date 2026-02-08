@@ -7,15 +7,15 @@
   "theme": "Devotional > Heaven and Life Everlasting",
   "lyrics_author": "St. Thomas A'Kempis 1380-1471\ntr. J.M. Neale",
   "music_author": "Henry Smart 1867",
-  "lyrics": "1.\nLight's abode, celestial Salem,\nVision whence true peace doth spring,\nBrighter than the heart can fancy,\nMansion of the highest King;\nO how glorious are the praises\nWhich of thee the prophets sing!\n\n2.\nThere for ever and for ever\nAlleluia is outpoured;\nFor unending, unbroken glory\nIs the feast day of the Lord;\nAll is pure and all is holy\nThat within Thy walls is stored.\n\n3.\nThere no cloud nor passing vapour\nDims the brightness of the air;\nEndless noon-day, glorious noon-day,\nFrom the Sun of suns is there;\nThere no night brings rest from labour,\nFor unknown are toil and care.\n\n4.\nO how glorious and resplendent,\nFragile body, shalt thou be,\nWhen endued with heavenly beauty,\nFull of health, and strong, and free,\nFull of vigour, full of pleasure,\nThat shall last eternally!\n\n5.\nNow with gladness, now with courage,\nBear the burden on thee laid,\nMay with endless gifts be paid,\nAnd in everlasting glory\nThou with brightness be arrayed.\n\n6.\nLaud and honour to the Father,\nLaud and honour to the Son,\nLaud and honour to the Spirit,\nEver Three, and ever One,\nConsubstantial, Co-eternal,\nWhile unending ages run.\n\n(Amen)",
+  "lyrics": "1.\nLight's abode, celestial Salem,\nVision whence true peace doth spring,\nBrighter than the heart can fancy,\nMansion of the highest King;\nO how glorious are the praises\nWhich of thee the prophets sing!\n\n2.\nThere for ever and for ever\nAlleluia is outpoured;\nFor unending, unbroken\nIs the feast day of the Lord;\nAll is pure and all is holy\nThat within Thy walls is stored.\n\n3.\nThere no cloud nor passing vapour\nDims the brightness of the air;\nEndless noon-day, glorious noon-day,\nFrom the Sun of suns is there;\nThere no night brings rest from labour,\nFor unknown are toil and care.\n\n4.\nO how glorious and resplendent,\nFragile body, shalt thou be,\nWhen endued with heavenly beauty,\nFull of health, and strong, and free,\nFull of vigour, full of pleasure,\nThat shall last eternally!\n\n5.\nNow with gladness, now with courage,\nBear the burden on thee laid,\nThat hereafter these thy labours\nMay with endless gifts be paid,\nAnd in everlasting glory\nThou with brightness be arrayed.\n\n6.\nLaud and honour to the Father,\nLaud and honour to the Son,\nLaud and honour to the Spirit,\nEver Three, and ever One,\nConsubstantial, Co-eternal,\nWhile unending ages run.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.1816465854644775,
-    "timestamp": "2025-10-30T17:40:56.024304",
+    "filename": "372.png",
     "image_path": "merge/372.png",
-    "filename": "372.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.1816465854644775,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:40:56.024304"
   }
 }

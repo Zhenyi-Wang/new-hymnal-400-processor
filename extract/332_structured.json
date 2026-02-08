@@ -7,15 +7,15 @@
   "theme": "Devotional > Forward with Jesus",
   "lyrics_author": "Sheng-jie Cao 1982\ntr. Xian-ying Shen 1987\nalt. Ivy Balchin 1995",
   "music_author": "Sheng-ben Lin 1982",
-  "lyrics": "1.\nOpen my eyes, O my Lord,\nThat I may plainly view,\nHills in their beauty, rills and plains,\nThy handiwork ever new.\n\n2.\nOpen my ears, O my Lord,\nThat I may clearly hear,\nThunder and wind in harmony,\nDeclare Thy works everywhere.\n\n3.\nOpen my mind, O my Lord,\nThat I may understand,\nLord God of hosts o'er all things reigns,\nWonders performed by Thy hand.\n\n4.\nOpen my heart, O my Lord,\nFull of the loves of Thine,\nSo that abiding by Thy truth,\nTestify to God Divine.\n\n(Amen)",
+  "lyrics": "1.\nOpen my eyes, O my Lord,\nThat I may plainly view,\nHills in their beauty, rills and plains,\nThy handiwork ever new.\n\n2.\nOpen my ears, O my Lord,\nThat I may clearly hear,\nThunder and wind in harmony,\nDeclare Thy works everywhere.\n\n3.\nOpen my mind, O my Lord,\nThat I may understand,\nLord God of hosts over all things reigns,\nWonders performed by Thy hand.\n\n4.\nOpen my heart, O my Lord,\nFull of the loves of Thine,\nSo that abiding by Thy truth,\nTestify to God Divine.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 7.208246231079102,
-    "timestamp": "2025-10-30T17:36:33.154070",
+    "filename": "332.png",
     "image_path": "merge/332.png",
-    "filename": "332.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 7.208246231079102,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:36:33.154070"
   }
 }

@@ -7,15 +7,15 @@
   "theme": "Devotional > Loyalty and Service",
   "lyrics_author": "Knowles Shaw 1834-1878",
   "music_author": "arr. from George A. Miner 1845-1904",
-  "lyrics": "1.\nSowing in the morning,\nsowing seeds of kindness,\nsowing in the noontide\nand the dewy eves;\nwaiting for the harvest\nand the time of reaping,\nWe shall come rejoicing,\nbringing in the sheaves!\n\n[Refrain]\nBringing in the sheaves! Bringing in the sheaves!\nWe shall come rejoicing,\nbringing in the sheaves!\nBringing in the sheaves! Bringing in the sheaves!\nWe shall come rejoicing,\nbringing in the sheaves!\n\n2.\nSowing in the sunshine,\nsowing in the shadows,\nfearing neither clouds\nnor winter's chilling breeze;\nby and by the harvest\nand the labour ended,\nWe shall come rejoicing,\nbringing in the sheaves!\n\n[Refrain]\nBringing in the sheaves! Bringing in the sheaves!\nWe shall come rejoicing,\nbringing in the sheaves!\nBringing in the sheaves! Bringing in the sheaves!\nWe shall come rejoicing,\nbringing in the sheaves!\n\n3.\nGo then, ever weeping,\nsowing for the Master,\nthough the loss sustained\nour spirit often grieves;\nwhen our weeping's over,\nHe will bid us welcome,\nWe shall come rejoicing,\nbringing in the sheaves!\n\n[Refrain]\nBringing in the sheaves! Bringing in the sheaves!\nWe shall come rejoicing,\nbringing in the sheaves!\nBringing in the sheaves! Bringing in the sheaves!\nWe shall come rejoicing,\nbringing in the sheaves!\n\n(Amen)",
+  "lyrics": "1.\nSowing in the morning,\nsowing seeds of kindness,\nsowing in the noontide\nand the dewy eves;\nwaiting for the harvest\nand the time of reaping,\nWe shall come rejoicing,\nbringing in the sheaves!\n\n[Refrain]\nBringing in the sheaves! \nBringing in the sheaves!\nWe shall come rejoicing,\nbringing in the sheaves!\nBringing in the sheaves! \nBringing in the sheaves!\nWe shall come rejoicing,\nbringing in the sheaves!\n\n2.\nSowing in the sunshine,\nsowing in the shadows,\nfearing neither clouds\nnor winter's chilling breeze;\nby and by the harvest\nand the labour ended,\nWe shall come rejoicing,\nbringing in the sheaves!\n\n[Refrain]\nBringing in the sheaves! \nBringing in the sheaves!\nWe shall come rejoicing,\nbringing in the sheaves!\nBringing in the sheaves! \nBringing in the sheaves!\nWe shall come rejoicing,\nbringing in the sheaves!\n\n3.\nGo then, ever weeping,\nsowing for the Master,\nthough the loss sustained\nour spirit often grieves;\nwhen our weeping's over,\nHe will bid us welcome,\nWe shall come rejoicing,\nbringing in the sheaves!\n\n[Refrain]\nBringing in the sheaves! \nBringing in the sheaves!\nWe shall come rejoicing,\nbringing in the sheaves!\nBringing in the sheaves! \nBringing in the sheaves!\nWe shall come rejoicing,\nbringing in the sheaves!\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 5.422323703765869,
-    "timestamp": "2025-10-30T17:39:46.823339",
+    "filename": "362.png",
     "image_path": "merge/362.png",
-    "filename": "362.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 5.422323703765869,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:39:46.823339"
   }
 }

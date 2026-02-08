@@ -10,12 +10,12 @@
   "lyrics": "1.\nSing the wondrous love of Jesus,\nSing His mercy and His grace;\nIn the mansions bright and blessed,\nHe'll prepare for us a place.\n\n[Refrain]\nWhen we all get to heaven,\nWhat a day of rejoicing that will be!\nWhen we all see Jesus,\nWe'll sing and shout the victory.\n\n2.\nWhile we walk the pilgrim pathway,\nClouds will overspread the sky;\nBut when trav'ling days are over,\nNot a shadow, not a sigh.\n\n[Refrain]\nWhen we all get to heaven,\nWhat a day of rejoicing that will be!\nWhen we all see Jesus,\nWe'll sing and shout the victory.\n\n3.\nLet us then be true and faithful,\nTrusting, serving every day;\nJust one glimpse of Him in glory,\nWill the toils of life repay.\n\n[Refrain]\nWhen we all get to heaven,\nWhat a day of rejoicing that will be!\nWhen we all see Jesus,\nWe'll sing and shout the victory.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 8.502826690673828,
-    "timestamp": "2025-10-30T17:41:32.966221",
+    "filename": "377.png",
     "image_path": "merge/377.png",
-    "filename": "377.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 8.502826690673828,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:41:32.966221"
   }
 }

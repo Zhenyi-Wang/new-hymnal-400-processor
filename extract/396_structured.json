@@ -2,20 +2,20 @@
   "index": "396",
   "hymn_number": "396",
   "title": "THE LORD IS IN HIS HOLY TEMPLE",
-  "subtitle": "(Habakkuk 2:20)",
+  "subtitle": "(Habakkuk 2:20) QUAM DILECTA",
   "meter_name": "Irregular",
   "theme": "Special Canticles > Canticles",
   "lyrics_author": "",
   "music_author": "George F. Root 1820-1895",
-  "lyrics": "1.\nThe Lord is in His holy temple,\nThe Lord is in His holy temple,\nLet all the earth keep silence,\nLet all the earth keep silence before Him,\nKeep silence, keep silence before Him.\n\n(Amen)",
+  "lyrics": "The Lord is in His holy temple,\nThe Lord is in His holy temple,\nLet all the earth keep silence,\nLet all the earth keep silence before Him,\nKeep silence, keep silence before Him.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 3.93469500541687,
-    "timestamp": "2025-10-30T17:43:31.182588",
+    "filename": "396.png",
     "image_path": "merge/396.png",
-    "filename": "396.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 3.93469500541687,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:43:31.182588"
   }
 }

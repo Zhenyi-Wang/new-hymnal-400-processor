@@ -10,12 +10,12 @@
   "lyrics": "1.\nJesus bids us to obey:\nLoving all with heart and soul;\nLight and salt He points the way,\nShowing His self-giving role.\n\n2.\nChrist in us His image form,\nHis intent we'll not impede;\nLove our neighbours as ourselves,\nPraying for their ev'ry need.\n\n3.\nChrist's Commission we'll fulfill,\nLife and limb let Him employ;\nFaithful witness to His name,\nLoving all our endless joy.\n\n4.\nJesus words we venerate,\nDearest treasure in our care;\nTurns our poverty to wealth,\nMay all the world His blessings share.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 4.028822183609009,
-    "timestamp": "2025-10-30T17:38:56.087150",
+    "filename": "354.png",
     "image_path": "merge/354.png",
-    "filename": "354.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 4.028822183609009,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:38:56.087150"
   }
 }

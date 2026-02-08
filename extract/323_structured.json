@@ -10,12 +10,12 @@
   "lyrics": "1.\nIn the world opposing forces,\nGood and evil fight.\nWe must choose our side of battle,\nEither wrong or right.\n\n[Refrain]\nChrist I choose as my Commander;\nTriumph will be sure.\nSee the hosts of evil fleeing,\nVictory will endure.\n\n2.\nIn God's word are clearly written\nOrders for my day.\nMay the Lord help me to follow,\nLoyally obey.\n\n[Refrain]\nChrist I choose as my Commander;\nTriumph will be sure.\nSee the hosts of evil fleeing,\nVictory will endure.\n\n3.\nDaily I must face the struggle\nLed by bitter foes;\nEvil men, seducing spirits,\nLust within, oppose.\n\n[Refrain]\nChrist I choose as my Commander;\nTriumph will be sure.\nSee the hosts of evil fleeing,\nVictory will endure.\n\n4.\nRighteousness shall be my armor,\nFaith my mighty shield,\nQuenching fiery darts of Satan;\nTruth the sword I wield.\n\n[Refrain]\nChrist I choose as my Commander;\nTriumph will be sure.\nSee the hosts of evil fleeing,\nVictory will endure.\n\n5.\nChrist Himself has won the battle,\nVictory He will give.\nI shall wear a crown in heaven,\nWith Him ever live.\n\n[Refrain]\nChrist I choose as my Commander;\nTriumph will be sure.\nSee the hosts of evil fleeing,\nVictory will endure.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.119313716888428,
-    "timestamp": "2025-10-30T17:35:29.205985",
+    "filename": "323.png",
     "image_path": "merge/323.png",
-    "filename": "323.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.119313716888428,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:35:29.205985"
   }
 }

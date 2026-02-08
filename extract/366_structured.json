@@ -7,15 +7,15 @@
   "theme": "Devotional > Loyalty and Service",
   "lyrics_author": "Ina Duley Ogdon 1872-1964",
   "music_author": "Charles H. Gabriel 1856-1932",
-  "lyrics": "1.\nDo not wait until some deed of greatness you may do,\nDo not wait to shed your light afar,\nTo the many duties ever near you now be true,\nBrighten the corner where you are.\n\n[Refrain]\nBrighten the corner where you are,\nBrighten the corner where you are.\nShine for Jesus where you are!\nBrighten the corner where you are!\n\n2.\nJust above are clouded skies that you may help to clear,\nLet not narrow self your way debar,\nTho' in lonely vigil many duties ever near you now be true,\nTo one heart alone may fall your song of cheer,\nBrighten the corner where you are.\n\n[Refrain]\nBrighten the corner where you are,\nBrighten the corner where you are.\nShine for Jesus where you are!\nBrighten the corner where you are!\n\n3.\nHere for all your talent you may surely find a need,\nHere reflect the Bright and Morning Star,\nEven from your humble hand the bread of life may feed,\nSomeone far from harbour you may guide across the bar,\nBrighten the corner where you are!\n\n[Refrain]\nBrighten the corner where you are,\nBrighten the corner where you are.\nShine for Jesus where you are!\nBrighten the corner where you are!\n\n(Amen)",
+  "lyrics": "1.\nDo not wait until some deed of greatness you may do,\nDo not wait to shed your light afar,\nTo the many duties ever near you now be true,\nBrighten the corner where you are.\n\n[Refrain]\nBrighten the corner where you are,\nBrighten the corner where you are.\nSome one far from harbour you may guide across the bar,\nBrighten the corner where you are!\n\n2.\nJust above are clouded skies that you may help to clear,\nLet not narrow self your way debar,\nTho' into one heart alone may fall your song of cheer,\nBrighten the corner where you are.\n\n[Refrain]\nBrighten the corner where you are,\nBrighten the corner where you are.\nSome one far from harbour you may guide across the bar,\nBrighten the corner where you are!\n\n3.\nHere for all your talent you may surely find a need,\nHere reflect the Bright and Morning Star,\nEven from your humble hand the bread of life may feed,\nBrighten the corner where you are!\n\n[Refrain]\nBrighten the corner where you are,\nBrighten the corner where you are.\nSome one far from harbour you may guide across the bar,\nBrighten the corner where you are!\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 7.179076671600342,
-    "timestamp": "2025-10-30T17:40:13.797335",
+    "filename": "366.png",
     "image_path": "merge/366.png",
-    "filename": "366.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 7.179076671600342,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:40:13.797335"
   }
 }

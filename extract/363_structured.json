@@ -10,12 +10,12 @@
   "lyrics": "1.\nI am happy in the service of the King,\nI am happy, oh, so happy;\nI have peace and joy that nothing else can bring,\nIn the service of the King.\n\n[Refrain]\nIn the service of the King,\nEvery talent I will bring;\nI have peace and joy and blessing in the service of the King.\n\n2.\nI am happy in the service of the King,\nI am happy, oh, so happy;\nThrough the sunshine and the shadow I can sing,\nIn the service of the King.\n\n[Refrain]\nIn the service of the King,\nEvery talent I will bring;\nI have peace and joy and blessing in the service of the King.\n\n3.\nI am happy in the service of the King,\nI am happy, oh, so happy;\nTo His guiding hand forever I will cling,\nIn the service of the King.\n\n[Refrain]\nIn the service of the King,\nEvery talent I will bring;\nI have peace and joy and blessing in the service of the King.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 9.086896896362305,
-    "timestamp": "2025-10-30T17:39:55.910790",
+    "filename": "363.png",
     "image_path": "merge/363.png",
-    "filename": "363.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 9.086896896362305,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:39:55.910790"
   }
 }

@@ -7,15 +7,15 @@
   "theme": "Devotional > Forward with Jesus",
   "lyrics_author": "Samuel Francis Smith 1832",
   "music_author": "Henry Smart 1836",
-  "lyrics": "1.\nThe morning light is breaking,\nThe darkness disappears,\nThe sons of earth are waking\nTo penitential tears;\nEach breeze that sweeps the ocean\nBrings tidings from afar\nOf nations in commotion,\nPrepared for Zi-on's war.\n\n2.\nSee all the nations bending\nBefore the God we love,\nAnd thousand hearts ascending\nIn gratitude above,\nWhile sinners, now confessing,\nThe gospel call obey,\nAnd seek the Saviour's blessing,\nA nation in a day.\n\n3.\nBlest river of salvation,\nPursue Thy onward way;\nFlow Thou to ev'ry nation,\nNor in Thy richness stay;\nStay not till all the lowly\nTriumphant reach their home;\nStay not till all the holy\nProclaim, \"The Lord is come!\"\n\n(Amen)",
+  "lyrics": "1.\nThe morning light is breaking,\nThe darkness disappears,\nThe sons of earth are waking\nTo penitential tears;\nEach breeze that sweeps the ocean\nBrings tidings from afar\nOf nations in commotion,\nPrepared for Zion's war.\n\n2.\nSee all the nations bending\nBefore the God we love,\nAnd thousand hearts ascending\nIn gratitude above,\nWhile sinners, now confessing,\nThe gospel call obey,\nAnd seek the Saviour's blessing,\nA nation in a day.\n\n3.\nBlest river of salvation,\nPursue Thy onward way;\nFlow Thou to every nation,\nNor in Thy richness stay;\nStay not till all the lowly\nTriumphant reach their home;\nStay not till all the holy\nProclaim, \"The Lord is come!\"\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 3.877173900604248,
-    "timestamp": "2025-10-30T17:35:45.520617",
+    "filename": "326.png",
     "image_path": "merge/326.png",
-    "filename": "326.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 3.877173900604248,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:35:45.520617"
   }
 }

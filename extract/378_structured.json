@@ -10,12 +10,12 @@
   "lyrics": "1.\nThere is a place of quiet rest,\nNear to the heart of God,\nA place where sin cannot molest,\nNear to the heart of God.\n\n[Refrain]\nO Jesus, blest Redeemer,\nSent from the heart of God,\nHold us, who wait before Thee,\nNear to the heart of God.\n\n2.\nThere is a place of comfort sweet,\nNear to the heart of God,\nA place where we our Saviour meet,\nNear to the heart of God.\n\n[Refrain]\nO Jesus, blest Redeemer,\nSent from the heart of God,\nHold us, who wait before Thee,\nNear to the heart of God.\n\n3.\nThere is a place of full release,\nNear to the heart of God,\nA place where all is joy and peace,\nNear to the heart of God.\n\n[Refrain]\nO Jesus, blest Redeemer,\nSent from the heart of God,\nHold us, who wait before Thee,\nNear to the heart of God.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 3.903546094894409,
-    "timestamp": "2025-10-30T17:41:36.870279",
+    "filename": "378.png",
     "image_path": "merge/378.png",
-    "filename": "378.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 3.903546094894409,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:41:36.870279"
   }
 }

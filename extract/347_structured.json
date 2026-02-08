@@ -10,12 +10,12 @@
   "lyrics": "1.\nI love to tell the story\nOf unseen things above,\nOf Jesus and His glory,\nOf Jesus and His love.\nI love to tell the story:\nBecause I know 'tis true;\nIt satisfies my longings\nAs nothing else can do.\n\n[Refrain]\nI love to tell the story,\n'Twill be my theme in glory\nTo tell the old, old story\nOf Jesus and His love.\n\n2.\nI love to tell the story:\nMore wonderful it seems\nThan all the golden fancies\nOf all our golden dreams.\nI love to tell the story:\nIt did so much for me;\nAnd that is just the reason\nI tell it now to thee.\n\n[Refrain]\nI love to tell the story,\n'Twill be my theme in glory\nTo tell the old, old story\nOf Jesus and His love.\n\n3.\nI love to tell the story:\n'Tis pleasant to repeat\nWhat seems, each time I tell it,\nMore wonderfully sweet.\nI love to tell the story:\nFor some have never heard\nThe message of salvation\nFrom God's own holy Word.\n\n[Refrain]\nI love to tell the story,\n'Twill be my theme in glory\nTo tell the old, old story\nOf Jesus and His love.\n\n4.\nI love to tell the story:\nFor those who know it best\nSeem hungering and thirsting\nTo hear it like the rest.\nAnd when, in scenes of glory,\nI sing the new, new song,\n'Twill be the old, old story\nThat I have loved so long.\n\n[Refrain]\nI love to tell the story,\n'Twill be my theme in glory\nTo tell the old, old story\nOf Jesus and His love.\n\n(Amen)",
   "meta": {
     "api_url": "https://home.346751.xyz:38403/v1",
-    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
-    "rpm_limit": 10,
-    "min_interval": 6.0,
-    "processing_time": 6.4570512771606445,
-    "timestamp": "2025-10-30T17:38:11.492204",
+    "filename": "347.png",
     "image_path": "merge/347.png",
-    "filename": "347.png"
+    "min_interval": 6,
+    "model": "openrouter/google/gemini-2.5-flash-preview-09-2025-no-thinking",
+    "processing_time": 6.4570512771606445,
+    "rpm_limit": 10,
+    "timestamp": "2025-10-30T17:38:11.492204"
   }
 }
