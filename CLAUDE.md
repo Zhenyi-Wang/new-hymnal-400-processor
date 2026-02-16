@@ -2,6 +2,13 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## 项目概述
+
+New Hymnal 400 Processor - New Hymnal 400 (Eng Ver) 扫描件处理工具
+- 输入：赞美诗书本扫描件
+- 输出：结构化 JSON 数据 + 格式化文本
+- 技术栈：Python + OpenAI Vision + Flask
+
 ## 常用命令
 
 ### 完整处理流程

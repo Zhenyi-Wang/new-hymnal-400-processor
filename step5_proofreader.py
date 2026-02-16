@@ -37,7 +37,7 @@ from config import DIRECTORIES
 
 # 创建Flask应用
 app = Flask(__name__)
-app.secret_key = 'hymnal-processor-secret-key'  # 用于session安全
+app.secret_key = 'new-hymnal-400-secret-key'  # 用于session安全
 
 def load_html_template():
     """加载HTML模板文件"""
