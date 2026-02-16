@@ -61,6 +61,18 @@ python3 step5_proofreader.py --debug
 python3 step5_proofreader.py --skip-deps
 ```
 
+### 依赖安装
+```bash
+# Step3 需要 OpenAI SDK 和 Pydantic
+pip install openai pydantic python-dotenv
+
+# Step5 需要 Flask
+pip install flask
+
+# 或安装全部依赖
+pip install -r requirements.txt  # 如果存在
+```
+
 ## 高层架构
 
 ### 数据流水线
@@ -96,12 +108,37 @@ orig (原始扫描件) → grid (调试可视化) → merge (合并页面) → e
 - 包含完整的元数据信息（韵律、主题、词曲作者等）
 
 **步骤5**：Web校对界面
-- 提供可视化校对界面，左右分栏显示图片和表单
-- 左侧显示merge目录的歌谱图片，支持横向充满和纵向滚动
-- 右侧表单显示extract目录的JSON数据所有字段
-- 工具栏功能：保存、前一篇、后一篇、跳转到指定篇
-- 实时保存修改到JSON文件，支持键盘快捷键操作
-- 响应式设计，支持不同屏幕尺寸
+- Flask 后端服务器，内嵌 HTML 模板 (`step5_template.html`)
+- 左侧显示 merge 目录的歌谱图片，右侧显示 extract 目录的 JSON 表单
+- API 端点：`/api/hymn/<index>` (读取/保存)、`/api/list` (文件列表)、`/api/image/<index>` (图片)
+- 实时保存修改到 JSON 文件，支持键盘快捷键操作 (Ctrl+S 保存, ← → 切换)
+
+### 数据模型 (Step3 - Pydantic)
+
+Step3 使用 Pydantic 进行数据验证和格式化：
+
+```python
+class HymnData(BaseModel):
+    index: int              # 文件名数字索引
+    hymn_number: str        # 赞美诗编号
+    title: str              # 主标题
+    subtitle: str | None    # 副标题
+    meter_name: str         # 韵律名称 (C.M., L.M., 8.6.8.6等)
+    theme: list[str]        # 主题分类 (支持层级)
+    lyrics_author: AuthorInfo | None  # 作词信息
+    music_author: AuthorInfo | None  # 作曲信息
+    lyrics: str             # 歌词 (按歌唱顺序，含副歌重复)
+    key: str | None         # 调号
+    time_signature: str | None  # 拍号
+    meta: ProcessingMeta    # 处理元数据
+```
+
+### API 限流 (Step3 - RateLimiter)
+
+内置 `RateLimiter` 类管理 OpenAI API 调用：
+- `rpm_limit`: 每分钟最大请求数 (默认 10)
+- `min_interval`: 最小请求间隔 (60 / rpm_limit)
+- 自动等待以符合限制，避免 429 错误
 
 ### 配置管理
 所有参数集中在`config.py`：
@@ -129,6 +166,15 @@ orig (原始扫描件) → grid (调试可视化) → merge (合并页面) → e
 使用自然排序算法，正确处理2位和3位数字的文件名（如Img52-52.png）
 
 **断点续传机制**：
-- Step3和Step4都支持自动检测已处理文件
+- Step3 和 Step4 都支持自动检测已处理文件
 - 中断后可重新运行，自动跳过已完成部分
 - 通过对比输入和输出目录实现
+
+### JSON 数据格式规范
+
+extract 目录下的 `_structured.json` 文件应遵循：
+- `lyrics` 字段：无行尾空格 (` \n` → `\n`)
+- 缩写转换：heav'n → heaven, ev'ry → every, thro' → through, o'er → over 等
+- 段落编号：单节无段号，多节有段号 (1. 2. 3.)
+- meter_name：小写规范 (six lines 而非 six Lines)
+- 副歌标记：使用 `[Refrain]` 格式
